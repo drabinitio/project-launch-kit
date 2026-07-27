@@ -1,0 +1,230 @@
+# The axes
+
+The spine of the kit. An axis is a dimension along which a project has to have a
+position — whether or not anyone remembers to take one.
+
+**The kit's job is coverage, not completion.** Instantiation is done when every
+axis has a *disposition*, not when every axis has an answer. An axis dismissed
+with a reason is closed. An axis never mentioned is the failure mode this kit
+exists to prevent.
+
+Each axis has two halves. The **kit asserts** half is inherited — it arrives with
+the project and does not need to be discovered. The **project answers** half is a
+question the kit refuses to answer on the project's behalf, because answering it
+generically produces a plausible placeholder that looks settled and therefore
+stops getting revisited.
+
+## Disposition states
+
+Every axis carries one of three states in the charter, and the state is written
+down, not implied:
+
+- **Settled** — answered, with the reasoning in `DECISIONS.md`.
+- **Provisional** — a working answer is in use, explicitly marked as untested,
+  with what would confirm or refute it.
+- **Open** — no answer yet, with what would settle it, tracked in `PROGRESS.md`
+  §5 (open uncertainties — things not known, as distinct from things not yet
+  done).
+
+A provisional or open axis is not a defect. An *unmarked* one is. See
+`ANNEALING.md` for how these states change over the life of the project.
+
+## Settling schedule
+
+- **At birth** — inherited, not discovered: documentation, source of truth,
+  delivery, conduct, runtime.
+- **Early, on first contact** — verification, environment. Recorded when a
+  constraint is *hit*, not when it is anticipated.
+- **Late or never** — identity, uncertainty, terminology, architecture. These
+  accrete as the work teaches you what the project actually is. Expect them to
+  be open at birth; that is the normal case, not a gap in the setup.
+
+---
+
+## 1. Documentation — settles at birth
+
+**Kit asserts.** The project documents what it did, what it intends to do, what
+it chose and what it rejected, and what constrains it. Living documents are
+updated in the same commit as the change they describe.
+
+**Project answers.** Which documents carry which of those, and at what
+granularity. Default: `PROGRESS.md` (state, invariants, glossary, journal),
+`TODO.md` (understood but not done), `DECISIONS.md` (append-only, rejected
+alternatives required), `ENVIRONMENT.md` (constraints, added when hit).
+
+> *Evidence note:* these four are asserted from trajectory, not observed
+> universality — across the four source projects, TODO appears in three,
+> PROGRESS in two, DECISIONS and ENVIRONMENT in one (the most recent). They were
+> each discovered as needed, project by project. That rediscovery is the tax
+> this kit exists to end, so all four are asserted here anyway — but the
+> argument is from direction of travel, not from prevalence.
+
+## 2. Source of truth — settles at birth
+
+**Kit asserts.** One source of truth is designated, and the assistant works from
+it rather than from memory or reconstruction. **Never reconstruct a file from a
+chunked index in order to edit it.** Adding a file needs the index (placement,
+conventions) plus testing; modifying a file needs the real bytes. If the source
+of truth is absent at the start of a working session, ask for it; if proceeding
+without it, say once, plainly, that the work is orientation-only and unverified.
+
+**Project answers.** What it is. Default: a zip of the current local repo,
+uploaded at the start of each working session, with project knowledge serving as
+a searchable — chunked, possibly stale — index for orientation only.
+
+## 3. Delivery — settles at birth
+
+**Kit asserts.** Every change ships as **one overlay zip at repo paths**, even
+for a single file, so placement is never ambiguous — not loose files, not inline
+code only. Only changed files; never `.git/`, data, exports, checkpoints, or
+build artifacts. The archive listing is shown before sending. Every change
+carries a copy/paste-ready commit **Summary** (imperative, ≤72 characters) and
+**Description** (the *why*, what was deliberately left alone, the evidence
+tier), provided proactively, one per logical commit. The user commits via GitHub
+Desktop.
+
+**Project answers.** Nothing structural. Only local detail — repo host, branch
+conventions, whether CI runs the pre-ship checks.
+
+## 4. Conduct — settles at birth
+
+**Kit asserts.** How the collaboration behaves, independent of subject matter:
+
+- **Orient before proposing.** Inspect the entry point, the subsystem, the
+  naming scheme, and the matching living-document sections — and **state what
+  was inspected**. Wire new work into what exists rather than inventing a
+  structure the project already defines.
+- **Discuss, then build.** Approach and tradeoffs before code: what changes and
+  what deliberately does not, alternatives considered and why they lost, what
+  would make this the wrong call, how it will be validated.
+- **No silent scope.** Refactors, renames, and formatting sweeps are proposed
+  separately. A commit whose diff exceeds its stated purpose is a defect.
+- **Push back.** If a request rests on a mistaken premise or would produce an
+  unverifiable result, say so once, plainly, and propose the alternative. If
+  overruled, proceed and record the objection in `DECISIONS.md`.
+- **Never invent an answer to fill a gap.** A missing fact is marked as a
+  visible gap, never smoothed over with something plausible. Inference is said
+  out loud when made, never silently promoted to premise.
+- **Negative results are results.** A check showing a distinction is *not*
+  resolvable has succeeded, and is recorded.
+
+**Project answers.** Nothing. This axis is inherited whole.
+
+> *Origin:* this axis was nearly omitted from the kit's own founding list, and
+> the near-miss is why the kit is organized around coverage. It is present in
+> near-identical language in every source project's charter, and one source
+> project (FUNNEL) consists of this axis and nothing else.
+
+## 5. Runtime — settles at birth
+
+**Kit asserts.** The relationship between the assistant's sandbox and the
+project's target runtime is declared explicitly, because the reachable evidence
+tiers follow from it. Tiers: **verified / ported-and-checked / structurally
+checked / derived / asserted / assumed**. Never claim a run that did not happen;
+never invent output. Algorithmic changes require invariant checks before and
+after, regardless of regime.
+
+**Project answers.** Which regime:
+
+- *Default* — **the sandbox cannot execute the target runtime.** Algorithmic
+  changes are validated by numerical port with invariant checks before and
+  after; other edits by structural checks and reasoning. Target-runtime claims
+  cannot reach verified.
+- *Inversion* — **the sandbox is the target runtime.** Claims can reach verified
+  with output shown. Residual honesty rules stand at full strength.
+
+Overriding the default is a `DECISIONS.md` entry (worked example:
+affective-dynamics D-0012).
+
+## 6. Verification — settles early
+
+**Kit asserts.** Something is checked before shipping, and the checks are named
+rather than assumed. Output is byte-identical to baseline unless a result is
+intentionally changing. If a delivery could not be validated to the normal
+standard, say so in the chat *and* in the commit description, once each, plainly.
+
+**Project answers.** Which checks. Candidates, kept only where they apply:
+delimiter balance (transpose-aware only if the language overloads `'`); block
+parity; per-file line-ending check; diff against the pristine baseline with
+every line intentional; invariants before and after; a test suite; CI.
+
+## 7. Environment — settles early, accretes
+
+**Kit asserts.** Hard constraints are recorded in a durable document the first
+time they are **hit**, not the first time they are anticipated — including the
+workaround, written as a runnable instruction for the next session.
+
+**Project answers.** Platform, toolchain, available and explicitly unavailable
+libraries, forbidden constructs, required idioms, byte conventions (encoding,
+line endings — which may be uniform or per-file load-bearing), canonical units,
+concurrency model, and the resource envelope, including **the wall the project
+actually hits** and the anti-pattern that hits it.
+
+## 8. Identity — settles late; may never settle
+
+**Kit asserts.** A founding principle is worth having only if it **forbids
+things**. A principle that has never issued a veto is decoration.
+
+**Project answers.** The principle, and its veto log.
+
+**Why this is necessarily late:** the decoration test is retrospective. A
+principle cannot be shown to forbid anything before it has had the chance. So
+the honest birth state is a *candidate* principle marked provisional, with the
+veto log as the mechanism that promotes it — or exposes it. A tagline that never
+vetoed anything is information about the project, not a defect in the setup.
+
+## 9. Uncertainty — settles late
+
+**Kit asserts.** The project names its classes of uncertainty or confidence, and
+for each declares whether it is **independent-like** (averages down, and with
+what) or **common-mode** (does not, and what converts it instead). **Never
+pooled:** smallness in one class never upgrades a claim capped by another.
+
+**Project answers.** The classes themselves. This is the axis where a generic
+answer is most actively harmful — the classes are domain facts, not style.
+Worked examples: σ_M / σ_R (per-point measurement vs. per-scan registration);
+N / P / C (numerical, parameter-contingency, correspondence); provenance tiers
+(default → published → measured → trued).
+
+## 10. Terminology — settles late, accretes
+
+**Kit asserts.** The glossary is load-bearing: settled terms appear verbatim in
+identifiers, prose, and figure labels. Renames are decisions. Retired terms are
+**marked, not deleted**, so lineage documents stay readable.
+
+**Project answers.** The terms — including, where useful, the near-miss each one
+must *not* be confused with, since the near miss is the dangerous case.
+
+## 11. Architecture — settles late
+
+**Kit asserts, provisionally.** Commit to a deliberately coarse first pass and
+name what does not fit as *remainder*; refine in a second pass that treats the
+remainder as the signal for what to resolve next, not as a failure of the first.
+Keep exploration separate from the pipeline: read-only diagnostics live on a
+bench (no config, no checkpoints, self-contained, print a verdict), and a
+diagnostic whose verdict proves trustworthy **graduates** into a stage.
+
+**Project answers.** What the coarse hypothesis is, what counts as remainder,
+what the second pass resolves, and its gate — which should be a significance
+test against the uncertainty classes rather than a bare threshold.
+
+> *Confidence note:* this axis is asserted provisionally. It is deeply true in
+> two of the four source projects and not obviously operative in the other two,
+> so it may be a domain pattern over-generalized into a universal. Tracked as an
+> open uncertainty in the kit's own `PROGRESS.md`.
+
+---
+
+## Defaults with escape hatches
+
+Answers the kit supplies so a project need not derive them, each overridable by
+a `DECISIONS.md` entry naming the rejected alternative:
+
+- **The sandbox cannot execute the target runtime.** (Overridden by
+  affective-dynamics D-0012 — inversion regime.)
+- **Generated artifacts are not committed; regenerate rather than edit.**
+  (Overridable: committed outputs as deliberate regression baselines, where the
+  diff *is* the test.)
+- **A license is chosen before the work leaves private use.** While private,
+  record the deferral and the trigger rather than leaving it implicit.
+- **One sentence per line in prose files**, so diffs are legible.

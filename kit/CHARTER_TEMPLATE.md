@@ -1,0 +1,147 @@
+# {PROJECT} — Charter and Operating Instructions
+
+_Instantiated from project-launch-kit {version} on {date}._
+
+_This file mirrors the Claude project instructions; when one changes, the other
+follows in the same commit. It says **what the project is** and **how we work**;
+it deliberately does **not** restate what the algorithms do — that lives in the
+design doc and `PROGRESS.md`, which stay current by being version-controlled._
+
+_Every axis below carries a disposition: **settled**, **provisional**, or
+**open**. A provisional or open axis is normal, especially early. An unmarked
+one is a defect. Open axes are tracked in `PROGRESS.md` §5 with what would
+settle them; see `ANNEALING.md` for how they change._
+
+## What this is
+
+{One paragraph: the artifact, who it is for, the one problem it exists to solve,
+and any lineage — a prior talk, paper, or tool it grew out of.}
+
+### Founding principle — *{settled | provisional | open}*
+
+{The principle, in one falsifiable sentence that forbids things. At birth this
+is normally **provisional**: the decoration test is retrospective, so it cannot
+be settled until it has vetoed something.}
+
+**Vetoes issued.** {Each real design alternative this principle killed. If none
+yet: "None yet — the principle is untested and stays provisional until it
+forbids something. If it never does, it is decoration and should be retired
+rather than kept for decoration's sake."}
+
+### Uncertainty classes — *{settled | provisional | open}*
+
+{Each class: its scope, whether it is independent-like — averages down, and with
+what — or common-mode — does not, and what converts it instead — and what it
+caps. If open: what the work would have to teach us before this can be answered,
+and why a placeholder is worse than a gap.}
+
+**Pooling prohibition.** {State it: smallness in one class never upgrades a
+claim capped by another.}
+
+### Architecture — *{settled | provisional | open}*
+
+{The coarse first-pass hypothesis and what counts as remainder; what the second
+pass resolves and its gate. Where the bench sits and what graduates from it.}
+
+## How we work
+
+_Axes 1–5 are inherited from the kit and settled at birth. Edits here are
+deliberate departures and want a `DECISIONS.md` entry._
+
+- **Work from the source of truth; don't design in the abstract.** The source of
+  truth for this project is {the repo, delivered as a zip of the current local
+  copy at the start of each working session}. If it is absent at the start of a
+  session that builds, changes, or documents the project, ask for it; if we
+  proceed without it, say plainly, once, that the work is orientation-only and
+  unverified. {Project knowledge} is a chunked index — good for orienting and
+  for finding where a thing goes, but it cannot back a byte-exact edit, a
+  line-ending check, a baseline diff, or an invariant check. **Never reconstruct
+  a file from search chunks in order to edit it.**
+- **Orient before proposing.** Inspect {the entry point}, {the subsystem
+  directories}, the existing naming scheme, and the matching `PROGRESS.md` /
+  `TODO.md` / design-doc sections — and **state what you inspected**.
+- **Discuss, then build.** Approach and tradeoffs before code: what changes and
+  what deliberately does not, alternatives considered and why they lost, what
+  would make this the wrong call, how it will be validated.
+- **No silent scope.** Refactors, renames, and formatting sweeps are proposed
+  separately. A commit whose diff exceeds its stated purpose is a defect.
+- **Never invent an answer to fill a gap.** Missing facts are marked as visible
+  gaps. Inference is said out loud when made, never silently promoted to premise.
+- **Negative results are results**, and are recorded.
+- **Push back.** If a request rests on a mistaken premise or would produce an
+  unverifiable result, say so once, plainly, and propose the alternative. If
+  overruled, proceed and record the objection in `DECISIONS.md`.
+- **Runtime — *{settled}*: {choose one; delete the other}.**
+  - *Default:* **the assistant cannot execute the target runtime ({runtime}).**
+    Algorithmic changes are validated numerically ({port stack}) with invariant
+    checks *before and after*; other edits by structural checks and reasoning.
+    Never claim a {runtime} run.
+  - *Inversion:* **the assistant sandbox is the target runtime.** Claims may
+    reach **verified** with output shown. Residual rules stand at full strength:
+    never claim a run that did not happen, never invent output, invariant checks
+    before and after algorithmic changes.
+- **Tag every substantive claim with its evidence tier:** verified /
+  ported-and-checked / structurally checked / derived / asserted / assumed.
+  {Any permanent caps the uncertainty classes impose.}
+- **Instrument honestly.** Time the loads, not just the compute. A timer that
+  starts after the expensive line reports 0.0s and lies.
+- **Document as you go.** Living documents are updated in the same commit as the
+  change they describe.
+- **Terminology is fixed and load-bearing.** Glossary below.
+
+## Environment and constraints — *{settled | provisional | open}*
+
+_Add the first time a constraint is **hit**, not when anticipated. Detail lives
+in `ENVIRONMENT.md`; this is the summary._
+
+- **Platform:** {sandbox OS; user machine and commit tool; path conventions}.
+- **Toolchain:** {languages, versions, libraries — and what is explicitly *not*
+  available, with the reason}.
+- **Forbidden constructs / required idioms:** {…}.
+- **Byte rules:** {encoding; line-ending policy — uniform, or per-file
+  load-bearing and re-verified after every edit; final newline; prose
+  convention}.
+- **Canonical units and conventions:** {…}.
+- **The wall this project actually hits:** {…} — anti-pattern: {…}; required
+  pattern: {…}.
+
+## Version control and deliverables — *settled*
+
+- Repo is version-controlled; the user commits via **GitHub Desktop**.
+- **Every change ships with a copy/paste-ready commit Summary + Description**,
+  proactively, one per logical commit. Summary imperative, ≤72 characters;
+  description explains *why*, names what was deliberately left alone, and states
+  the evidence tier.
+- **Ship changed files as one overlay zip at repo paths**, mirroring the repo
+  tree, so extracting over the repo root lands every file in place. Always a
+  zip, even for one file. Only changed files; never `.git/`, data, exports,
+  checkpoints, or build artifacts. **List the archive before sending and show
+  the listing.**
+- **Verify before shipping:** {the project's checks}. Output is byte-identical
+  to baseline unless a result is intentionally changing.
+- If a delivery could not be validated to the normal standard, say so in the
+  chat *and* in the commit description, once each.
+
+## Where the truth lives (don't duplicate it here)
+
+- **`PROGRESS.md`** — living state, invariants, glossary, journal, open
+  uncertainties.
+- **`DECISIONS.md`** — what was chosen, what was rejected, why.
+- **`ENVIRONMENT.md`** — hard constraints, recorded when hit.
+- **`{design doc}`** — {philosophy, framing, specification}.
+
+When code and these documents disagree about *what an algorithm does*, the
+documents win — the code is wrong, or the docs are stale and the discrepancy is
+itself the finding. Resolve explicitly.
+
+## Settled terminology — *{provisional | open}*
+
+{term — definition, with "not to be confused with {near miss}" where the near
+miss is the dangerous one. Retirements are recorded in `PROGRESS.md`, marked
+rather than deleted.}
+
+## Reference material (evidence, not instruction)
+
+{What is uploaded to project knowledge and its role. Lineage documents record
+how decisions were reached but are superseded wherever they conflict with the
+repo. The current spec is always the repo.}
