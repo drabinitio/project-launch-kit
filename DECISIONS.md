@@ -6,10 +6,45 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
-All entries below date from the design conversation of 2026-07-27 and share its
-context: the kit was designed in chat against four existing repos, then
-instantiated from itself. "Commit" refers to the bootstrap commit for all of
-them.
+## D-0009 — Project knowledge holds a curated subset, not the repo
+
+- **Date:** 2026-07-27
+- **Status:** accepted
+
+**Context.** Project knowledge is a flat namespace, discovered while executing
+`BOOTSTRAP.md` §4 for this repo.
+§4 says to upload "the charter, the living documents, and reference material"
+without saying which files, or that a repo with subdirectories cannot go up
+whole: `kit/templates/{PROGRESS,TODO,DECISIONS,ENVIRONMENT}.md` collide on
+basename with the root living documents.
+
+**Decision.** Upload eight files — the four root living documents and
+`kit/{AXES,BOOTSTRAP,ANNEALING,CHARTER_TEMPLATE}.md`.
+Exclude the four templates.
+Exclude `PROJECT_CHARTER.md`, which is in the project instructions verbatim.
+Never upload two files sharing a basename.
+
+**Alternatives rejected.** *Path-encoded names* (`kit__templates__PROGRESS.md`)
+— lost because it puts filenames into knowledge that do not exist in the repo, a
+staleness trap for a document set whose whole value is matching reality.
+*Upload the templates and drop the root living documents* — lost because the
+living documents are what orientation actually needs; the templates are empty
+scaffolding, and they arrive in every session zip anyway.
+
+**Consequences.** Easier: knowledge basenames map one-to-one onto repo paths, so
+a reference in chat is unambiguous. Harder: this is a deliberate deviation from
+`BOOTSTRAP.md` §4 as written, which stays defective until fixed (`TODO.md`).
+Forecloses: nothing — project knowledge cannot back a byte-exact edit under any
+arrangement (axis 2), so excluding files from it costs no capability.
+
+**Evidence.** Verified — the constraint was hit, not anticipated.
+
+---
+
+Entries D-0001 through D-0008 date from the design conversation of 2026-07-27
+and share its context: the kit was designed in chat against four existing repos,
+then instantiated from itself. "Commit" refers to the bootstrap commit for all
+of them.
 
 ## D-0008 — Conduct is an invariant axis
 

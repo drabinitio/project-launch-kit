@@ -43,4 +43,11 @@ Add the first time a constraint is hit, not the first time it is anticipated.
   are capped at **derived** until an instantiation tests them.
 - **Read/edit access:** byte-exact read/edit requires the session repo zip;
   project knowledge is index-only.
-- **Known tooling conflicts:** none hit yet.
+- **Known tooling conflicts:** **project knowledge is a flat namespace** (hit
+  2026-07-27). Repo subdirectories collapse on upload, so files sharing a
+  basename collide — `kit/templates/{PROGRESS,TODO,DECISIONS,ENVIRONMENT}.md`
+  against the root living documents of the same names. **Never upload two files
+  sharing a basename.** Current set is the four root living documents plus
+  `kit/{AXES,BOOTSTRAP,ANNEALING,CHARTER_TEMPLATE}.md`; the four templates are
+  excluded, and `PROJECT_CHARTER.md` is excluded because it is in the project
+  instructions verbatim (D-0009).

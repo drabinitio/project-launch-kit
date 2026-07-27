@@ -13,6 +13,7 @@ Updated in the same commit as the change it describes.
 | Annealing procedure | built | not yet exercised | two triggers |
 | Living-document templates | built | shapes observed in `affective-dynamics` | four |
 | The kit's own charter + living docs | built | self-instantiated 2026-07-27 | this file among them |
+| Claude project (instructions + knowledge) | built | `BOOTSTRAP.md` §4–§5 executed 2026-07-27 (verified) | charter in instructions; eight files in knowledge (D-0009) |
 
 **Built and validated:** nothing has survived contact with a real instantiation.
 Everything above is at **derived** tier — reasoned from four observed projects,
@@ -71,8 +72,44 @@ None yet.
   trace in the work is a rule that is not doing enough.
 - **Whether the generic layer should split into separate documents** —
   *provisional* (consolidated, D-0006); settled by the above.
+- **Whether this repo's charter should be self-contained or keep delegating to
+  `kit/AXES.md`** — *open*; matters because the charter is pasted verbatim into
+  the project instructions, so if delegation does not carry the conduct
+  discipline in practice, the instructions are missing axes 1–5 entirely.
+  *(a)* Inline axes 1–5 into the charter, consistent with every other
+  instantiation, at the cost of a mirrored edit in the one project whose main
+  work is editing `AXES.md`. *(b)* Treat the project instructions as a derived
+  artifact — charter plus axes 1–5 — keeping the repo DRY and amending the
+  mirroring rule to say so. Settled by a fresh chat opened under charter-only
+  instructions: if the assistant orients and states what it inspected before
+  proposing, delegation carries and (a) is unnecessary; if it does not, the
+  reference is a dead link in practice and (b) is required.
 
 ## 6. Journal
+
+### 2026-07-27 — project launched; four defects found in the doing
+- **Did:** executed `BOOTSTRAP.md` §4 and §5 — charter into project
+  instructions, eight files into project knowledge, repo published. Recorded the
+  knowledge-curation decision (D-0009) and the flat-namespace constraint
+  (`ENVIRONMENT.md`). Record-only commit; no fixes in it.
+- **Found:** four defects, three of which every future instantiation would
+  inherit. (1) `ANNEALING.md` never travels — `CHARTER_TEMPLATE.md` refers the
+  reader to it, `BOOTSTRAP.md` §2's copy list omits it, so an instantiated
+  project gets a dangling reference and no settling mechanism (structurally
+  checked). (2) This repo's charter delegates axes 1–5 while the template
+  inlines them, making the only existing instantiation unrepresentative as a
+  worked example — a deliberate exemption, undocumented, not a defect.
+  (3) `BOOTSTRAP.md` never says where the birth session happens; step 1 precedes
+  the existence of the project it is for (structurally checked). (4) Project
+  knowledge is flat and §4 does not say so (verified — hit).
+  Worth noting: reading the kit produced three findings at structurally-checked
+  tier; *executing* it produced the only verified one, and the only one that
+  stopped work. Assistant errors this session: framed (1) and (3) as blocking
+  without tagging their tier, corrected on review; and miscounted the overlay as
+  five files when the edits touch four.
+- **Next:** fix 1, 3, and 4 as separate commits before instantiating
+  `inkextract`, which now depends on them; open the next chat under charter-only
+  instructions to settle the (a)/(b) question in §5 by observation.
 
 ### 2026-07-27 — kit designed and self-instantiated
 - **Did:** read four source repos; distilled the axis enumeration; designed the
