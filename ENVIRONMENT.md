@@ -47,7 +47,9 @@ Add the first time a constraint is hit, not the first time it is anticipated.
   2026-07-27). Repo subdirectories collapse on upload, so files sharing a
   basename collide — `kit/templates/{PROGRESS,TODO,DECISIONS,ENVIRONMENT}.md`
   against the root living documents of the same names. **Never upload two files
-  sharing a basename.** Current set is the four root living documents plus
-  `kit/{AXES,BOOTSTRAP,ANNEALING,CHARTER_TEMPLATE}.md`; the four templates are
-  excluded, and `PROJECT_CHARTER.md` is excluded because it is in the project
-  instructions verbatim (D-0009).
+  sharing a basename.** The colliding paths named above are historical: the kit
+  is flat since v0.2 and the templates carry a `_TEMPLATE` suffix, so the rule
+  is now enforced by naming rather than by curation (D-0010). Current set is
+  the four root living documents plus all seven `kit/` files;
+  `PROJECT_CHARTER.md` stays excluded because it is in the project instructions
+  verbatim (D-0009, set amended by D-0010).

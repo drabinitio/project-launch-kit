@@ -10,10 +10,10 @@ Updated in the same commit as the change it describes.
 | Axis enumeration (`kit/AXES.md`) | built | derived from four source repos (structurally checked) | 11 axes; kit-asserts / project-answers split |
 | Charter template | built | not yet instantiated against a real project | three-state dispositions |
 | Bootstrap procedure | built | not yet run | birth session |
-| Annealing procedure | built | not yet exercised | two triggers |
-| Living-document templates | built | shapes observed in `affective-dynamics` | four |
+| Annealing discipline | built | dissolved into the charter's Annealing section 2026-07-27 (D-0011); not yet exercised | two triggers; rationale in D-0004 |
+| Living-document templates | built | shapes observed in `affective-dynamics` | four, `*_TEMPLATE.md` at kit root since v0.2 (D-0010) |
 | The kit's own charter + living docs | built | self-instantiated 2026-07-27 | this file among them |
-| Claude project (instructions + knowledge) | built | `BOOTSTRAP.md` §4–§5 executed 2026-07-27 (verified) | charter in instructions; eight files in knowledge (D-0009) |
+| Claude project (instructions + knowledge) | built | `BOOTSTRAP.md` §4–§5 executed 2026-07-27 (verified) | charter in instructions; knowledge set redefined to eleven files (D-0010), re-upload pending |
 
 **Built and validated:** nothing has survived contact with a real instantiation.
 Everything above is at **derived** tier — reasoned from four observed projects,
@@ -86,6 +86,36 @@ None yet.
   reference is a dead link in practice and (b) is required.
 
 ## 6. Journal
+
+### 2026-07-27 — v0.2: flat kit, annealing folded into the charter
+- **Did:** restructured for the deployment model the user defined — a human
+  uploads `kit/`, whole, into a fresh project's knowledge. Kit flattened;
+  templates renamed `*_TEMPLATE.md` at kit root (D-0010). `kit/ANNEALING.md`
+  dissolved into an **Annealing** section of the charter template and this
+  repo's charter (D-0011); the file deleted. `BOOTSTRAP.md` rewritten:
+  create-project-and-load-kit is now step 1, flat-namespace rule in §5, and
+  the working-session delivery step split so the handover is owned by a step
+  that can fail. Overlay-cannot-delete rule added to axis 3 (hit this
+  session). Three `TODO` Now fixes closed; `inkextract` unblocked.
+- **Found:** (1) The delivery-handover gap from last session's close: checks
+  ran, artifact built, never sent — the send lived between working-session
+  steps 4 and 5, owned by neither, and the only completion criterion (step 6)
+  checked overlay *contents*, not arrival (verified). (2) All five defects to
+  date sit in `BOOTSTRAP.md`, the only procedural file that has been used;
+  `AXES.md`, being declarative, has no comparable test yet — the spine is the
+  least-tested part of the kit (observation, derived). (3) Project knowledge
+  was stale by one commit: all four living documents matched the bootstrap
+  commit, not HEAD; no rule obliges a refresh (verified; `TODO`).
+  (4) `ENVIRONMENT.md` declares one sentence per line; every file wraps at 80
+  columns with sentences sharing lines — a settled axis contradicted by
+  practice, annealing verdict 3, recorded not fixed (structurally checked;
+  `TODO`). (5) An overlay zip cannot express a deletion; this delivery is the
+  first to need one (verified). Correction to the assistant's own claim this
+  session: there was no repo-root `ANNEALING.md` to delete — that copy exists
+  only as the flat-namespace upload in knowledge.
+- **Next:** re-upload project knowledge to the eleven-file set (remove
+  `ANNEALING.md`, add the four templates, refresh the stale living documents);
+  instantiate `inkextract`; resolve the prose-convention discrepancy.
 
 ### 2026-07-27 — project launched; four defects found in the doing
 - **Did:** executed `BOOTSTRAP.md` §4 and §5 — charter into project

@@ -36,10 +36,11 @@ provenance, not a contract; later versions impose nothing.
    looks settled and therefore stops getting revisited.
 3. **Bootstrap** (`kit/BOOTSTRAP.md`). Repo skeleton, seeded living documents
    with every open axis tracked, the Claude project, and the bootstrap commit.
-4. **Anneal** (`kit/ANNEALING.md`). Open axes settle as the work teaches the
-   project what it is — opportunistically when the work forces the question, and
-   periodically when it does not, to catch a charter that has quietly become
-   false.
+4. **Anneal.** Open axes settle as the work teaches the project what it is —
+   opportunistically when the work forces the question, and periodically when
+   it does not, to catch a charter that has quietly become false. The
+   discipline travels inside the charter itself (its **Annealing** section), so
+   it is present in every chat of the instantiated project.
 
 ## Layout
 
@@ -47,12 +48,14 @@ provenance, not a contract; later versions impose nothing.
 PROJECT_CHARTER.md      this repo's own charter — the kit, born from itself
 PROGRESS.md TODO.md DECISIONS.md ENVIRONMENT.md
                         its living documents
-kit/
+kit/                    flat — mirrors project knowledge, its deployment target
   AXES.md               the spine: eleven axes, dispositions, settling schedule
-  CHARTER_TEMPLATE.md   copied to a new project, slots may be left open
+  CHARTER_TEMPLATE.md   copied to a new project, slots may be left open;
+                        carries the Annealing section
   BOOTSTRAP.md          the birth session
-  ANNEALING.md          how open axes settle over time
-  templates/            PROGRESS, TODO, DECISIONS, ENVIRONMENT
+  PROGRESS_TEMPLATE.md TODO_TEMPLATE.md DECISIONS_TEMPLATE.md
+  ENVIRONMENT_TEMPLATE.md
+                        renamed at instantiation to the four living documents
 ```
 
 ## Lineage
@@ -66,13 +69,14 @@ this one.
 
 ## Status
 
-**v0.1 — nothing here has survived contact with a real launch.** Everything is
+**v0.2 — nothing here has survived contact with a real launch.** Everything is
 at *derived* tier: reasoned from four observed projects, not tested by launching
 one. First instantiation (`inkextract`) is the next item in `TODO.md`, and
 friction it encounters is a kit defect to record, not to work around.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.2 | 2026-07-27 | Flat kit mirroring project knowledge; templates renamed `*_TEMPLATE.md` at kit root; `ANNEALING.md` dissolved into the charter's Annealing section; `BOOTSTRAP.md` rewritten around kit-into-knowledge deployment; delivery handover split into its own working-session step; overlay-cannot-delete rule added to axis 3. |
 | 0.1 | 2026-07-27 | Initial baseline: eleven axes with kit-asserts/project-answers split; three-state dispositions; bootstrap and annealing procedures; four living-document templates; self-instantiation with eight bootstrap decisions. |
 
 ## License

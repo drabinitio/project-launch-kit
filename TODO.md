@@ -5,45 +5,21 @@ Open questions belong in `PROGRESS.md` §5.
 
 ## Now
 
-- [ ] **Make `ANNEALING.md` travel to instantiated projects**
-  - **Where:** `kit/CHARTER_TEMPLATE.md` (new Annealing section);
-    `kit/BOOTSTRAP.md` §2 copy list
-  - **Why:** the template refers the reader to `ANNEALING.md`, but §2's copy list
-    omits it, so every instantiated project ships a dangling reference — and,
-    worse, without the mechanism that makes three-state dispositions settle. The
-    disposition system is inert without it. Inline a short section rather than
-    copy a second file, consistent with how axes 2–5 are already handled.
-  - **Validation:** an instantiated charter contains no reference to a file
-    absent from its own repo; checked by reading the produced charter against
-    its tree.
-  - **Evidence:** structurally checked — found by reading the kit, not by
-    launching from it.
-  - **Depends on:** nothing.
-
-- [ ] **State where the birth session happens**
-  - **Where:** `kit/BOOTSTRAP.md` §1
-  - **Why:** step 1 walks the axes, step 4 creates the Claude project — so the
-    walk precedes the existence of the project it is for, and its location is
-    undefined. Walking it inside the kit's own project would file another
-    project's birth reasoning in the kit's journal.
-  - **Working answer:** a throwaway chat inside the freshly-created target
-    project, kit zip uploaded to that chat only, never to its project knowledge.
-  - **Validation:** the `inkextract` walk follows the written location without
-    improvising one.
-  - **Evidence:** structurally checked.
-  - **Depends on:** nothing.
-
-- [ ] **Record that project knowledge is a flat namespace**
-  - **Where:** `kit/BOOTSTRAP.md` §4
-  - **Why:** §4 says to upload "the charter, the living documents, and reference
-    material" without saying that a repo with subdirectories cannot go up whole.
-    Hit in this repo's own §4: `kit/templates/*.md` collide on basename with the
-    root living documents. Every instantiation meets this; deeper trees meet it
-    harder.
-  - **Validation:** §4 names the constraint, states the no-duplicate-basename
-    rule, and gives the curation principle rather than a file list.
-  - **Evidence:** verified — the constraint was hit, not anticipated (D-0009).
-  - **Depends on:** nothing.
+- [x] **Make `ANNEALING.md` travel to instantiated projects** — resolved
+      differently than designed: the file is dissolved into an **Annealing**
+      section of the charter itself (D-0011), so the mechanism travels wherever
+      the charter travels and no reference exists to dangle. The
+      inline-a-summary design this item proposed was compensating at the wrong
+      layer.
+- [x] **State where the birth session happens** — `BOOTSTRAP.md` §1: create the
+      project, upload the flat kit to its knowledge, walk the axes in the first
+      chat. The throwaway-chat-only working answer recorded here is superseded
+      (D-0010). Validation still lands at `inkextract`: the walk must follow
+      the written location without improvising one.
+- [x] **Record that project knowledge is a flat namespace** — `BOOTSTRAP.md` §5
+      names the constraint, states the no-shared-basename rule, and gives the
+      curation principle rather than a file list; the kit's own flat layout and
+      `_TEMPLATE` suffixes now enforce the rule structurally (D-0010).
 
 - [ ] **Instantiate `inkextract` from the kit**
   - **Where:** new repo, `kit/BOOTSTRAP.md` walked start to finish
@@ -57,8 +33,8 @@ Open questions belong in `PROGRESS.md` §5.
   - **Validation:** the walk completes with every axis dispositioned; friction
     encountered is recorded as kit `TODO` items rather than worked around
     silently.
-  - **Depends on:** the three fixes above — launching before them would bake
-    each defect into the first instantiation.
+  - **Depends on:** nothing — the three fixes above landed with the v0.2
+    restructure.
 
 ## Next
 
@@ -70,9 +46,21 @@ Open questions belong in `PROGRESS.md` §5.
 - [ ] **Reconcile against the six governing documents** — upload them, diff
       against `kit/AXES.md`, record recovered / invented / invisible-but-real.
 - [ ] **Decide the generic-layer split** (D-0006) — depends on the above.
-- [ ] **First periodic review of this repo** — exercise `ANNEALING.md` on its
-      author. Trigger: sessions accumulating with no `DECISIONS` entry behind
-      them.
+- [ ] **First periodic review of this repo** — exercise the charter's
+      Annealing section on its author. Trigger: sessions accumulating with no
+      `DECISIONS` entry behind them.
+- [ ] **State when project-knowledge copies are refreshed** — found stale by
+      one commit this session (verified): all four living documents in
+      knowledge matched the bootstrap commit, not HEAD. No rule obliges a
+      re-upload after a commit changes a file knowledge holds; the mirroring
+      rule binds only charter ↔ instructions. Every instantiation inherits
+      this, and it worsens with project age.
+- [ ] **Resolve the prose-convention discrepancy** — `ENVIRONMENT.md` declares
+      one sentence per line; every file in the repo wraps at 80 columns with
+      sentences sharing lines. A settled Environment axis contradicted by
+      practice — annealing verdict 3: correct the practice or supersede the
+      rule, never left ambiguous. Not fixed in the v0.2 commit; noticed there
+      (structurally checked).
 
 ## Someday
 

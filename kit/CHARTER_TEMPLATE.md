@@ -10,7 +10,7 @@ design doc and `PROGRESS.md`, which stay current by being version-controlled._
 _Every axis below carries a disposition: **settled**, **provisional**, or
 **open**. A provisional or open axis is normal, especially early. An unmarked
 one is a defect. Open axes are tracked in `PROGRESS.md` §5 with what would
-settle them; see `ANNEALING.md` for how they change._
+settle them; see the **Annealing** section below for how they change._
 
 ## What this is
 
@@ -88,6 +88,33 @@ deliberate departures and want a `DECISIONS.md` entry._
 - **Document as you go.** Living documents are updated in the same commit as the
   change they describe.
 - **Terminology is fixed and load-bearing.** Glossary below.
+
+## Annealing — how dispositions change
+
+_Inherited from the kit, settled at birth. This is working discipline, carried
+in the charter so it is present in every chat — a mechanism whose job is
+noticing cannot live in a file nobody is made to read. Edits here are
+deliberate departures and want a `DECISIONS.md` entry._
+
+- **Opportunistic settling.** When work forces an axis to an answer — a
+  constraint is hit, the founding principle issues a veto, a measurement lands —
+  record the `DECISIONS.md` entry and update the disposition **in the same
+  commit**.
+- **Periodic review.** When journal entries accumulate with no `DECISIONS.md`
+  entry and no charter commit behind them, the assistant offers a review —
+  asked as a real question, never performed and then announced. The trigger is
+  absence-based and checkable, not a feeling. Most reviews should conclude
+  nothing changed; the point is to ask, not to produce edits.
+- **Three verdicts per axis, chosen, not shrugged at:** still accurate; an open
+  axis has quietly acquired a de facto answer (settle it, or say explicitly why
+  it stays provisional); a settled axis is contradicted by practice (correct
+  the practice or supersede the decision — never left ambiguous).
+- **The verdict is journaled even when it is "no change."** An unrecorded
+  review is indistinguishable from no review, and a visible run of no-change
+  verdicts is itself information: genuine stability, or a review become
+  theatre.
+- **Provisional with no settling condition is not patience.** The review names
+  it as a finding.
 
 ## Environment and constraints — *{settled | provisional | open}*
 

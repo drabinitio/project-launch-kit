@@ -26,8 +26,9 @@ down, not implied:
   §5 (open uncertainties — things not known, as distinct from things not yet
   done).
 
-A provisional or open axis is not a defect. An *unmarked* one is. See
-`ANNEALING.md` for how these states change over the life of the project.
+A provisional or open axis is not a defect. An *unmarked* one is. See the
+charter's **Annealing** section for how these states change over the life of
+the project.
 
 ## Settling schedule
 
@@ -77,8 +78,10 @@ a searchable — chunked, possibly stale — index for orientation only.
 **Kit asserts.** Every change ships as **one overlay zip at repo paths**, even
 for a single file, so placement is never ambiguous — not loose files, not inline
 code only. Only changed files; never `.git/`, data, exports, checkpoints, or
-build artifacts. The archive listing is shown before sending. Every change
-carries a copy/paste-ready commit **Summary** (imperative, ≤72 characters) and
+build artifacts. The archive listing is shown before sending. **An overlay
+cannot express a deletion**; file deletions are named explicitly, in the
+delivery and in the commit description. Every change carries a
+copy/paste-ready commit **Summary** (imperative, ≤72 characters) and
 **Description** (the *why*, what was deliberately left alone, the evidence
 tier), provided proactively, one per logical commit. The user commits via GitHub
 Desktop.

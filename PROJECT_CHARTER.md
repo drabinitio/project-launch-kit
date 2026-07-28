@@ -75,6 +75,31 @@ Additions specific to this project:
   accumulating rules nobody follows, at which point it becomes the thing it was
   built to replace.
 
+## Annealing — how dispositions change
+
+_Working discipline, inlined here so it is present in every chat — a mechanism
+whose job is noticing cannot live in a file nobody is made to read. Rationale
+and rejected alternatives: D-0004; housing: D-0011._
+
+- **Opportunistic settling.** When work forces an axis to an answer — a
+  constraint is hit, the founding principle issues a veto — record the
+  `DECISIONS.md` entry and update the disposition **in the same commit**.
+- **Periodic review.** When journal entries accumulate with no `DECISIONS.md`
+  entry and no charter commit behind them, the assistant offers a review —
+  asked as a real question, never performed and then announced. The trigger is
+  absence-based and checkable, not a feeling. Most reviews should conclude
+  nothing changed; the point is to ask, not to produce edits.
+- **Three verdicts per axis, chosen, not shrugged at:** still accurate; an open
+  axis has quietly acquired a de facto answer (settle it, or say explicitly why
+  it stays provisional); a settled axis is contradicted by practice (correct
+  the practice or supersede the decision — never left ambiguous).
+- **The verdict is journaled even when it is "no change."** An unrecorded
+  review is indistinguishable from no review, and a visible run of no-change
+  verdicts is itself information: genuine stability, or a review become
+  theatre.
+- **Provisional with no settling condition is not patience.** The review names
+  it as a finding.
+
 ## Environment and constraints — *settled*
 
 - **Platform:** assistant sandbox (Ubuntu); user on Windows via GitHub Desktop;
@@ -92,14 +117,15 @@ Summary + Description with each change. Repo is **private**; license deferred,
 trigger recorded in `README.md`.
 
 **Versioning:** the kit versions as one set — the axis list, the charter
-template, the bootstrap and annealing procedures, and the templates move
-together, FUNNEL-style, with a changelog table in `README.md`. A version is
+template (its Annealing section included), the bootstrap procedure, and the
+templates move together, FUNNEL-style, with a changelog table in `README.md`. A version is
 stamped into each instantiated charter as provenance only.
 
 ## Where the truth lives
 
 - **`kit/AXES.md`** — the axis enumeration; the spine.
-- **`kit/BOOTSTRAP.md`** / **`kit/ANNEALING.md`** — birth and settling.
+- **`kit/BOOTSTRAP.md`** — the birth session. Settling lives above, in
+  **Annealing**.
 - **`PROGRESS.md`**, **`DECISIONS.md`**, **`TODO.md`**, **`ENVIRONMENT.md`** —
   this project's own living state.
 

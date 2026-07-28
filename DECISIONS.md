@@ -6,10 +6,83 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
-## D-0009 — Project knowledge holds a curated subset, not the repo
+## D-0011 — ANNEALING.md dissolves into a charter section
 
 - **Date:** 2026-07-27
 - **Status:** accepted
+
+**Context.** Annealing is working discipline of the same kind as delivery
+mechanics: rules about how every session behaves, not reference material. A
+knowledge file is passive — nothing puts it in front of the assistant at the
+moment the trigger condition is met, and a mechanism whose whole job is
+*noticing* cannot live in a file nobody is made to read. The charter is the one
+text guaranteed present in every chat, because it mirrors into the project
+instructions.
+
+**Decision.** The operative rules — both triggers, the absence-based condition,
+who initiates and how, the three verdicts, record-even-when-no-change, and the
+provisional-parking failure mode — become an **Annealing** section of the
+charter template and of this repo's own charter. `kit/ANNEALING.md` is deleted.
+The rationale is not lost: D-0004 holds it, with its rejected alternatives.
+
+**Alternatives rejected.** *Keep the file and inline a summary* — lost because
+two statements of one discipline is a divergence machine, and the required
+pattern here is prefer removing. *Keep the file as travelling reference* —
+under the flat kit (D-0010) it would have travelled to every project's
+knowledge; lost because presence in knowledge is not presence in context, which
+is the defect being fixed.
+
+**Consequences.** Easier: no dangling reference is possible, and the mechanism
+travels wherever the charter travels, by construction. Harder: the full
+two-triggers rationale no longer ships in the deployment zip — it lives only in
+this repo's D-0004. Forecloses: nothing.
+
+**Evidence.** The passivity claim is structurally checked (three sessions under
+these instructions; the file was in knowledge throughout and its trigger was
+never evaluated until a human raised it). That the charter section will fire
+better is derived until a periodic review actually triggers from instructions
+alone.
+
+## D-0010 — The kit is flat and deploys into project knowledge
+
+- **Date:** 2026-07-27
+- **Status:** accepted
+
+**Context.** The user defined the deployment: a human takes the `kit/` folder
+into a freshly created project's very first chat, and it goes into that
+project's knowledge. Project knowledge is a flat namespace (D-0009, verified).
+A kit with a `templates/` subdirectory therefore cannot deploy whole — and the
+four files guaranteed to be lost or to collide were the templates a birth
+session most needs. This supersedes the earlier working answer recorded in
+`TODO.md`, which confined the kit zip to a throwaway chat and kept it out of
+knowledge entirely — a virtue made of the collision constraint, obsolete once
+the constraint is designed away.
+
+**Decision.** `kit/` is a flat directory mirroring its deployment target
+one-to-one. The four living-document templates move to kit root as
+`{PROGRESS,TODO,DECISIONS,ENVIRONMENT}_TEMPLATE.md`, matching
+`CHARTER_TEMPLATE.md`; instantiation renames them, dropping the suffix, so a
+template and the document instantiated from it never share a basename in any
+knowledge set. Deployment is: upload the folder, whole, no curation.
+
+**Alternatives rejected.** *Keep the subdirectory and deploy via a throwaway
+chat only* — lost because a file the target's knowledge cannot hold is a file
+the new project cannot know, and the templates are the point of the delivery.
+*Path-encoded names* — already lost in D-0009, same reasons.
+
+**Consequences.** Easier: deployment is one upload; the no-shared-basename rule
+is enforced structurally by naming instead of procedurally by curation; this
+repo's own knowledge set can now include the templates (eleven files — see
+`ENVIRONMENT.md`). Harder: every future kit file must keep a unique,
+self-labelling basename forever. Forecloses: kit subdirectories.
+
+**Evidence.** The collision is verified (D-0009). That flat deployment survives
+a real birth session is derived until `inkextract`.
+
+## D-0009 — Project knowledge holds a curated subset, not the repo
+
+- **Date:** 2026-07-27
+- **Status:** accepted; knowledge set amended by D-0010
 
 **Context.** Project knowledge is a flat namespace, discovered while executing
 `BOOTSTRAP.md` §4 for this repo.
