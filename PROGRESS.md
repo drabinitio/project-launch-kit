@@ -75,19 +75,45 @@ None yet.
 - **Whether the generic layer should split into separate documents** —
   *provisional* (consolidated, D-0006); settled by the above.
 - **Whether this repo's charter should be self-contained or keep delegating to
-  `kit/AXES.md`** — *open*; matters because the charter is pasted verbatim into
-  the project instructions, so if delegation does not carry the conduct
-  discipline in practice, the instructions are missing axes 1–5 entirely.
-  *(a)* Inline axes 1–5 into the charter, consistent with every other
-  instantiation, at the cost of a mirrored edit in the one project whose main
-  work is editing `AXES.md`. *(b)* Treat the project instructions as a derived
-  artifact — charter plus axes 1–5 — keeping the repo DRY and amending the
-  mirroring rule to say so. Settled by a fresh chat opened under charter-only
-  instructions: if the assistant orients and states what it inspected before
-  proposing, delegation carries and (a) is unnecessary; if it does not, the
-  reference is a dead link in practice and (b) is required.
+  `kit/AXES.md`** — **settled 2026-07-27 as (a), inline** (D-0016). Settled
+  structurally, not behaviourally: the designed test — open a fresh chat under
+  charter-only instructions and watch whether the assistant orients — was found
+  invalid, since `PROGRESS.md` §5 was itself in project knowledge and an
+  assistant told it is being watched for orienting will orient. D-0012 then
+  forced the answer anyway: with knowledge empty, the delegated file is
+  unreadable until the session zip arrives, so the instructions were provably
+  incomplete on their own. The cost named in (a) — a mirrored edit in the one
+  project whose main work is editing `AXES.md` — is accepted and reframed:
+  `AXES.md` is the **deliverable**, not this project's governing document, so
+  the two were never the same text playing the same role.
 
 ## 6. Journal
+
+### 2026-07-27 — charter made self-contained; delegation exemption ends
+- **Did:** inlined axes 1–5 into `PROJECT_CHARTER.md`, ending the standing
+  delegation exemption (D-0016). `kit/AXES.md` reframed in the charter as the
+  **deliverable**, not this project's governing document — where they differ,
+  the charter governs and `AXES.md` is a defect to fix. Closed the
+  self-containment question in §5, open since birth.
+- **Found:** (1) The exemption plus D-0013's working-session section had
+  recreated the compressed-restatement risk — two live statements of axes 2–4,
+  one nominally authoritative, the other the one read every session. Same shape
+  as the handover defect; caught by a smell check, not by the annealing review,
+  whose absence-based trigger correctly had not fired (structurally checked;
+  both texts inspected and currently consistent). (2) D-0012 had already made
+  the delegation unreadable — with knowledge empty, `AXES.md` is absent until
+  the session zip arrives, so the instructions were provably incomplete alone
+  (verified). The open question was settled by that consequence, not by the
+  behavioural test designed for it, which was found invalid earlier in the same
+  session. (3) Residual duplication accepted, not fixed: three rules appear
+  both as principles and as steps within the charter. Within one file, visible
+  together at every edit; the failure mode actually hit was cross-file.
+  (4) Trajectory noted for the next review: `kit/` reached 852 lines and six
+  rules were added today against a stated preference for removing, every one at
+  derived tier. The kit is more elaborate than its evidence — its own failure
+  mode, pointed inward. `inkextract` is the only thing that moves this.
+- **Next:** repaste the charter into instructions (it changed again); commit;
+  then `inkextract` — `kit/README.md` steps 0–7, existing-project branch.
 
 ### 2026-07-27 — kit made self-describing; brownfield birth designed
 - **Did:** moved the launch procedure into `kit/README.md` with a step-zero

@@ -40,11 +40,10 @@ Open questions belong in `PROGRESS.md` §5.
 
 ## Next
 
-- [ ] **Note that this repo's charter is not what the template produces** — the
-      charter delegates axes 1–5 to `kit/AXES.md`; `CHARTER_TEMPLATE.md` inlines
-      them. A deliberate exemption, not a defect, but it makes the only existing
-      instantiation unrepresentative as a worked example. One sentence in
-      `kit/CHARTER_TEMPLATE.md`, not a fix.
+- [x] **Note that this repo's charter is not what the template produces** —
+      dissolved rather than noted: D-0016 inlines axes 1–5, so the charter now
+      *is* what the template produces. The remaining divergence is only the
+      project-specific additions every charter is expected to carry.
 - [ ] **Reconcile against the six governing documents** — upload them, diff
       against `kit/AXES.md`, record recovered / invented / invisible-but-real.
 - [ ] **Decide the generic-layer split** (D-0006) — depends on the above.

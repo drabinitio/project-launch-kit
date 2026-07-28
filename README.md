@@ -31,8 +31,7 @@ around.
 
 A caveat the record should carry plainly: **this repo was never launched by any
 version of the procedure it ships.** It self-instantiated at v0.1, before the
-vendored-`launch_kit/` deployment existed as an idea, and its charter delegates
-axes 1–5 rather than inlining them as the template does. The only existing
+vendored-`launch_kit/` deployment existed as an idea. The only existing
 instantiation did not use the product — which is exactly why the first real
 launch is the evidence that matters.
 
@@ -40,8 +39,8 @@ launch is the evidence that matters.
 
 ```
 kit/                    the deliverable — the kit, with its own README
-PROJECT_CHARTER.md      this repo's charter (a deliberate exemption: it
-                        delegates to kit/AXES.md rather than inlining)
+PROJECT_CHARTER.md      this repo's charter — self-contained, inlining
+                        axes 1-5 as any instantiated charter does
 PROGRESS.md TODO.md DECISIONS.md ENVIRONMENT.md
                         this repo's living documents
 ```

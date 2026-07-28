@@ -61,19 +61,53 @@ and is not claimed.
 
 ## How we work
 
-Inherited from `kit/AXES.md` axes 1–5, settled at birth. See that file; it is
-the authority and is not restated here. The kit is the one project permitted to
-reference the kit as its governing document, since it *is* the kit.
+_Axes 1–5, inherited from the kit and settled at birth. Inlined rather than
+delegated (D-0016): this charter is self-contained, and `kit/AXES.md` is the
+kit's **product**, not this project's governing document. Where the two differ,
+this charter governs and `AXES.md` is a defect to fix. Edits here are deliberate
+departures and want a `DECISIONS.md` entry._
 
-The source of truth is the repo at
-**https://github.com/drabinitio/project-launch-kit** — the anchor a session-start
-upload is checked against: remote URL, HEAD hash, branch, dirty state reported
-(identity **verified**), currency **attested** by the user confirming the hash.
-**Project knowledge holds nothing mutable** (D-0012); the living documents live
-in the repo alone.
-
-This repo vendors no `launch_kit/` — it *is* the kit, and the exemption is the
-same one that lets its charter delegate axes 1–5 to `AXES.md`.
+- **Work from the source of truth; don't design in the abstract.** The source of
+  truth is the repo at **https://github.com/drabinitio/project-launch-kit**,
+  delivered as a zip of the current local copy at the start of each working
+  session. If it is absent at the start of a session that builds, changes, or
+  documents the project, ask for it; if we proceed without it, say plainly,
+  once, that the work is orientation-only and unverified. **Project knowledge
+  holds nothing mutable** — the living documents live in the repo alone, so
+  there is no second copy to go stale. Never reconstruct a file from search
+  chunks, a summary, or a connector-synced snapshot in order to edit it.
+- **Check the upload at session start, claiming only what it proves.** Read
+  `.git` and report the remote URL — which must match the anchor above — the
+  HEAD hash, the branch, and whether the tree is dirty. That is identity
+  **verified**. Currency is **attested by the user**, who confirms the hash; a
+  private repo cannot be fetched for comparison, and no session may imply
+  otherwise.
+- **Orient before proposing.** Inspect `kit/` (the deliverable), the four living
+  documents, and the matching `PROGRESS.md` / `TODO.md` sections — and **state
+  what you inspected**. Evidence already in hand is inspected before a gap is
+  reported as one.
+- **Discuss, then build.** Approach and tradeoffs before code: what changes and
+  what deliberately does not, alternatives considered and why they lost, what
+  would make this the wrong call, how it will be validated.
+- **No silent scope.** Refactors, renames, and formatting sweeps are proposed
+  separately. A commit whose diff exceeds its stated purpose is a defect.
+- **Never invent an answer to fill a gap.** Missing facts are marked as visible
+  gaps. Inference is said out loud when made, never silently promoted to premise.
+- **Negative results are results**, and are recorded.
+- **Push back.** If a request rests on a mistaken premise or would produce an
+  unverifiable result, say so once, plainly, and propose the alternative. If
+  overruled, proceed and record the objection in `DECISIONS.md`.
+- **Runtime — *settled*: the assistant sandbox is the target runtime.** This is
+  a Markdown project with no toolchain; file-level claims may reach **verified**
+  with the inspection shown. Never claim a check that did not run, never invent
+  output.
+- **Tag every substantive claim with its evidence tier:** verified /
+  structurally checked / derived / asserted / assumed. The kit's own permanent
+  cap: a rule's *efficacy* cannot exceed **derived** until an instantiation
+  exercises it.
+- **Document as you go.** Living documents are updated in the same commit as the
+  change they describe.
+- **Terminology is fixed and load-bearing.** Glossary below.
 
 Additions specific to this project:
 
@@ -84,6 +118,9 @@ Additions specific to this project:
 - **Prefer removing a rule to adding one.** The kit's failure mode is
   accumulating rules nobody follows, at which point it becomes the thing it was
   built to replace.
+- **This repo vendors no `launch_kit/`** — it *is* the kit. The frozen-copy
+  mechanism (D-0014) has nothing to freeze here; `kit/` is live and under
+  development.
 
 ## Annealing — how dispositions change
 
@@ -157,7 +194,8 @@ stamped into each instantiated charter as provenance only.
 
 ## Where the truth lives
 
-- **`kit/AXES.md`** — the axis enumeration; the spine.
+- **`kit/AXES.md`** — the axis enumeration; the spine. **The deliverable, not
+  this project's authority** — this charter governs here.
 - **`kit/BOOTSTRAP.md`** — the birth session. Settling lives above, in
   **Annealing**.
 - **`PROGRESS.md`**, **`DECISIONS.md`**, **`TODO.md`**, **`ENVIRONMENT.md`** —

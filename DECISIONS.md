@@ -6,6 +6,54 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0016 — This repo's charter inlines axes 1–5; the delegation exemption ends
+
+- **Date:** 2026-07-27
+- **Status:** accepted; closes the open question in `PROGRESS.md` §5
+
+**Context.** Since birth this charter delegated axes 1–5 to `kit/AXES.md`
+("it is the authority and is not restated here"), a standing exemption granted
+on the reasoning that the kit may reference the kit. Two problems converged.
+First, the charter also carries **The working session** (D-0013), which is a
+compressed restatement of axes 2–4 — so two live statements of the same rules
+existed, one nominally authoritative and the other the one actually read every
+session. That is precisely the shape that produced the handover defect, where
+`BOOTSTRAP.md`'s compression of axis 3 silently dropped "before sending."
+Second, D-0012 emptied project knowledge, so the delegated file is unreadable
+until the session zip arrives: the instructions were provably incomplete on
+their own.
+
+**Decision.** Axes 1–5 are inlined into `PROJECT_CHARTER.md`, instantiated for
+this project as any other project would instantiate them. The exemption ends.
+`kit/AXES.md` is reframed in the charter as **the deliverable, not this
+project's governing document** — where the two differ, the charter governs and
+`AXES.md` is a defect to fix. That inverts the old relationship and removes the
+DRY objection: they were never the same text playing the same role.
+
+**Alternatives rejected.** *(b) Treat the instructions as a derived artifact —
+charter plus axes 1–5 — and amend the mirroring rule* — lost because it makes
+the pasted instructions a build product with no build step, and the mirroring
+rule already fails to be followed reliably with one file. *Keep delegating and
+add a note that the working-session section is an index, not a restatement* —
+lost because it manages a divergence risk instead of removing it, against this
+project's own prefer-removing rule.
+
+**Consequences.** Easier: the charter is self-contained, so the instructions
+are complete without the zip; one authority for conduct; the standing exemption
+and its explanatory caveats disappear. Harder: an axis-1–5 change now needs a
+mirrored edit here, in the one project whose main work is editing `AXES.md` —
+accepted deliberately, and the annealing review is where drift gets caught.
+Residual, recorded not fixed: the charter still states three rules twice —
+source of truth, orient, discuss-then-build appear as principles under **How we
+work** and as steps under **The working session**. Judged acceptable because
+both are in one file, visible together at every edit; the failure mode we
+actually hit was cross-file compression, where nobody read them together.
+
+**Evidence.** The incompleteness is verified (knowledge is empty; the delegated
+file is absent until upload). The duplication risk is structurally checked
+(both texts inspected and found currently consistent). That inlining prevents
+future drift is derived.
+
 ## D-0015 — The kit is self-describing; birth reads existing practice first
 
 - **Date:** 2026-07-27
