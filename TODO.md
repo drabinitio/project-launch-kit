@@ -40,6 +40,52 @@ Open questions belong in `PROGRESS.md` §5.
 
 ## Next
 
+- [ ] **v0.5 — name what the kit is for, and carry the retrofit tools.**
+      Queued from the post-launch conversations of 2026-07-28; recorded here so
+      the repo remembers it rather than a chat.
+  - Purpose statement in `kit/README.md`: **the repo remembers, the assistant
+    reads, the user decides** — any step requiring the human to remember what
+    the repo could carry is a defect by definition. This is the test the old
+    hash-confirmation check failed, stated as a principle instead of a patch.
+  - Briefing shape: what a session-start briefing contains (last commit and
+    journal entry; `TODO` Now and §5 open questions; decisions waiting on the
+    user specifically), with the return-after-months case as the design
+    target.
+  - Conduct rule, generalized: never ask the user to recall what the repo can
+    be asked — mid-session, not just at session start. Two instances stand
+    behind it.
+  - Retrofit section in `kit/README.md`, **four** tools for projects that
+    predate a norm: the standalone append block (projects with no charter);
+    the charter-amendment route (chartered projects, through their own
+    change process); manifest identification (vendored kits of unknown
+    vintage, identified by content hash without either repo seeing the
+    other — **exercised once, 2026-07-28: `inkextract`'s copy identified as
+    v0.3/`e906ece`, 8/8 files verified on the receiving end, plus a
+    completeness check the receiving assistant added that belongs in the
+    written procedure**); and **kit-as-reference governance review**
+    (projects with their own mature discipline — the kit handed over as an
+    explicit reference standard, every finding citing the rule it is walked
+    against, so the review is auditable rather than theatre. Exercised once,
+    2026-07-28, on `mtiar`: caught a live mirror violation in its own recent
+    delivery and recorded it rather than silently fixing it; adopted five
+    rules, adapted three, declined three with reasons. Supersedes this
+    repo's earlier blanket warning against self-evaluation prompts — the
+    hazard is *unanchored* self-evaluation, not review as such).
+  - Mechanisms observed flowing back from `mtiar`, entered at derived tier
+    as sibling hypotheses, not inheritances: the **discretion line**
+    (measure an instruction's actual tolerance instead of trusting its
+    stated one — finer-grained than the annealing review, which walks whole
+    axes on a cadence; this measures single rules continuously) and
+    **CI-verifies-not-performs** (a worked instance of what `BOOTSTRAP.md`
+    §6 only gestures at). Also a third independent confirmation of the
+    placement rule: `mtiar` found standing triggers in its documents with
+    no mechanism anywhere that would fire them.
+  - Taxonomy pressure, second instance: instantiated assistants have now
+    coined evidence language twice — "settled by evidence" at birth,
+    "verified against an attested manifest" at identification. Two is this
+    kit's own threshold; the tier/disposition vocabulary is incomplete and
+    should be extended from these observed uses, not invented.
+
 - [x] **Note that this repo's charter is not what the template produces** —
       dissolved rather than noted: D-0016 inlines axes 1–5, so the charter now
       *is* what the template produces. The remaining divergence is only the
