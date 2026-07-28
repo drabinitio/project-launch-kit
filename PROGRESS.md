@@ -9,11 +9,13 @@ Updated in the same commit as the change it describes.
 |---|---|---|---|
 | Axis enumeration (`kit/AXES.md`) | built | derived from four source repos (structurally checked) | 11 axes; kit-asserts / project-answers split |
 | Charter template | built | not yet instantiated against a real project | three-state dispositions |
-| Bootstrap procedure | built | not yet run | birth session |
-| Annealing discipline | built | dissolved into the charter's Annealing section 2026-07-27 (D-0011); not yet exercised | two triggers; rationale in D-0004 |
+| Bootstrap procedure | built | not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
+| Annealing discipline | built | in the charter since v0.2 (D-0011); not yet exercised | two triggers; rationale in D-0004 |
+| Working-session procedure | built | moved into the charter v0.3 (D-0013) | seven steps; deliver and ship are separate |
+| Human launch procedure | built | not yet followed | `README.md` §Launching a project; steps 1–5 precede any chat |
 | Living-document templates | built | shapes observed in `affective-dynamics` | four, `*_TEMPLATE.md` at kit root since v0.2 (D-0010) |
 | The kit's own charter + living docs | built | self-instantiated 2026-07-27 | this file among them |
-| Claude project (instructions + knowledge) | built | `BOOTSTRAP.md` §4–§5 executed 2026-07-27 (verified) | charter in instructions; knowledge set redefined to eleven files (D-0010), re-upload pending |
+| Claude project (instructions + knowledge) | built | knowledge emptied of mutable content 2026-07-27 (D-0012) | charter in instructions; source of truth is the session zip alone |
 
 **Built and validated:** nothing has survived contact with a real instantiation.
 Everything above is at **derived** tier — reasoned from four observed projects,
@@ -86,6 +88,39 @@ None yet.
   reference is a dead link in practice and (b) is required.
 
 ## 6. Journal
+
+### 2026-07-27 — v0.3: the deployment model, and discipline finds its home
+- **Did:** three decisions in one restructuring. **D-0012** — project knowledge
+  holds nothing mutable; living documents are repo-only; the repo URL anchors
+  the charter's source-of-truth clause; the session-start check is written as
+  identity-verified / currency-attested; repository connectors are ruled out as
+  sources of truth wherever byte-exact edits or commit-dependent evidence tiers
+  are involved. **D-0013** — the working-session procedure moves from
+  `BOOTSTRAP.md` into the charter, and the pattern behind it is generalized
+  into `AXES.md` axis 1 as a placement rule. **D-0014** — instantiated projects
+  vendor the kit at `launch_kit/`, frozen, so the charter's version stamp
+  dereferences; birth becomes an ordinary working session. `BOOTSTRAP.md`
+  rewritten birth-only; human launch steps added to `README.md`, which is where
+  they must live because steps 1–5 happen with no assistant present.
+- **Found:** (1) The **placement rule** — discipline stored where it is not
+  present when its trigger fires is not discipline. Two verified instances now:
+  annealing's trigger went unevaluated across three sessions, and the
+  working-session steps were never read by a working session. Same fix both
+  times; generalized into axis 1 rather than left as anecdote. Procedural
+  documents accrete at their temporal edges — "and then what?" is the natural
+  closing section of a birth document, which is exactly how the defect got in.
+  (2) The GitHub connector adds file *contents* to knowledge, not a link, and
+  retrieves no commit metadata (verified against Anthropic's documentation) —
+  so the knowledge-anchor option we had been comparing against did not exist in
+  the form imagined, and Q1 collapsed rather than being decided on the merits.
+  (3) D-0010's rationale weakened three times in one session; recorded in
+  D-0014 rather than left to read as foresight. (4) The founding principle
+  issued **no veto** this session, so it stays provisional at two — recorded
+  because a run of non-vetoes is itself the decoration test accumulating
+  evidence.
+- **Next:** instantiate `inkextract` — now the test of a materially different
+  launch procedure, not the one v0.2 described; fill the charter's `{owner}`
+  URL placeholder; resolve the prose-convention discrepancy.
 
 ### 2026-07-27 — v0.2: flat kit, annealing folded into the charter
 - **Did:** restructured for the deployment model the user defined — a human

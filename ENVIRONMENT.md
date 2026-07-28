@@ -45,11 +45,17 @@ Add the first time a constraint is hit, not the first time it is anticipated.
   project knowledge is index-only.
 - **Known tooling conflicts:** **project knowledge is a flat namespace** (hit
   2026-07-27). Repo subdirectories collapse on upload, so files sharing a
-  basename collide — `kit/templates/{PROGRESS,TODO,DECISIONS,ENVIRONMENT}.md`
-  against the root living documents of the same names. **Never upload two files
-  sharing a basename.** The colliding paths named above are historical: the kit
-  is flat since v0.2 and the templates carry a `_TEMPLATE` suffix, so the rule
-  is now enforced by naming rather than by curation (D-0010). Current set is
-  the four root living documents plus all seven `kit/` files;
-  `PROJECT_CHARTER.md` stays excluded because it is in the project instructions
-  verbatim (D-0009, set amended by D-0010).
+  basename collide. Largely moot since D-0012 — **project knowledge holds
+  nothing mutable**, so there is no set to curate; the living documents live in
+  the repo and arrive as the session zip. The `_TEMPLATE` suffixes still earn
+  their keep, now for a different reason: a vendored `launch_kit/` coexists
+  permanently with the instantiated documents in one repo (D-0014).
+- **Repository connectors are not sources of truth** (verified against
+  Anthropic's documentation, 2026-07-27). The GitHub integration adds file
+  *contents* to knowledge, not a link; refresh is manual; commit history and
+  metadata are not retrieved. So a session cannot establish which commit a
+  connector copy reflects, and it cannot back a byte-exact edit. Not attached
+  to this project (D-0012).
+- **Session-start check:** the zip carries `.git`, so remote URL, HEAD hash,
+  branch, and dirty state are readable — identity **verified**. Currency is
+  **attested** by the user; a private repo cannot be fetched for comparison.

@@ -1,23 +1,28 @@
 # Bootstrap — the birth session
 
-Instantiating a project from the kit. The output is **not** a finished charter.
-It is a charter with honest dispositions, a populated `PROGRESS.md` §5, and a
-first commit that makes the project resumable by someone arriving cold.
+The in-chat half of launching a project. The human steps that come *before* this
+— create the folder, vendor the kit, zip it, create the project — are in the
+kit repo's `README.md`, because they happen with no assistant present to ask.
+This file picks up at the first chat, with the new repo's zip uploaded.
+
+The output is **not** a finished charter. It is a charter with honest
+dispositions, a populated `PROGRESS.md` §5, and a first commit that makes the
+project resumable by someone arriving cold.
 
 **The rule that makes this work:** an axis you cannot answer yet gets marked
 open, with what would settle it. It does **not** get a plausible placeholder. A
 fabricated answer looks settled and therefore stops getting revisited, which is
 strictly worse than a visible gap.
 
-## 1. Create the project and load the kit
+**Birth is an ordinary working session** whose task happens to be instantiation.
+Same source of truth, same delivery, same conduct as every session after it —
+there is no special birth pathway to get wrong.
 
-- [ ] Create the Claude project for the new work. It starts empty.
-- [ ] Upload the kit to its **project knowledge** — every file in `kit/`. The
-      kit is flat because project knowledge is flat; the folder mirrors its
-      deployment target one-to-one, so it goes up whole, without curation.
-- [ ] Open the project's first chat. Everything below happens there, so the
-      birth reasoning files into the new project's own record — never into the
-      kit's.
+## 1. Orient
+
+- [ ] Confirm the zip contains `launch_kit/` and an initialized Git repo.
+      Report what was inspected, as any session would.
+- [ ] Read `launch_kit/AXES.md` before proposing anything.
 
 ## 2. Walk the axes
 
@@ -36,15 +41,19 @@ that produce placeholders:
 
 ## 3. Repo skeleton
 
-- [ ] Create the local folder; initialize Git.
-- [ ] Copy in and rename, dropping the `_TEMPLATE` suffix:
+- [ ] Copy from `launch_kit/` to repo root, dropping the `_TEMPLATE` suffix:
       `CHARTER_TEMPLATE.md` → `PROJECT_CHARTER.md` (or `docs/charter.md`);
       `{PROGRESS,TODO,DECISIONS,ENVIRONMENT}_TEMPLATE.md` → the four living
-      documents at repo root. The suffix exists so a template and the document
-      instantiated from it never share a basename in any knowledge set.
-- [ ] Stamp the charter header with the kit version and date. This is a
-      **provenance record, not a contract** — the kit does not reach back into
-      the project afterward, and later kit versions impose nothing.
+      documents. The suffix exists so a template and the document instantiated
+      from it never share a basename, and so the vendored kit can sit beside
+      them permanently without collision.
+- [ ] **`launch_kit/` is never edited from here on.** It is the frozen
+      provenance record; the charter is what governs.
+- [ ] Fill the charter's source-of-truth clause with the repo URL. This is the
+      anchor every later session's upload is checked against.
+- [ ] Stamp the charter header with the kit version and date — a **provenance
+      record, not a contract**. The kit does not reach back into the project,
+      and later kit versions impose nothing.
 - [ ] `.gitignore` — build outputs, checkpoints, exports, large data. If
       committed outputs are deliberate regression baselines, that is a
       `DECISIONS.md` entry stating why, not a silent exception.
@@ -70,52 +79,35 @@ that produce placeholders:
 - [ ] `ENVIRONMENT.md` — only what is already known. Resist filling it
       speculatively; it accretes when constraints are hit.
 
-## 5. Instructions and knowledge
+## 5. Project instructions
 
-- [ ] Paste the charter into **custom instructions**. It carries the Annealing
-      section, so the settling mechanism is present in every chat with nothing
-      further needing to travel.
-- [ ] Upload the project's own living documents to **project knowledge**.
-      **Project knowledge is a flat namespace: never upload two files sharing a
-      basename.** Curate by principle, not by list — what a cold session needs
-      for orientation, one basename per file, nothing the instructions already
-      carry verbatim.
-- [ ] The kit files stay in knowledge as birth material unless pruned; pruning
-      is the human's call, and either way the project is governed by its
-      charter from here on, not by the kit (launcher, not governor).
+- [ ] Paste the charter into **custom instructions**. It carries the working
+      session and Annealing sections, so every discipline that must fire in
+      every chat is present with nothing further needing to travel.
 - [ ] Record the mirroring rule where it will be seen: charter and custom
       instructions change together, in the same commit.
+- [ ] **Project knowledge stays empty of anything mutable.** The living
+      documents live in the repo and arrive by zip; a copy in knowledge has
+      nothing obliging it to be refreshed, goes stale silently, and then reads
+      as authoritative. A session without the zip is orientation-only and says
+      so. Do not attach a repository connector as a substitute — it is a
+      manual-refresh snapshot without commit metadata, so no session can
+      establish which commit it reflects.
 - [ ] Note any tooling caveat in `ENVIRONMENT.md` (for example, connectors that
       must be disabled for file-editing turns).
 
 ## 6. GitHub
 
-- [ ] Create the repo; publish from GitHub Desktop. Public or private — the
-      choice forces the license decision.
+- [ ] Publish from GitHub Desktop. Public or private — the choice forces the
+      license decision.
 - [ ] CI only once there is something to check. CI runs what the pre-ship
       checklist runs; it is the same discipline, automated, and it is not a
       substitute for the checklist.
 
 ## 7. Bootstrap commit
 
-Everything above in one commit, with a Summary and Description written to the
-project's own delivery standard. The project is now governed by its charter, not
-by the kit.
+Everything above in one commit, delivered and shipped to the project's own
+standard. The project is now governed by its charter, not by the kit.
 
-## The working session, thereafter
-
-1. Upload the source of truth at the start of any session that builds, changes,
-   or documents the project.
-2. Assistant orients and **states what it inspected** before proposing.
-3. Discuss, then build.
-4. Deliver: overlay zip built at repo paths, archive listing shown, commit
-   Summary + Description written, pre-ship checks run.
-5. Ship: the artifact is handed over. A separate step because the two have
-   failed separately — every check in step 4 can pass with the zip still
-   unsent, and only this step notices.
-6. User extracts over the repo root, reviews the diff, commits, pushes.
-7. Living documents were updated in the same overlay as the change. If they
-   were not, the delivery is incomplete.
-
-Settling an open axis happens here, in the ordinary course of work — see the
-charter's **Annealing** section.
+**What happens next is in the charter**, under **The working session** — not
+here. This document is finished the moment the bootstrap commit lands.

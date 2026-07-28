@@ -48,6 +48,15 @@ the project.
 it chose and what it rejected, and what constrains it. Living documents are
 updated in the same commit as the change they describe.
 
+**Placement rule — where a rule lives determines whether it fires.**
+Discipline that must operate in *every* session lives in the charter, because
+the charter is the one text guaranteed present in every chat. Everything else
+may live in a file. A rule stored where it is not present when its trigger
+occurs is not a rule; it is a note about one. Asserted from two instances in
+this kit's own history — annealing sat in a knowledge file and its trigger was
+never once evaluated, and the working-session procedure sat in the birth
+document, where sessions after the first never read it.
+
 **Project answers.** Which documents carry which of those, and at what
 granularity. Default: `PROGRESS.md` (state, invariants, glossary, journal),
 `TODO.md` (understood but not done), `DECISIONS.md` (append-only, rejected
@@ -70,8 +79,33 @@ of truth is absent at the start of a working session, ask for it; if proceeding
 without it, say once, plainly, that the work is orientation-only and unverified.
 
 **Project answers.** What it is. Default: a zip of the current local repo,
-uploaded at the start of each working session, with project knowledge serving as
-a searchable — chunked, possibly stale — index for orientation only.
+uploaded at the start of each working session. The repo's URL is recorded in
+the charter as the anchor the upload is checked against.
+
+**Project knowledge holds nothing mutable.** A copy of a changing document,
+placed where nothing obliges it to be refreshed, goes stale silently and then
+reads as authoritative — the failure is invisible precisely because the copy
+looks like the original. Excluding mutable documents dissolves the problem
+instead of adding a refresh rule to manage it. Living documents therefore live
+in the repo only, and a session without the zip is orientation-only and says so.
+
+**A synced repository connector is not a source of truth.** It is a
+manual-refresh snapshot of file contents; commit metadata is not retrieved, so
+nothing inside a session can establish which commit it reflects. That makes it
+a third species of chunked index — it looks like the repo and cannot back an
+edit. The rule is conditional, not a prohibition: **wherever the assistant
+emits byte-exact edits, or a claim's evidence tier depends on knowing which
+commit was inspected, a connector-synced copy cannot be the source of truth.**
+Where neither holds — reading and advising on a large codebase, or consulting a
+*different* repo as reference — it is the better instrument.
+
+**Session-start check, stated to its real strength.** From a zip carrying
+`.git`, the assistant reads the remote URL (must match the charter's anchor),
+HEAD hash, branch, and whether the tree is dirty, and reports them. That is
+**identity verified**. Currency is **attested by the user**, who confirms the
+hash — a private repo cannot be fetched for comparison. Written loosely, this
+check invites a session to claim a verification it structurally cannot
+perform.
 
 ## 3. Delivery — settles at birth
 

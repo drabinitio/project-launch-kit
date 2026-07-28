@@ -49,14 +49,20 @@ _Axes 1–5 are inherited from the kit and settled at birth. Edits here are
 deliberate departures and want a `DECISIONS.md` entry._
 
 - **Work from the source of truth; don't design in the abstract.** The source of
-  truth for this project is {the repo, delivered as a zip of the current local
-  copy at the start of each working session}. If it is absent at the start of a
+  truth is the repo at **{URL}**, delivered as a zip of the current local copy
+  at the start of each working session. If it is absent at the start of a
   session that builds, changes, or documents the project, ask for it; if we
   proceed without it, say plainly, once, that the work is orientation-only and
-  unverified. {Project knowledge} is a chunked index — good for orienting and
-  for finding where a thing goes, but it cannot back a byte-exact edit, a
-  line-ending check, a baseline diff, or an invariant check. **Never reconstruct
-  a file from search chunks in order to edit it.**
+  unverified. **Project knowledge holds nothing mutable** — the living documents
+  live in the repo alone, so there is no second copy to go stale. Never
+  reconstruct a file from search chunks, a summary, or a connector-synced
+  snapshot in order to edit it.
+- **Check the upload at session start, claiming only what it proves.** Read
+  `.git` and report the remote URL — which must match the anchor above — the
+  HEAD hash, the branch, and whether the tree is dirty. That is identity
+  **verified**. Currency is **attested by the user**, who confirms the hash; a
+  private repo cannot be fetched for comparison, and no session may imply
+  otherwise.
 - **Orient before proposing.** Inspect {the entry point}, {the subsystem
   directories}, the existing naming scheme, and the matching `PROGRESS.md` /
   `TODO.md` / design-doc sections — and **state what you inspected**.
@@ -116,6 +122,31 @@ deliberate departures and want a `DECISIONS.md` entry._
 - **Provisional with no settling condition is not patience.** The review names
   it as a finding.
 
+## The working session
+
+_Inherited from the kit, settled at birth. Every session after birth runs this,
+which is why it lives here rather than in the birth document — a procedure
+stored where it is not read when its trigger occurs is not a procedure._
+
+1. **Upload the source of truth** at the start of any session that builds,
+   changes, or documents the project.
+2. **Assistant checks the upload** — remote URL against the anchor, HEAD hash,
+   branch, dirty state — and **orients**, stating what it inspected, before
+   proposing anything.
+3. **Discuss, then build.** Tradeoffs before code.
+4. **Prepare the delivery:** overlay zip built at repo paths, archive listing
+   shown, commit Summary + Description written, pre-ship checks run, deletions
+   named explicitly (an overlay cannot express one).
+5. **Ship it.** The artifact is handed over. This is its own step because the
+   two have failed separately: every check in step 4 can pass with the zip
+   still unsent, and only this step notices.
+6. **User extracts** over the repo root, reviews the diff, commits, pushes.
+7. **Living documents were updated in the same overlay** as the change they
+   describe. If they were not, the delivery is incomplete.
+
+Settling an open axis happens here, in the ordinary course of work — see
+**Annealing** above.
+
 ## Environment and constraints — *{settled | provisional | open}*
 
 _Add the first time a constraint is **hit**, not when anticipated. Detail lives
@@ -169,6 +200,14 @@ rather than deleted.}
 
 ## Reference material (evidence, not instruction)
 
-{What is uploaded to project knowledge and its role. Lineage documents record
-how decisions were reached but are superseded wherever they conflict with the
-repo. The current spec is always the repo.}
+{What is uploaded to project knowledge and its role — remembering that nothing
+mutable belongs there. Lineage documents record how decisions were reached but
+are superseded wherever they conflict with the repo. The current spec is always
+the repo.}
+
+**`launch_kit/`** — the frozen copy of the kit this project was born from,
+vendored at instantiation so the charter's version stamp dereferences to
+something. It is **lineage, not authority**: this charter governs, and where
+the two differ the charter wins without needing to explain itself. It is never
+edited; a project that wants a different rule changes its charter and records a
+`DECISIONS.md` entry. Its staying frozen is what keeps the provenance true.

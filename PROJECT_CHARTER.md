@@ -65,6 +65,16 @@ Inherited from `kit/AXES.md` axes 1–5, settled at birth. See that file; it is
 the authority and is not restated here. The kit is the one project permitted to
 reference the kit as its governing document, since it *is* the kit.
 
+The source of truth is the repo at
+**https://github.com/{owner}/project-launch-kit** — the anchor a session-start
+upload is checked against: remote URL, HEAD hash, branch, dirty state reported
+(identity **verified**), currency **attested** by the user confirming the hash.
+**Project knowledge holds nothing mutable** (D-0012); the living documents live
+in the repo alone.
+
+This repo vendors no `launch_kit/` — it *is* the kit, and the exemption is the
+same one that lets its charter delegate axes 1–5 to `AXES.md`.
+
 Additions specific to this project:
 
 - **Every rule must be traceable to an observed instance or an explicit
@@ -99,6 +109,30 @@ and rejected alternatives: D-0004; housing: D-0011._
   theatre.
 - **Provisional with no settling condition is not patience.** The review names
   it as a finding.
+
+## The working session
+
+_Working discipline, inlined here because every session after birth runs it —
+a procedure stored where it is not read when its trigger occurs is not a
+procedure (D-0013)._
+
+1. **Upload the source of truth** at the start of any session that builds,
+   changes, or documents the project.
+2. **Assistant checks the upload** — remote URL against the anchor, HEAD hash,
+   branch, dirty state — and **orients**, stating what it inspected, before
+   proposing anything.
+3. **Discuss, then build.** Tradeoffs before code.
+4. **Prepare the delivery:** overlay zip built at repo paths, archive listing
+   shown, commit Summary + Description written, pre-ship checks run, deletions
+   named explicitly (an overlay cannot express one).
+5. **Ship it.** The artifact is handed over. This is its own step because the
+   two have failed separately: every check in step 4 can pass with the zip
+   still unsent, and only this step notices.
+6. **User extracts** over the repo root, reviews the diff, commits, pushes.
+7. **Living documents were updated in the same overlay** as the change they
+   describe. If they were not, the delivery is incomplete.
+
+Settling an open axis happens here — see **Annealing** above.
 
 ## Environment and constraints — *settled*
 

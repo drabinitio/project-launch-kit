@@ -6,6 +6,132 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0014 — Instantiated projects vendor the kit at `launch_kit/`
+
+- **Date:** 2026-07-27
+- **Status:** accepted
+
+**Context.** The charter stamps "instantiated from project-launch-kit vN," and
+D-0007 says that stamp is provenance, not a contract — but the kit repo is
+private and separate, so nothing inside an instantiated project could
+dereference it. Separately, the deployment pathway had been kit-into-project-
+knowledge (D-0010), which D-0012 has now emptied of purpose.
+
+**Decision.** Launching copies `kit/` into the new repo as `launch_kit/`,
+frozen and never edited. The charter's version stamp then dereferences to
+something real, in the same repo. Birth becomes **an ordinary working session
+whose task is instantiation** — create repo, vendor kit, zip, upload to the
+first chat — so there is no separate birth pathway to specify or get wrong.
+`launch_kit/` is lineage, not authority: the charter governs, and where they
+differ the charter wins. Its staying frozen is what keeps the provenance true.
+
+**Alternatives rejected.** *Keep kit-into-knowledge as the vehicle* — lost
+because D-0012 empties project knowledge of load-bearing content, and a
+birth-only exception would be the one thing knowledge holds. *Reference the kit
+repo by URL only* — lost because a private, moving repo is not a provenance
+record; the stamp would point at whatever the kit has since become, which is
+exactly what D-0007 forbids.
+
+**Consequences.** Easier: provenance is self-contained; deployment is "kit into
+repo, repo into chat"; the flat layout now earns its keep structurally, since a
+vendored kit permanently coexists with the instantiated documents and the
+`_TEMPLATE` suffixes are what keep them from colliding. Harder: every
+instantiated repo carries ~75KB of frozen text that is *not* governing, and a
+reader could mistake `launch_kit/AXES.md` for authority — mitigated by a
+paragraph in the charter template, but the risk is permanent. Forecloses:
+nothing.
+
+**Note on D-0010.** Its stated rationale — the kit is flat because project
+knowledge is flat — has now weakened three times in one session: knowledge
+upload became optional, then unnecessary, then absent. Flatness survives on a
+different and better footing (collision-free coexistence with the instantiated
+documents in one repo). Recording this rather than letting D-0010 read as if it
+foresaw the change.
+
+**Evidence.** Derived. No project has been launched this way; `inkextract` is
+the test.
+
+## D-0013 — Every-session discipline lives in the charter
+
+- **Date:** 2026-07-27
+- **Status:** accepted
+
+**Context.** `BOOTSTRAP.md` ended with "The working session, thereafter" — the
+numbered every-session procedure, including the deliver/ship split that cost a
+defect to discover. That is every-session discipline stored in a document read
+once, at birth. It is the second instance of the same failure: D-0011 moved
+annealing out of a knowledge file for the identical reason.
+
+**Decision.** The working-session procedure moves into the charter (template
+and this repo's own) as a **The working session** section. `BOOTSTRAP.md`
+becomes birth-only and says so in its closing line. The pattern is generalized
+into `AXES.md` axis 1 as a **placement rule**: discipline that must operate in
+every session lives in the charter, because that is the one text guaranteed
+present in every chat; everything else may live in a file. A rule stored where
+it is not present when its trigger occurs is not a rule.
+
+**Alternatives rejected.** *Leave it in `BOOTSTRAP.md` and cross-reference from
+the charter* — lost because a pointer is only as good as the reader following
+it, which is the defect D-0011 already paid for. *Move it but do not
+generalize* — lost because two instances of one failure with one fix is a rule
+the kit can assert, and it would have prevented both; this is the rare addition
+that is earned rather than anticipated, which is the standard `ENVIRONMENT.md`
+sets for adding rather than removing.
+
+**Consequences.** Easier: the procedure is present when it is needed; the
+placement rule is checkable against any future document. Harder: the charter
+grows again, and every instantiated charter carries it whether or not the
+project wants it. Forecloses: putting operative discipline anywhere else and
+calling it settled.
+
+**Evidence.** The two instances are verified (annealing's trigger was never
+evaluated across three sessions; the working-session steps were never read by a
+working session). That the placement rule generalizes beyond them is derived.
+
+## D-0012 — Project knowledge holds nothing mutable
+
+- **Date:** 2026-07-27
+- **Status:** accepted; supersedes the knowledge-set portions of D-0009 and
+  D-0010
+
+**Context.** D-0009 put the four living documents into project knowledge for
+cold-session orientation, explicitly rejecting the alternative of leaving them
+out. Practice refuted it: this session found all four stale by one commit, with
+no rule obliging a refresh, and the staleness was silent — caught only because
+the session zip was available to diff against. The proposed fix was a refresh
+rule; the better fix is removing the thing that goes stale.
+
+**Decision.** Project knowledge holds nothing mutable. The living documents
+live in the repo alone and arrive as the session zip. The repo URL moves into
+the charter's source-of-truth clause as the anchor. The session-start check is
+written to its real strength: the assistant reads `.git` and reports remote
+URL, HEAD hash, branch, and dirty state — identity **verified** — while
+currency is **attested** by the user confirming the hash, because a private
+repo cannot be fetched. A repository connector is ruled out as a source of
+truth wherever byte-exact edits are emitted or an evidence tier depends on
+knowing the commit: it is a manual-refresh snapshot and retrieves no commit
+metadata, so no session can establish what it reflects.
+
+**Alternatives rejected.** *Add a refresh rule* — lost because it manages the
+problem instead of dissolving it, and `ENVIRONMENT.md`'s required pattern is
+prefer removing. *Attach the GitHub connector instead of uploading zips* — lost
+because it reintroduces the mutable copy under a UI implying freshness, and it
+cannot support the provenance check; it remains the right instrument for
+read-and-discuss work and for consulting a *different* repo as reference.
+*Anchor the URL in a knowledge file* — lost on inspection: the connector adds
+file contents, not a link, so the option as imagined does not exist.
+
+**Consequences.** Easier: no staleness class exists; one fewer surface to keep
+aligned; the mutable/immutable split is clean. Harder: a chat opened without
+the zip orients from the charter alone and must say it is orientation-only —
+the thin-cold-start cost, accepted deliberately. Forecloses: any workflow that
+treats knowledge as current.
+
+**Evidence.** The staleness is verified (all four documents matched the
+bootstrap commit, not HEAD). The connector's behaviour is verified against
+Anthropic's published documentation. That removal beats a refresh rule is
+derived until a cold session actually suffers the thin start.
+
 ## D-0011 — ANNEALING.md dissolves into a charter section
 
 - **Date:** 2026-07-27
@@ -82,7 +208,8 @@ a real birth session is derived until `inkextract`.
 ## D-0009 — Project knowledge holds a curated subset, not the repo
 
 - **Date:** 2026-07-27
-- **Status:** accepted; knowledge set amended by D-0010
+- **Status:** superseded by D-0012 (knowledge holds nothing mutable); set
+  previously amended by D-0010
 
 **Context.** Project knowledge is a flat namespace, discovered while executing
 `BOOTSTRAP.md` §4 for this repo.

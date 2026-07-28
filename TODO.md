@@ -49,12 +49,10 @@ Open questions belong in `PROGRESS.md` §5.
 - [ ] **First periodic review of this repo** — exercise the charter's
       Annealing section on its author. Trigger: sessions accumulating with no
       `DECISIONS` entry behind them.
-- [ ] **State when project-knowledge copies are refreshed** — found stale by
-      one commit this session (verified): all four living documents in
-      knowledge matched the bootstrap commit, not HEAD. No rule obliges a
-      re-upload after a commit changes a file knowledge holds; the mirroring
-      rule binds only charter ↔ instructions. Every instantiation inherits
-      this, and it worsens with project age.
+- [x] **State when project-knowledge copies are refreshed** — dissolved rather
+      than answered: D-0012 removes mutable documents from knowledge entirely,
+      so no refresh rule is needed. Removing the thing that goes stale beat
+      regulating its staleness.
 - [ ] **Resolve the prose-convention discrepancy** — `ENVIRONMENT.md` declares
       one sentence per line; every file in the repo wraps at 80 columns with
       sentences sharing lines. A settled Environment axis contradicted by
