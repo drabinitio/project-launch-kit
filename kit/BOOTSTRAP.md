@@ -49,8 +49,13 @@ that produce placeholders:
       them permanently without collision.
 - [ ] **`launch_kit/` is never edited from here on.** It is the frozen
       provenance record; the charter is what governs.
-- [ ] Fill the charter's source-of-truth clause with the repo URL. This is the
-      anchor every later session's upload is checked against.
+- [ ] Fill the charter's source-of-truth clause with the repo URL. **Read it
+      from `.git` if a remote is already configured; ask for it if not**; either
+      way, confirm it with the user before writing it in. It stays generic in
+      the template precisely so that it is asked, not assumed.
+      The value is frozen here, which is what makes it an anchor: every later
+      session compares its upload's remote against *this recorded string*, not
+      against one re-derived from the same `.git` it is checking.
 - [ ] Stamp the charter header with the kit version and date — a **provenance
       record, not a contract**. The kit does not reach back into the project,
       and later kit versions impose nothing.

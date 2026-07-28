@@ -66,7 +66,7 @@ the authority and is not restated here. The kit is the one project permitted to
 reference the kit as its governing document, since it *is* the kit.
 
 The source of truth is the repo at
-**https://github.com/{owner}/project-launch-kit** — the anchor a session-start
+**https://github.com/drabinitio/project-launch-kit** — the anchor a session-start
 upload is checked against: remote URL, HEAD hash, branch, dirty state reported
 (identity **verified**), currency **attested** by the user confirming the hash.
 **Project knowledge holds nothing mutable** (D-0012); the living documents live

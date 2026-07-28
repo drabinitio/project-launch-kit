@@ -117,10 +117,15 @@ None yet.
   D-0014 rather than left to read as foresight. (4) The founding principle
   issued **no veto** this session, so it stays provisional at two — recorded
   because a run of non-vetoes is itself the decoration test accumulating
-  evidence.
+  evidence. (5) Assistant orientation miss, corrected in session: the charter's
+  repo-URL placeholder was flagged as a gap for the user to fill when the
+  uploaded zip's `.git` carried the remote all along — proposing before
+  inspecting evidence already in hand, which is what the orient rule exists to
+  prevent. Fixed by reading it, and by making the birth step read `.git` first
+  and ask second.
 - **Next:** instantiate `inkextract` — now the test of a materially different
-  launch procedure, not the one v0.2 described; fill the charter's `{owner}`
-  URL placeholder; resolve the prose-convention discrepancy.
+  launch procedure, not the one v0.2 described; resolve the prose-convention
+  discrepancy.
 
 ### 2026-07-27 — v0.2: flat kit, annealing folded into the charter
 - **Did:** restructured for the deployment model the user defined — a human
