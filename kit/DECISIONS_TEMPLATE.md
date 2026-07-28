@@ -16,7 +16,10 @@ Newest first. Append-only: superseded decisions are **marked, not deleted**.
 **Decision.** {What was chosen, stated so that it forbids the alternatives.}
 
 **Alternatives rejected.** *{Alternative}* — {its appeal}; lost because {…}.
-{At least one, always.}
+{At least one, always. For a decision recorded retroactively — chartering a
+project that predates this file — reconstruct the alternative only if it is
+honestly reconstructable; otherwise write "alternative not recorded at the
+time." A visible gap beats a plausible fabrication.}
 
 **Consequences.** Easier: {…}. Harder: {…}. Forecloses: {…}.
 

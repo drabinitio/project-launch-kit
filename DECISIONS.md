@@ -6,6 +6,55 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0015 — The kit is self-describing; birth reads existing practice first
+
+- **Date:** 2026-07-27
+- **Status:** accepted
+
+**Context.** Two gaps with one cause — the kit meeting reality outside its
+birth assumptions. First: the human launch steps lived in this repo's root
+`README.md`, which does not travel into `launch_kit/`, so an instantiated
+project carried the in-chat half of the procedure without the steps that
+precede any chat, and sharing `kit/` would have shared the same hole. Second:
+`BOOTSTRAP.md` silently assumed greenfield ("create the local folder; git
+init"), while the first real subject, `inkextract`, arrives with files,
+history, and practice — a project to be *chartered*, not born.
+
+**Decision.** The launch procedure moves into `kit/README.md`, so the kit
+describes itself wherever it lands, with a step-zero fork: new project
+(create, init) or existing project (start from the repo as it stands). The
+root `README.md` becomes the development project's own — including the plain
+caveat that this repo was never launched by any version of the procedure it
+ships. `BOOTSTRAP.md` becomes evidence-first: an inventory step before the
+walk; practice observed enters as candidate axis answers ("settled by
+practice" with the observation recorded, or provisional with examination as
+the settling condition — a strong prior, never an automatic answer);
+retroactive `DECISIONS` entries reconstruct the rejected alternative only when
+honestly reconstructable, writing "alternative not recorded at the time"
+otherwise; existing documents are absorbed, never overwritten.
+
+**Alternatives rejected.** *Keep the launch steps in the root README* — lost
+because the instructions sat in the one file that does not deploy. *Duplicate
+them in both READMEs* — lost as a divergence machine; one statement, one
+place. *Treat brownfield as out of scope and require a clean folder* — lost
+because it would demand cosmetic re-creation of real projects, destroying
+history that is exactly the evidence the walk needs; the first real test case
+would have failed the precondition.
+
+**Consequences.** Easier: `launch_kit/` is complete wherever it lands; the kit
+can be handed to someone as one folder; `inkextract` can be chartered as it
+is. Harder: two READMEs to keep truthful about their separate subjects.
+Narrows D-0010: the unique-basename-forever rule relaxes to per-directory —
+its rationale was the flat knowledge namespace, which D-0012/D-0014 removed as
+a deployment target; paths are the namespace now, and `README.md` beside
+`launch_kit/README.md` never collides. The `_TEMPLATE` suffixes keep their
+re-grounded purpose untouched.
+
+**Evidence.** The missing-instructions gap is structurally checked (the file
+sets are inspectable). The greenfield assumption is verified as a mismatch
+against `inkextract`'s recorded state in `TODO.md`. The brownfield procedure
+itself is derived until `inkextract` runs it.
+
 ## D-0014 — Instantiated projects vendor the kit at `launch_kit/`
 
 - **Date:** 2026-07-27

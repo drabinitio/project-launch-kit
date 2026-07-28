@@ -1,0 +1,58 @@
+# project-launch-kit
+
+A kit for **launching** a project that uses a Claude Project as the working
+interface and a Git repo as the source of truth. If you are reading this inside
+a `launch_kit/` folder, it is the frozen copy your project was born from —
+lineage, not authority; your project's charter governs.
+
+The kit's product is **coverage, not completion**: eleven axes a project must
+take a position on, where "not applicable, because —" closes an axis just as
+well as an answer, and an honest *open* beats a plausible placeholder. It is a
+**launcher, not a governor** — it acts once, at birth, and is never consulted
+again; the version stamped into a charter is provenance, not a contract.
+
+## Launching a project — do this
+
+_Steps 0–5 happen on your machine with no assistant present; that is why they
+are written here, in the kit itself, rather than assumed._
+
+0. **Start from the repo the project actually has.**
+   - *New project:* create the local folder and `git init` it.
+   - *Existing project:* start from the repo as it stands, history and all.
+     Nothing is reorganized before the walk — the current state is evidence
+     the walk needs to read, not clutter to clean up first.
+1. **Copy this `kit/` folder into the repo, renamed `launch_kit/`.** That
+   frozen copy is the project's provenance record — it is what the charter's
+   version stamp refers to. Never edit it afterwards.
+2. **Zip the repo** (the whole folder, `launch_kit/` included).
+3. **Create the Claude project.** It starts empty and stays that way: project
+   knowledge gets nothing mutable. Custom instructions are filled at step 6.
+4. **Open its first chat and upload the zip**, with a message along the lines
+   of: *"New project — walk me through `launch_kit/BOOTSTRAP.md`,"* or for an
+   existing repo: *"Charter this project — walk me through
+   `launch_kit/BOOTSTRAP.md`."*
+5. **Walk the axes with the assistant** — `BOOTSTRAP.md` drives from here:
+   inventory first, dispositions on all eleven axes, repo skeleton, seeded
+   living documents.
+6. **Paste the finished charter into custom instructions**, and confirm the
+   repo URL recorded in its source-of-truth clause.
+7. **Publish from GitHub Desktop** and make the bootstrap commit.
+
+From then on the project runs on its own charter, which carries **The working
+session** and **Annealing** sections — and the kit is never consulted again.
+
+## What is in here
+
+```
+AXES.md                 the spine: eleven axes, dispositions, settling schedule
+BOOTSTRAP.md            the birth session — the in-chat half of the launch
+CHARTER_TEMPLATE.md     becomes PROJECT_CHARTER.md; carries the working-session
+                        and Annealing sections
+PROGRESS_TEMPLATE.md TODO_TEMPLATE.md DECISIONS_TEMPLATE.md
+ENVIRONMENT_TEMPLATE.md
+                        become the four living documents at repo root
+```
+
+The `_TEMPLATE` suffix exists so a template and the document instantiated from
+it never collide — the vendored kit sits beside the living documents in one
+repo for the life of the project.

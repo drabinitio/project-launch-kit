@@ -22,7 +22,9 @@ Open questions belong in `PROGRESS.md` §5.
       `_TEMPLATE` suffixes now enforce the rule structurally (D-0010).
 
 - [ ] **Instantiate `inkextract` from the kit**
-  - **Where:** new repo, `kit/BOOTSTRAP.md` walked start to finish
+  - **Where:** the existing `inkextract` repo — `kit/README.md` steps 0–7,
+    then `kit/BOOTSTRAP.md` walked start to finish; chartered, not born
+    (D-0015)
   - **Why:** nothing in the kit has survived contact with a real launch; this is
     the first evidence above derived tier. `inkextract` is a good first subject —
     it already has a founding principle with vetoes (structure decides *where*,

@@ -12,7 +12,7 @@ Updated in the same commit as the change it describes.
 | Bootstrap procedure | built | not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
 | Annealing discipline | built | in the charter since v0.2 (D-0011); not yet exercised | two triggers; rationale in D-0004 |
 | Working-session procedure | built | moved into the charter v0.3 (D-0013) | seven steps; deliver and ship are separate |
-| Human launch procedure | built | not yet followed | `README.md` §Launching a project; steps 1–5 precede any chat |
+| Human launch procedure | built | not yet followed | `kit/README.md`, so it travels in `launch_kit/`; step-zero fork for existing repos (D-0015) |
 | Living-document templates | built | shapes observed in `affective-dynamics` | four, `*_TEMPLATE.md` at kit root since v0.2 (D-0010) |
 | The kit's own charter + living docs | built | self-instantiated 2026-07-27 | this file among them |
 | Claude project (instructions + knowledge) | built | knowledge emptied of mutable content 2026-07-27 (D-0012) | charter in instructions; source of truth is the session zip alone |
@@ -88,6 +88,30 @@ None yet.
   reference is a dead link in practice and (b) is required.
 
 ## 6. Journal
+
+### 2026-07-27 — kit made self-describing; brownfield birth designed
+- **Did:** moved the launch procedure into `kit/README.md` with a step-zero
+  greenfield/brownfield fork; rewrote the root `README.md` as the development
+  project's own, stating plainly that this repo was never launched by any
+  version of the procedure it ships; made `BOOTSTRAP.md` evidence-first —
+  inventory before the walk, practice as candidate axis answers, settled-by-
+  practice and provisional-pending-examination dispositions, absorb-never-
+  overwrite for existing documents; added the retroactive-entry honesty rule
+  to `DECISIONS_TEMPLATE.md` (D-0015). D-0010's unique-basename rule narrowed
+  to per-directory, its flat-namespace rationale having been removed by
+  D-0012/D-0014.
+- **Found:** (1) The launch instructions sat in the one file that does not
+  deploy — root `README.md` does not travel into `launch_kit/`, so every
+  instantiated project would have carried the in-chat half of the procedure
+  without the half that precedes any chat (structurally checked; user-caught).
+  (2) The root README was historically inaccurate by construction: it
+  described a launch procedure this repo never followed and no longer ships
+  (user-caught). (3) `BOOTSTRAP.md`'s greenfield assumption failed its very
+  first subject — `inkextract` arrives with files, history, and two vetoes
+  already issued; chartered, not born (verified against `TODO.md`).
+- **Next:** ship, commit, then instantiate `inkextract` — the walk must
+  follow `kit/README.md` and `BOOTSTRAP.md` as written, recording friction as
+  kit defects; resolve the prose-convention discrepancy.
 
 ### 2026-07-27 — v0.3: the deployment model, and discipline finds its home
 - **Did:** three decisions in one restructuring. **D-0012** — project knowledge

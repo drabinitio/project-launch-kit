@@ -1,9 +1,10 @@
 # Bootstrap — the birth session
 
-The in-chat half of launching a project. The human steps that come *before* this
-— create the folder, vendor the kit, zip it, create the project — are in the
-kit repo's `README.md`, because they happen with no assistant present to ask.
-This file picks up at the first chat, with the new repo's zip uploaded.
+The in-chat half of launching a project. The human steps that come *before*
+this — start from the repo the project has, vendor the kit, zip it, create the
+project — are in the kit's own `README.md`, beside this file, because they
+happen with no assistant present to ask. This file picks up at the first chat,
+with the repo's zip uploaded.
 
 The output is **not** a finished charter. It is a charter with honest
 dispositions, a populated `PROGRESS.md` §5, and a first commit that makes the
@@ -14,15 +15,32 @@ open, with what would settle it. It does **not** get a plausible placeholder. A
 fabricated answer looks settled and therefore stops getting revisited, which is
 strictly worse than a visible gap.
 
-**Birth is an ordinary working session** whose task happens to be instantiation.
-Same source of truth, same delivery, same conduct as every session after it —
-there is no special birth pathway to get wrong.
+**Birth is an ordinary working session** whose task happens to be
+instantiation. Same source of truth, same delivery, same conduct as every
+session after it — there is no special birth pathway to get wrong.
 
-## 1. Orient
+**A project with existing files is chartered, not born.** Its practice is
+evidence: conventions in the filenames, terminology in the identifiers,
+architecture implicit in the layout, constraints already hit and worked
+around. The walk reads that evidence before asking anything — re-litigating
+working practice from zero wastes the project's history, but rubber-stamping
+every habit as settled skips the examination that makes a disposition worth
+writing down. Both failure modes are real; the inventory below exists to hold
+the line between them.
+
+## 1. Orient — inventory what exists
 
 - [ ] Confirm the zip contains `launch_kit/` and an initialized Git repo.
       Report what was inspected, as any session would.
 - [ ] Read `launch_kit/AXES.md` before proposing anything.
+- [ ] **Inventory the repo as found**, before the walk: file tree and naming
+      scheme; git history depth and what the messages reveal about working
+      habits; any existing documentation (`README`, notes, design docs) and
+      what it already answers; terminology in use in identifiers and prose;
+      constraints visibly worked around. For a greenfield repo this step is
+      one line — "empty but for `launch_kit/`" — and costs nothing.
+- [ ] State the inventory's findings **as candidate axis answers**, tagged
+      honestly: practice observed is evidence, not yet a disposition.
 
 ## 2. Walk the axes
 
@@ -30,6 +48,19 @@ Go through `AXES.md` in order. For each, record a disposition — settled,
 provisional, or open — in the charter. Expect identity, uncertainty,
 terminology, and architecture to be open or provisional; that is the normal
 birth state, not an incomplete setup.
+
+Where the inventory found practice, the walk examines it rather than asking
+from zero. A convention the project already follows may settle an axis — the
+disposition is then *settled by practice*, with the `DECISIONS.md` entry
+recording what was observed. A habit that has never been examined enters as
+*provisional*, with the examination as its settling condition. Existing
+practice is a strong prior, never an automatic answer.
+
+Decisions the project made before it had a `DECISIONS.md` are recorded
+retroactively where they are load-bearing. The rejected alternative is
+reconstructed only if it is honestly reconstructable; otherwise the entry says
+**"alternative not recorded at the time"** — a visible gap, which beats a
+plausible fabrication (see `DECISIONS_TEMPLATE.md`).
 
 Two questions worth asking out loud during the walk, because they are the ones
 that produce placeholders:
@@ -47,6 +78,12 @@ that produce placeholders:
       documents. The suffix exists so a template and the document instantiated
       from it never share a basename, and so the vendored kit can sit beside
       them permanently without collision.
+- [ ] **Existing documents are absorbed, never overwritten.** A repo that
+      already has a `README.md`, a `TODO.md`, or notes keeps their content:
+      it is folded into the instantiated documents, with anything superseded
+      marked rather than deleted. The pre-charter documents are exactly the
+      evidence the walk just read; clobbering them destroys the record of
+      what the project knew before it had a charter.
 - [ ] **`launch_kit/` is never edited from here on.** It is the frozen
       provenance record; the charter is what governs.
 - [ ] Fill the charter's source-of-truth clause with the repo URL. **Read it
