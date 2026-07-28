@@ -1,5 +1,9 @@
 # project-launch-kit
 
+**Kit version: 0.4** — the string `BOOTSTRAP.md` stamps into a new charter.
+The changelog lives in the kit repo's root `README.md`; a vendored copy is
+frozen at this version by definition.
+
 A kit for **launching** a project that uses a Claude Project as the working
 interface and a Git repo as the source of truth. If you are reading this inside
 a `launch_kit/` folder, it is the frozen copy your project was born from —

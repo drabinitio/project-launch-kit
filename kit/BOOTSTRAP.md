@@ -90,12 +90,20 @@ that produce placeholders:
       from `.git` if a remote is already configured; ask for it if not**; either
       way, confirm it with the user before writing it in. It stays generic in
       the template precisely so that it is asked, not assumed.
-      The value is frozen here, which is what makes it an anchor: every later
-      session compares its upload's remote against *this recorded string*, not
-      against one re-derived from the same `.git` it is checking.
-- [ ] Stamp the charter header with the kit version and date — a **provenance
-      record, not a contract**. The kit does not reach back into the project,
-      and later kit versions impose nothing.
+      **If the repo is not yet published, the URL may not exist to be known.**
+      Do not manufacture one and do not churn deliveries over it: record the
+      clause as *open, settled by publication (§6)*, and close it there in the
+      bootstrap commit. An unpublished repo has no anchor yet, and saying so is
+      the honest disposition.
+      The value, once written, is frozen — every later session compares its
+      upload's remote against *this recorded string*, not against one
+      re-derived from the same `.git` it is checking.
+- [ ] Stamp the charter header with the kit version — **read it from
+      `launch_kit/README.md`'s first lines** — and the date. A **provenance
+      record, not a contract**: the kit does not reach back into the project,
+      and later kit versions impose nothing. If the vendored copy carries no
+      version (kits frozen before v0.4 did not), record the file dates and say
+      so rather than inventing a number.
 - [ ] `.gitignore` — build outputs, checkpoints, exports, large data. If
       committed outputs are deliberate regression baselines, that is a
       `DECISIONS.md` entry stating why, not a silent exception.
@@ -140,8 +148,14 @@ that produce placeholders:
 
 ## 6. GitHub
 
-- [ ] Publish from GitHub Desktop. Public or private — the choice forces the
-      license decision.
+- [ ] **Ask, don't infer: public or private?** This is a fact only the user
+      holds — never probe the URL to find out; a private repo and a
+      nonexistent one return the same absence. Public fires the license
+      trigger, and `LICENSE` lands in the same push; private leaves a recorded
+      deferral in place.
+- [ ] Publish from GitHub Desktop.
+- [ ] **Close the anchor** if §3 left it open: write the now-real URL into the
+      charter's source-of-truth clause as part of the bootstrap commit.
 - [ ] CI only once there is something to check. CI runs what the pre-ship
       checklist runs; it is the same discipline, automated, and it is not a
       substitute for the checklist.

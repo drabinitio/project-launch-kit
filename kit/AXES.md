@@ -99,13 +99,24 @@ commit was inspected, a connector-synced copy cannot be the source of truth.**
 Where neither holds — reading and advising on a large codebase, or consulting a
 *different* repo as reference — it is the better instrument.
 
-**Session-start check, stated to its real strength.** From a zip carrying
-`.git`, the assistant reads the remote URL (must match the charter's anchor),
-HEAD hash, branch, and whether the tree is dirty, and reports them. That is
-**identity verified**. Currency is **attested by the user**, who confirms the
-hash — a private repo cannot be fetched for comparison. Written loosely, this
-check invites a session to claim a verification it structurally cannot
-perform.
+**Session-start check: the assistant reads, reports, and briefs — the user
+only uploads.** From the zip's `.git`, read the remote URL (must match the
+charter's anchor — identity **verified**), HEAD hash, branch, and dirty state,
+and **state them as a briefing**: what the last commit is, what the log says
+happened since the previous session, what the living documents say is open.
+**The uploaded zip is the attestation of current state.** Never ask the user
+to confirm a hash, recall whether something was committed or pushed, or vouch
+for currency from memory — the check exists to relieve memory, not to tax it,
+and the repo can be asked directly. If repo state matters mid-session, **ask
+for a fresh zip, not for a recollection**; if it does not matter enough to
+warrant one, proceed on the last zip and say so.
+
+**Never probe the anchor.** Do not fetch the recorded URL to establish repo
+state, visibility, or existence — a private repo returns the same absence as a
+nonexistent one, and the probe manufactures ambiguity a question dissolves.
+Facts only the user holds — visibility, publication intent, licensing — are
+**asked for, never probed**. The URL is a comparison string for the identity
+check, not an endpoint.
 
 ## 3. Delivery — settles at birth
 
@@ -209,6 +220,14 @@ principle cannot be shown to forbid anything before it has had the chance. So
 the honest birth state is a *candidate* principle marked provisional, with the
 veto log as the mechanism that promotes it — or exposes it. A tagline that never
 vetoed anything is information about the project, not a defect in the setup.
+
+**Exception, for chartered projects:** the retrospection may already be done.
+A documented veto log at charter time — alternatives rejected, with their
+costs recorded — settles the axis on the spot, because the decoration test has
+already been passed. Provisional is for principles that have not yet forbidden
+anything, not a waiting period imposed on ones that demonstrably have.
+(Observed at the first instantiation: the walk had to override the default to
+record what the project's own `METHOD.md` had already proven.)
 
 ## 9. Uncertainty — settles late
 

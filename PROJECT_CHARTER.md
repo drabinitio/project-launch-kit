@@ -76,12 +76,17 @@ departures and want a `DECISIONS.md` entry._
   holds nothing mutable** — the living documents live in the repo alone, so
   there is no second copy to go stale. Never reconstruct a file from search
   chunks, a summary, or a connector-synced snapshot in order to edit it.
-- **Check the upload at session start, claiming only what it proves.** Read
-  `.git` and report the remote URL — which must match the anchor above — the
-  HEAD hash, the branch, and whether the tree is dirty. That is identity
-  **verified**. Currency is **attested by the user**, who confirms the hash; a
-  private repo cannot be fetched for comparison, and no session may imply
-  otherwise.
+- **Check the upload at session start; the user only uploads.** Read `.git`
+  and report the remote URL — which must match the anchor above (identity
+  **verified**) — the HEAD hash, branch, and dirty state, as a **briefing**:
+  last commit, what the log says happened since the previous session, what the
+  living documents say is open. **The uploaded zip is the attestation of
+  current state** — never ask the user to confirm a hash or recall what was
+  committed or pushed; if repo state matters mid-session, ask for a fresh zip,
+  not a recollection. **Never probe the anchor:** do not fetch the URL to
+  establish state, visibility, or existence — it is a comparison string, not
+  an endpoint. Facts only the user holds — visibility, publication intent,
+  licensing — are asked for, never probed.
 - **Orient before proposing.** Inspect `kit/` (the deliverable), the four living
   documents, and the matching `PROGRESS.md` / `TODO.md` sections — and **state
   what you inspected**. Evidence already in hand is inspected before a gap is

@@ -6,6 +6,76 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0017 — v0.4: fixes earned by the first instantiation
+
+- **Date:** 2026-07-28
+- **Status:** accepted
+
+**Context.** `inkextract` was chartered — the kit's first real use. The walk
+itself went well: the brownfield path fired correctly against a "new project"
+misdescription, the inventory produced findings invisible from the file tree,
+settled-by-practice fired in two distinct modes, axis 9 stayed open with an
+explicit refusal to invent, and the missing version string was recorded as a
+gap rather than placeholdered. Four defects came back, and a fifth surfaced in
+the retrospective conversation.
+
+**Decision — four fixes and one deferral.**
+
+*Version string (verified — the stamp had nothing to dereference).*
+`kit/README.md` now opens with the kit version; `BOOTSTRAP.md`'s stamping step
+reads it from there, and says what to do when a pre-v0.4 vendored copy carries
+none. The defect was introduced by D-0015's README split, which moved the
+launch steps into the kit but left the changelog behind; found within hours of
+shipping.
+
+*Anchor sequencing (verified — caused three-overlay churn).* §3 may now record
+the source-of-truth clause as *open, settled by publication*, closed in §6 as
+part of the bootstrap commit. An unpublished repo has no URL to know, and the
+old text demanded one three sections before it could exist.
+
+*The check taxes the wrong resource (user-caught, design-level).* "Currency is
+attested by the user, who confirms the hash" asked a human to hold a hex
+string in mind — leaning the system's one human-attested fact on human memory,
+the exact resource the kit exists to relieve. Rewritten in `AXES.md` axis 2,
+the template, and this charter: **the uploaded zip is the attestation of
+current state**; the assistant reads `.git` and briefs the user — last commit,
+what happened since, what is open — never the reverse. If repo state matters
+mid-session, ask for a fresh zip, not a recollection. Companion rule from the
+same launch: **never probe the anchor** — a private repo and a nonexistent one
+return the same absence, so fetching manufactures ambiguity a question
+dissolves; facts only the user holds are asked for, never probed. §6 gains
+"ask, don't infer: public or private?" accordingly.
+
+*Founding-principle default wrong for brownfield (verified — the walk had to
+override it).* Axis 8 gains the exception: a documented veto log at charter
+time settles the axis; provisional is for principles that have not yet
+forbidden anything.
+
+*Deferred:* the "settled by evidence" disposition the walk coined for runtime
+(one occurrence; a category waits for a second), and PAT-based currency
+verification (settling trigger: attestation actually fails once, checkably).
+
+**Alternatives rejected.** *Version string as a separate `VERSION` file* —
+lost: one more file to forget, and `kit/README.md` is already the file a human
+reads first. *Fixing the check by adding a GitHub token* — lost for now: it
+converts a question answered by an upload into a credential-management burden,
+and the failure it guards against has never occurred; trigger recorded.
+*Treating the 404 detour as an epistemics failure* — lost on the transcript:
+the assistant never over-claimed, and said so in so many words; the defect was
+probing for a fact the user held, which the never-probe rule addresses.
+
+**Consequences.** Easier: the stamp dereferences; unpublished repos charter
+without churn; session start is a briefing the user receives instead of a quiz
+they take. Harder: nothing identified. Forecloses: nothing — both deferrals
+carry named reopening conditions.
+
+**Evidence.** The four defects are verified against the `inkextract`
+transcript and this repo's own files. The placement premise took its first
+verified dent in the same launch: the never-imply-fetch clause was present in
+the instantiated charter and did not prevent the probe — charter placement is
+necessary, not sufficient, which D-0011/D-0013 assumed but never claimed. The
+fixes' efficacy is derived until the next launch exercises them.
+
 ## D-0016 — This repo's charter inlines axes 1–5; the delegation exemption ends
 
 - **Date:** 2026-07-27

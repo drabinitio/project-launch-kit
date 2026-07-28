@@ -23,7 +23,12 @@ birth, and is never consulted again — including by itself.
 
 ## This repo's own status
 
-**v0.3 — nothing here has survived contact with a real launch.** Everything is
+**v0.4 — one real launch survived: `inkextract` was chartered 2026-07-27/28.**
+The walk worked; four defects came back and are fixed below. Most claims
+remain at derived tier, but the brownfield path, the inventory step,
+settled-by-practice, and the honest-gap discipline now have verified
+instances. First greenfield launch and the first annealing review remain
+unexercised. Everything is
 at *derived* tier: reasoned from four observed projects, not tested by
 launching one. First instantiation (`inkextract`) is the next item in
 `TODO.md`, and friction it encounters is a kit defect to record, not to work
@@ -56,6 +61,7 @@ one.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.4 | 2026-07-28 | Fixes earned by the first instantiation (`inkextract`): kit version string carried in `kit/README.md` and read by the stamping step; source-of-truth anchor may be born open and settled by publication; session-start check inverted — the uploaded zip is the attestation, the assistant briefs the user, never asks them to confirm a hash or recall repo state; never-probe-the-anchor and ask-don't-infer rules; axis 8 veto-log exception for chartered projects (D-0017). |
 | 0.3 | 2026-07-27 | Kit vendored into each project as `launch_kit/`; birth is an ordinary working session (D-0014). Working-session procedure moved from `BOOTSTRAP.md` into the charter, with the placement rule generalized into axis 1 (D-0013). Project knowledge holds nothing mutable; repo URL anchors the charter; session-start identity check; connectors ruled out as sources of truth (D-0012). Launch instructions moved into `kit/README.md` with a greenfield/brownfield fork; brownfield birth made evidence-first (D-0015). |
 | 0.2 | 2026-07-27 | Flat kit mirroring project knowledge; templates renamed `*_TEMPLATE.md` at kit root; `ANNEALING.md` dissolved into the charter's Annealing section; `BOOTSTRAP.md` rewritten around kit-into-knowledge deployment; delivery handover split into its own working-session step; overlay-cannot-delete rule added to axis 3. |
 | 0.1 | 2026-07-27 | Initial baseline: eleven axes with kit-asserts/project-answers split; three-state dispositions; bootstrap and annealing procedures; four living-document templates; self-instantiation with eight bootstrap decisions. |

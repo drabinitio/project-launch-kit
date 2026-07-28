@@ -12,7 +12,7 @@ Updated in the same commit as the change it describes.
 | Bootstrap procedure | built | not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
 | Annealing discipline | built | in the charter since v0.2 (D-0011); not yet exercised | two triggers; rationale in D-0004 |
 | Working-session procedure | built | moved into the charter v0.3 (D-0013) | seven steps; deliver and ship are separate |
-| Human launch procedure | built | not yet followed | `kit/README.md`, so it travels in `launch_kit/`; step-zero fork for existing repos (D-0015) |
+| Human launch procedure | built | **followed once** — `inkextract` chartered 2026-07-27/28 (verified) | `kit/README.md`; step-zero fork exercised on the existing-repo branch |
 | Living-document templates | built | shapes observed in `affective-dynamics` | four, `*_TEMPLATE.md` at kit root since v0.2 (D-0010) |
 | The kit's own charter + living docs | built | self-instantiated 2026-07-27 | this file among them |
 | Claude project (instructions + knowledge) | built | knowledge emptied of mutable content 2026-07-27 (D-0012) | charter in instructions; source of truth is the session zip alone |
@@ -88,6 +88,39 @@ None yet.
   the two were never the same text playing the same role.
 
 ## 6. Journal
+
+### 2026-07-28 — v0.4: what the first launch taught
+- **Did:** shipped the four fixes `inkextract` earned (D-0017): version string
+  in `kit/README.md` read by the stamping step; anchor may be born open and
+  settled by publication; session-start check inverted — **the uploaded zip is
+  the attestation of current state**, the assistant reads `.git` and briefs
+  the user, and never asks a human to confirm a hash or recall what was
+  committed; never-probe-the-anchor and ask-don't-infer (public/private) rules
+  in axis 2, the template, this charter, and `BOOTSTRAP.md` §6; axis 8 gains
+  the chartered-project veto-log exception. Deferred with named triggers: the
+  "settled by evidence" category (needs a second occurrence) and PAT-based
+  currency verification (trigger: attestation checkably fails once).
+- **Found:** (1) The launch went well where it was most expected to snag —
+  brownfield correction of a "new project" misdescription, an inventory with
+  findings invisible from the tree, settled-by-practice in two modes, axis 9
+  held open with an explicit refusal to invent (verified, transcript).
+  (2) First verified dent in the placement premise: the never-imply-fetch
+  clause was in the instantiated charter and did not prevent the probe.
+  Placement is necessary, not sufficient — D-0011/D-0013 assumed this without
+  claiming it, and now it is measured. (3) The check design taxed the wrong
+  resource: it asked the user to confirm a hash from memory — in a system
+  whose reason for existing is that documents remember so the human does not
+  have to (user-caught, design-level). The fix inverts the arrow: session
+  start is a briefing the user receives, not a quiz they take. (4) The
+  assistant's initial diagnosis of the `inkextract` ending was wrong — it
+  assumed an epistemics failure; the transcript showed the tiers were kept
+  scrupulously and the defect was probing for a user-held fact. Corrected on
+  evidence (verified). (5) The retroactive "alternative not recorded at the
+  time" rule never fired — all eight reconstructions succeeded — and the
+  annealing review remains unexercised anywhere. Both still untested.
+- **Next:** repaste the charter (check clause changed); commit; bring v0.4's
+  `kit/` into `inkextract` is **not** done — launcher, not governor: its
+  frozen copy stays; the prose-convention discrepancy remains parked.
 
 ### 2026-07-27 — charter made self-contained; delegation exemption ends
 - **Did:** inlined axes 1–5 into `PROJECT_CHARTER.md`, ending the standing
