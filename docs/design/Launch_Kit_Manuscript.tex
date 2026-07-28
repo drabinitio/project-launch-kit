@@ -1,0 +1,750 @@
+\documentclass[12pt]{article}
+
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue!50!black, urlcolor=blue!50!black}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{enumitem}
+
+% ---------------------------------------------------------------------
+% DOCUMENT VERSION
+%   Single source of truth. When iterating: bump \docversion below and
+%   record the revision in the history table on page 1.
+%   Mechanics inherited from pointcloud-uncertainty's design document.
+% ---------------------------------------------------------------------
+\newcommand{\docversion}{01}
+\newcommand{\docstatus}{draft}   % "draft" | "final"
+
+% Revision history (also printed as a table on page 1)
+%   01 -- initial manuscript: the axis model, governing-document
+%         architecture, memory model, annealing, birth, provenance,
+%         delivery, evidence discipline, retrofit tools, and the three
+%         case studies (self-instantiation, inkextract, mtiar), written
+%         at kit v0.4.
+% ---------------------------------------------------------------------
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small Launch Kit Manuscript v\docversion}
+\fancyfoot[C]{\small\thepage}
+\fancyfoot[R]{\small\itshape \docstatus}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfoot[L]{\small Launch Kit Manuscript v\docversion}%
+  \fancyfoot[C]{\small\thepage}%
+  \fancyfoot[R]{\small\itshape \docstatus}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0.4pt}%
+}
+
+\newcommand{\kitversion}{0.4}
+
+\title{The Project Launch Kit:\\
+Coverage, Not Completion\\[4pt]
+\large A design record of a discipline for launching human--AI development projects}
+\author{Rye Waldman, PhD\\
+\small with Claude (Anthropic)}
+\date{July 2026 \quad---\quad kit version \kitversion}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This document records the design of the \emph{project launch kit}: a small
+set of versioned documents for starting a development project that uses a
+Claude Project as the working interface and a Git repository as the source
+of truth. The kit's central claim is that working discipline should be
+installed as versioned documents rather than transmitted by habit or
+example, because example loses whatever the reader fails to notice. Its
+product is \emph{coverage, not completion}: eleven axes every project must
+take a position on, where an honest \emph{open} beats a plausible
+placeholder and ``not applicable, because---'' closes an axis as well as an
+answer does. The kit is a \emph{launcher, not a governor}: it acts once, at
+birth, and is never consulted again. This manuscript documents the axis
+model and its three-state dispositions; the governing-document architecture
+and the placement rule that determines whether a rule ever fires; the
+memory model (``the repo remembers, the assistant reads, the user
+decides'') and its session-start briefing; the annealing process by which
+open positions settle; the birth procedure for both empty and existing
+repositories; the provenance mechanism, including content-hash
+identification between mutually unreachable private repositories; the
+delivery and evidence disciplines; and four retrofit tools for projects
+that predate the kit. Three case studies ground the claims: the kit's own
+self-instantiation, the chartering of an image-processing project
+(\emph{inkextract}), and a reference-standard governance review of a
+satirical writing project (\emph{mtiar}). A defect ledger records what the
+first days of real use broke, and why each break improved the design.
+\end{abstract}
+
+\tableofcontents
+
+\bigskip
+\noindent\textbf{Revision History}\nopagebreak
+
+\begin{center}
+\begin{tabular}{|c|p{11.5cm}|}
+\hline
+Version & Summary \\
+\hline
+01 & Initial manuscript: axis model, governing-document architecture,
+     memory model, annealing, birth (greenfield and brownfield),
+     provenance and manifest identification, delivery mechanics, evidence
+     discipline, retrofit tools, three case studies, defect ledger.
+     Written at kit v0.4. \\
+\hline
+\end{tabular}
+\end{center}
+
+\clearpage
+
+\section{From Example to Instrument}
+\label{sec:example}
+
+Nine projects preceded this one, developed conversationally with an AI
+assistant across many chat sessions. Each accumulated working discipline
+the hard way: conventions about how sessions start, how changes are
+delivered, how decisions are recorded, what counts as evidence. By the
+fourth or fifth project a natural shortcut suggested itself --- start the
+next project by uploading the last few repositories and saying \emph{work
+like these}.
+
+That shortcut is the failure the kit exists to prevent. Transmission by
+example loses whatever the reader fails to notice, and the loss is
+invisible precisely because nothing marks it. The failure is not a
+badly-filled template; it is a whole dimension nobody remembered to have a
+position on. The kit's own founding conversation supplied the worked
+demonstration: the initial enumeration of ``universal'' project dimensions
+omitted the entire \emph{conduct} axis --- how the assistant and the human
+actually behave toward each other and toward evidence --- and the omission
+was recovered only by accident. The people who had lived that discipline
+across four projects could not see it well enough to list it.
+
+The alternative to example is an instrument: an explicit enumeration of
+the dimensions a project must address, delivered as versioned documents,
+with a mechanism for honestly recording which dimensions remain
+unresolved. Two design vetoes at the founding fixed the shape. First,
+seeding by uploaded exemplar repositories was rejected for the reasons
+above. Second, inlining generic discipline into each project's charter
+template was rejected because it makes the reusable layer un-reusable and
+forces rediscovery per project. What survived is a kit: a folder of
+documents that walks a new project through the enumeration once, at
+birth, and then gets out of the way.
+
+\section{Purpose and Scope}
+\label{sec:purpose}
+
+The kit launches projects that pair a Claude Project (the working
+interface: custom instructions plus chat sessions) with a Git repository
+(the source of truth). Its deliverables are an axis enumeration
+(\texttt{AXES.md}), a charter template whose slots may honestly be left
+open, a birth procedure (\texttt{BOOTSTRAP.md}), templates for four
+living documents, and a self-describing \texttt{README} carrying the
+launch steps a human performs before any assistant is present.
+
+Two principles bound the scope.
+
+\textbf{Coverage, not completion.} The kit's product is that every axis
+gets \emph{addressed}, not that every axis gets \emph{answered}. A
+project may close an axis with ``not applicable, because---'' and that is
+coverage; silence is not. An axis the project cannot yet answer is marked
+\emph{open}, with what would settle it. It does not receive a plausible
+placeholder, because a fabricated answer looks settled and therefore
+stops being revisited --- strictly worse than a visible gap.
+
+\textbf{Launcher, not governor.} The kit acts once, at project birth.
+Afterward the project is governed by its own charter and evolves on its
+own terms; the kit does not reach back in, and later kit versions impose
+nothing on projects born earlier. The kit version stamped into a charter
+is provenance, not a contract. This principle has teeth in both
+directions: it also means an instantiated project's improvements do not
+flow back automatically --- they return as \emph{hypotheses} for the kit
+to adopt through its own change process, or decline.
+
+The kit does not mandate a manuscript such as this one, a test framework,
+a CI pipeline, or any particular documentation surface beyond the charter
+and the four living documents. Axis~1 lets each project choose its
+documentation to fit its work; a creative-writing project declining a
+typeset design document is that axis functioning, not a gap.
+
+\section{The Axis Model}
+\label{sec:axes}
+
+The spine of the kit is an enumeration of eleven axes --- dimensions a
+project must take a position on. Each axis is stated in two parts:
+\emph{kit asserts}, the generic claim the kit is prepared to defend
+across projects, and \emph{project answers}, the specific position the
+new project records. The split keeps the reusable layer reusable: the kit
+never pretends to know a project's answer, and a project never has to
+re-derive the generic reasoning.
+
+The eleven axes, in walk order: documentation; source of truth; delivery;
+conduct; runtime; verification; environment; identity; uncertainty;
+terminology; architecture. The later axes (identity, uncertainty,
+terminology, architecture) are expected to be unresolved at birth --- that
+is the normal state of a young project, not an incomplete setup.
+
+\subsection{Dispositions}
+
+Every axis carries exactly one of three dispositions:
+
+\begin{description}[leftmargin=2em]
+\item[Settled.] The project has an answer and records it, with the
+  decision entry behind it.
+\item[Provisional.] The project has a working answer it does not yet
+  trust, with the examination that would promote or demote it named.
+\item[Open.] The project has no answer, and says so --- together with
+  what would settle it. An open axis with no settling condition is a
+  wish, and the review process names it as a finding.
+\end{description}
+
+A provisional or open axis is not a defect. An \emph{unmarked} one is.
+The disposition system is what lets a charter be honest at birth and
+still be complete as coverage.
+
+\subsection{The decoration test}
+
+Axis~8 (identity) carries the kit's sharpest instrument. A founding
+principle is worth having only if it \emph{forbids} things; a principle
+that has never issued a veto is decoration. The test is necessarily
+retrospective --- a principle cannot be shown to forbid anything before it
+has had the chance --- so the honest birth state is a candidate principle
+marked provisional, with the veto log as the mechanism that promotes it
+or exposes it.
+
+The first real launch produced the exception: a project chartered from an
+existing repository may arrive with the retrospection already done. A
+documented veto log at charter time --- alternatives rejected, with their
+costs recorded --- settles the axis on the spot. Provisional is for
+principles that have not yet forbidden anything, not a waiting period
+imposed on principles that demonstrably have
+(\S\ref{sec:cases:inkextract}).
+
+\section{Governing-Document Architecture}
+\label{sec:documents}
+
+A project instantiated from the kit carries a charter
+(\texttt{PROJECT\_CHARTER.md}, pasted verbatim into the Claude Project's
+custom instructions) and four living documents at the repository root:
+
+\begin{description}[leftmargin=2em]
+\item[\texttt{PROGRESS.md}] State, invariants, glossary, open questions
+  (\S5), and the journal (\S6). One entry per open axis, with what would
+  settle it.
+\item[\texttt{TODO.md}] Work understood but not done. Open
+  \emph{questions} belong in \texttt{PROGRESS.md} \S5, not here; the
+  distinction is load-bearing.
+\item[\texttt{DECISIONS.md}] Append-only. Every entry carries at least
+  one rejected alternative; an entry without one is an announcement, not
+  a record. Superseded decisions are marked, never deleted.
+\item[\texttt{ENVIRONMENT.md}] Constraints, recorded when hit. It is not
+  filled speculatively; it accretes.
+\end{description}
+
+Living documents are updated \emph{in the same commit} as the change they
+describe. A delivery that changes behaviour without updating the record
+is incomplete by definition.
+
+\subsection{The placement rule}
+\label{sec:placement}
+
+The architecture's hardest-won rule concerns \emph{where} a rule lives:
+
+\begin{quote}
+Discipline that must operate in every session lives in the charter,
+because the charter is the one text guaranteed present in every chat.
+Everything else may live in a file. A rule stored where it is not present
+when its trigger occurs is not a rule; it is a note about one.
+\end{quote}
+
+Two verified instances stand behind this. The annealing discipline
+originally lived in its own file, uploaded to project knowledge; across
+three working sessions its trigger condition was never once evaluated,
+because nothing put the file in front of the assistant at the moment the
+condition held. The working-session procedure originally lived at the end
+of the birth document --- every-session discipline in a document read
+once, at birth --- and was never read by a working session. Both were
+fixed the same way: the operative rules moved into the charter, which
+mirrors into the custom instructions and is therefore present, by
+construction, in every chat. The pattern behind both defects is
+\emph{temporal-edge accretion}: procedural documents grow at their
+temporal edges (``and then what?'' is the natural closing section of a
+birth document), which is exactly where content stops matching the
+document's read schedule.
+
+The first instantiation added the necessary caveat: placement is
+necessary, not sufficient. A clause present in an instantiated charter
+failed to prevent the behaviour it prohibited when its phrasing read as
+rationale rather than as instruction (\S\ref{sec:defects}). Placement
+gets a rule into the room; grammar determines whether it is heard.
+
+\subsection{The mirroring rule}
+
+Charter and custom instructions change together, in the same commit. The
+charter in the repository is the authoritative copy; the instructions
+field is its mirror. The rule exists because the two \emph{will} drift
+otherwise, and the drifted copy that keeps operating is the one nobody
+can see from inside the repository.
+
+\section{The Memory Model}
+\label{sec:memory}
+
+The kit's memory model was implicit for most of its design and was named
+only after its absence caused a defect. Stated directly:
+
+\begin{quote}
+\textbf{The repo remembers. The assistant reads. The user decides.}
+\end{quote}
+
+The human's contribution is judgment --- the calls only they can make:
+publish or not, which fork, what matters next. Never recall. Any step
+that requires the human to remember something the repository could carry
+is a defect by definition. This is not ergonomics; for the kit's actual
+user it is the reason the system exists. A project structure built
+entirely of externalized memory --- charters, append-only logs, journals
+--- that then asks its human to confirm a commit hash from memory has
+pointed its one every-session human touchpoint backwards.
+
+\subsection{Source of truth and the session-start briefing}
+
+The source of truth is the Git repository, delivered as a zip of the
+current local copy at the start of each working session. The repository's
+URL is recorded in the charter as an \emph{anchor} --- a comparison
+string, not an endpoint. At session start the assistant reads the zip's
+\texttt{.git}: the remote URL must match the anchor (identity,
+\emph{verified}); the HEAD hash, branch, and dirty state are read and
+\emph{reported}. The uploaded zip is itself the attestation of current
+state. The assistant then briefs the user: what the last commit was, what
+the log says happened since the previous session, what the living
+documents say is open, and what is waiting on a decision only the user
+can make. The user's whole job at session start is uploading; the
+return-after-months case --- precisely where human memory is most
+punished --- is the design target.
+
+Never ask the user to confirm a hash, recall whether something was
+committed or pushed, or vouch for currency from memory. If repository
+state matters mid-session, ask for a fresh zip, not a recollection.
+
+\subsection{Nothing mutable in project knowledge}
+
+Project knowledge (the Claude Project's uploaded-file store) holds
+nothing mutable. A copy of a changing document, placed where nothing
+obliges it to be refreshed, goes stale silently and then reads as
+authoritative --- the failure is invisible precisely because the copy
+looks like the original. The kit's own project demonstrated this within a
+day of birth: all four living documents in knowledge were found one
+commit stale, silently. Excluding mutable documents \emph{dissolves} the
+staleness class instead of adding a refresh rule to manage it, in keeping
+with the kit's preference for removing rules over adding them. The rule's
+precise form --- nothing \emph{mutable} --- matters: a project whose
+workflow needs stable reference documents ambient (a writing project's
+fixed style engine, for instance) may hold those in knowledge, because a
+document that does not change cannot go stale.
+
+\subsection{Why a repository connector is not a source of truth}
+
+A synced repository connector is a manual-refresh snapshot of file
+contents; commit metadata is not retrieved, so nothing inside a session
+can establish which commit the copy reflects. It looks like the
+repository and cannot back an edit. The rule is conditional, not a
+prohibition: wherever the assistant emits byte-exact edits, or a claim's
+evidence tier depends on knowing which commit was inspected, a
+connector-synced copy cannot be the source of truth. For read-and-discuss
+work on a large codebase, or for consulting a \emph{different} repository
+as reference, it is the better instrument.
+
+\subsection{Never probe; ask}
+
+Facts only the user holds --- repository visibility, publication intent,
+licensing, priorities --- are asked for, never probed. The rule was
+earned: a session fetched a recorded repository URL to establish state,
+received a 404 that cannot distinguish \emph{private} from \emph{does not
+exist}, and manufactured a decision point out of ambiguity that one
+question would have dissolved. The anchor URL is a comparison string for
+the identity check; it is never fetched to establish state.
+
+\section{Annealing: How Dispositions Change}
+\label{sec:annealing}
+
+The disposition set (settled / provisional / open) is a state machine;
+annealing is its clock. The discipline lives in the charter --- present in
+every chat --- for the placement-rule reasons of \S\ref{sec:placement}.
+
+\begin{description}[leftmargin=2em]
+\item[Opportunistic settling.] When work forces an axis to an answer ---
+  a constraint is hit, the founding principle issues a veto, a
+  measurement lands --- the decision entry is recorded and the
+  disposition updated in the same commit.
+\item[Periodic review.] When journal entries accumulate with no decision
+  entry and no charter commit behind them, the assistant \emph{offers} a
+  review --- asked as a real question, never performed and then
+  announced. The trigger is absence-based and checkable, not a feeling.
+\item[Three verdicts per axis,] chosen, not shrugged at: still accurate;
+  an open axis has quietly acquired a de facto answer (settle it, or say
+  explicitly why it stays provisional); a settled axis is contradicted by
+  practice (correct the practice or supersede the decision --- never left
+  ambiguous).
+\item[The verdict is journaled even when it is ``no change.''] An
+  unrecorded review is indistinguishable from no review, and a visible
+  run of no-change verdicts is itself information: genuine stability, or
+  a review become theatre.
+\item[Provisional with no settling condition is not patience.] The
+  review names it as a finding.
+\end{description}
+
+Projects adapt the trigger to their own rhythm; the satirical-writing
+case study (\S\ref{sec:cases:mtiar}) tied it to every three published
+sessions rather than to journal accumulation. The mechanism transfers;
+the cadence is the project's.
+
+An honest status note: as of this manuscript, no periodic review has yet
+run anywhere --- every settlement to date has been opportunistic. The
+review mechanism is designed, installed, and unexercised, and the kit's
+own evidence discipline (\S\ref{sec:evidence}) caps its efficacy claims
+accordingly.
+
+\section{Birth}
+\label{sec:birth}
+
+Birth is an ordinary working session whose task happens to be
+instantiation --- same source of truth, same delivery, same conduct as
+every session after it. There is no special birth pathway to get wrong.
+The human steps that precede any chat (start from the repository the
+project actually has; copy the kit in as \texttt{launch\_kit/}; zip;
+create the Claude Project; upload the zip to the first chat) live in the
+kit's own \texttt{README}, because they happen with no assistant present
+to ask.
+
+\subsection{Chartered, not born}
+
+The kit's original birth procedure silently assumed an empty folder. Its
+first real subject arrived with $\sim$1{,}400 lines of working code,
+committed regression outputs, and documented method decisions --- a
+project to be \emph{chartered}, not born. The distinction changes what
+the axis walk is doing. A greenfield walk asks ``what should this be?'';
+a brownfield walk first asks ``what has this already decided?''
+
+\begin{description}[leftmargin=2em]
+\item[Inventory before the walk.] File tree and naming scheme; git
+  history depth and what the messages reveal about working habits;
+  existing documentation and what it already answers; terminology in use
+  in identifiers and prose; constraints visibly worked around. Findings
+  are stated as \emph{candidate} axis answers: practice observed is
+  evidence, not yet a disposition.
+\item[Settled by practice, or provisional pending examination.] A
+  convention the project already follows may settle an axis, with the
+  decision entry recording what was observed. A habit never examined
+  enters as provisional, with the examination as its settling condition.
+  Existing practice is a strong prior, never an automatic answer --- the
+  failure modes run both directions, and the inventory holds the line
+  between re-litigating working practice from zero and rubber-stamping
+  every habit as settled.
+\item[Retroactive decisions, honestly.] Decisions made before the
+  project had a decision log are recorded retroactively where
+  load-bearing. The rejected alternative is reconstructed only when
+  honestly reconstructable; otherwise the entry says ``alternative not
+  recorded at the time'' --- a visible gap, which beats a plausible
+  fabrication.
+\item[Absorb, never overwrite.] A repository that already has a
+  \texttt{README} or notes keeps their content: it is folded into the
+  instantiated documents, with anything superseded marked rather than
+  deleted. The pre-charter documents are exactly the evidence the walk
+  just read.
+\end{description}
+
+\subsection{Sequencing the anchor}
+
+An unpublished repository has no URL to record. The source-of-truth
+clause may be born \emph{open, settled by publication}, and closed in the
+publication step as part of the bootstrap commit. The original procedure
+demanded the URL three sections before it could exist, which caused a
+measurable delivery churn in the first launch; the fix is the honest
+disposition, applied to the kit's own procedure.
+
+\section{Provenance}
+\label{sec:provenance}
+
+Launching copies the kit into the new repository as \texttt{launch\_kit/},
+frozen and never edited --- not even to label it. The charter's version
+stamp then dereferences to something real, in the same repository. The
+vendored copy is \emph{lineage, not authority}: the charter governs, and
+where the two differ the charter wins. Its staying frozen is what keeps
+the provenance true; a version stamp written into the record after the
+fact, by the project the record describes, is tampering however well
+intentioned.
+
+\subsection{Manifest identification}
+\label{sec:manifest}
+
+The freeze rule creates a puzzle: how does a project identify the vintage
+of a vendored copy that predates the kit carrying a version string ---
+when the kit repository is private and the project cannot reach it, and
+the kit cannot reach the project?
+
+The answer is content addressing. The kit repository, holding its own
+git history, computes a manifest: the SHA-256 hash of each kit file at
+the candidate historical commit. The manifest travels to the instantiated
+project as text. The project hashes its vendored copy and compares. Match
+on all files, plus a completeness check that the manifest covers the
+whole folder, identifies the copy exactly --- with neither repository
+ever seeing the other, and no network involved at all.
+
+The tier accounting is worth recording because a scrupulous receiving
+assistant articulated it unprompted: the byte match is \emph{verified}
+locally; the mapping from those bytes to the label ``kit v0.3, commit
+\texttt{e906ece}'' rests on the manifest's provenance, which the project
+records but cannot independently check. ``Verified against an attested
+manifest'' is as good as provenance gets between two private
+repositories, and it is honest all the way down. The exercise also put a
+worked case behind the never-edit rule: the tempting fix --- a
+\texttt{VERSION} file dropped into the frozen folder --- is on record as
+rejected, because a hash is falsifiable by anyone holding the kit's
+history and a label is not.
+
+\section{Delivery Mechanics}
+\label{sec:delivery}
+
+Changes ship as overlay zips built at repository paths, extracted over
+the repository root. Each delivery shows its archive listing, carries a
+copy/paste-ready commit summary (imperative, $\le$72 characters) and a
+description that states what changed, what was deliberately left alone,
+and the evidence tier of its claims. Pre-ship checks run before the
+artifact moves: byte conventions (UTF-8, LF, final newline), dangling
+references, stale wording.
+
+Two rules in this section were purchased with specific defects:
+
+\textbf{Deliver and ship are separate steps.} A session once ran every
+check, produced the artifact, wrote the commit message --- and stopped,
+with the zip unsent. The send lived in the gap between two procedure
+steps, owned by neither, and the only completion criterion checked the
+overlay's \emph{contents}, not its arrival. The procedure now ends with
+an explicit shipping step whose entire job is to notice that every check
+can pass with the artifact still unsent.
+
+\textbf{An overlay cannot express a deletion.} Extracting an archive
+over a tree adds and replaces; it never removes. File deletions are named
+explicitly, in the delivery and in the commit description, the first time
+one is needed --- which, for the kit itself, was the delivery that
+restructured its own folder.
+
+\section{Evidence Discipline}
+\label{sec:evidence}
+
+Every substantive claim carries one of five tiers:
+
+\begin{center}
+\begin{tabular}{ll}
+\emph{verified} & the check ran, and its output is shown \\
+\emph{structurally checked} & the artifact was inspected; behaviour was not exercised \\
+\emph{derived} & reasoned from evidence, not yet tested \\
+\emph{asserted} & claimed on experience, source identified \\
+\emph{assumed} & taken without basis, and marked as such \\
+\end{tabular}
+\end{center}
+
+The kit imposes one permanent cap on itself: a rule's \emph{efficacy}
+cannot exceed \emph{derived} until an instantiation exercises it. Writing
+a rule well is structure; only use is evidence. This cap is why the kit's
+own status line tracked ``nothing here has survived contact with a real
+launch'' until something had, and why the current line reads ``one real
+launch survived'' rather than anything grander.
+
+Field use has twice produced evidence language the tier list does not
+supply: \emph{settled by evidence} (a disposition earned by running the
+project's own reproduction suite, as distinct from observing a
+convention) and \emph{verified against an attested manifest}
+(\S\ref{sec:manifest}). Two coinages is the kit's own threshold for
+treating a pattern as real; extending the vocabulary from these observed
+uses --- not inventing categories --- is queued work.
+
+\section{Retrofit: Four Tools}
+\label{sec:retrofit}
+
+The kit is a launcher, but its user has nine projects that predate it.
+Retrofitting a norm into an existing project is a distinct, recurring
+task, and four tools now cover it --- distinguished by how much governance
+the target already has.
+
+\begin{enumerate}[leftmargin=2em]
+\item \textbf{The append block} (no charter). A standalone block of
+  instructions --- no decision numbers, no cross-references, degrading
+  gracefully in unstructured projects --- pasted at the end of the
+  project's instructions. Thirty seconds per project; no chat required.
+\item \textbf{The charter amendment} (chartered projects). The norm
+  enters through the project's own change process: a working session, a
+  charter edit, a decision entry with honest provenance (``adopted from
+  the kit's post-launch fix''), one commit. The kit never reaches in;
+  the user carries the norm through the project's own front door.
+\item \textbf{Manifest identification} (vendored kits of unknown
+  vintage). \S\ref{sec:manifest}. Exercised once: 8/8 files verified on
+  the receiving end, plus a completeness check the receiving assistant
+  added that belongs in the written procedure.
+\item \textbf{Kit-as-reference governance review} (projects with mature
+  discipline of their own). The kit is handed over as an explicit
+  reference standard and the project reviews itself against it, every
+  finding citing the rule it is walked against --- which makes the review
+  auditable rather than theatrical. This tool supersedes an earlier
+  blanket warning against self-evaluation prompts: the hazard is
+  \emph{unanchored} self-evaluation, not review as such. Exercised once
+  (\S\ref{sec:cases:mtiar}), the review caught a live rule violation in
+  its own recent delivery and recorded it rather than silently fixing
+  it, and produced a three-way split --- adopt, adapt, decline with
+  reasons --- that is the coverage principle applied to the kit's own
+  recommendations.
+\end{enumerate}
+
+\section{Case Studies}
+\label{sec:cases}
+
+\subsection{Self-instantiation}
+\label{sec:cases:self}
+
+The kit was born from itself: its own repository is governed by a charter
+walked from its own axes, and the near-omission of the conduct axis
+during that walk is the founding evidence for the enumeration's value.
+Self-instantiation is deliberately \emph{not} claimed as validation ---
+the only project that existed did not use the launch procedure (which
+postdates it), and its axis answers were written by the kit's own
+authors. The honest record: the repository's README states plainly that
+the kit was never launched by any version of the procedure it ships.
+What self-instantiation did provide is a defect harvest: five of the
+first six defects were found operating the kit's own project under its
+own rules.
+
+\subsection{inkextract: chartered from the kit}
+\label{sec:cases:inkextract}
+
+An image-processing project (handwriting extraction from scanned pages)
+with $\sim$1{,}400 lines of working code, a reproduction suite, and
+committed regression baselines --- described by its user at the first
+chat as ``a new project.'' The walk corrected the description: this is a
+charter, not a birth. The inventory surfaced findings invisible from the
+file tree (a git history containing one commit with a single file;
+everything else untracked; no remote configured). Settled-by-practice
+fired in two distinct modes: the runtime axis settled on
+\emph{measurement} --- the assistant ran the project's own example suite
+and reproduced all eight committed outputs byte-for-byte --- and the
+identity axis settled on a \emph{documented veto log}, four rejected
+approaches with measured costs already recorded in the project's method
+notes, which produced the chartered-project exception to the decoration
+test. The uncertainty axis was held open with an explicit refusal to
+invent classes the project had not named. Eight retroactive decisions
+were recorded, all with honestly reconstructed alternatives.
+
+The launch also returned four kit defects (\S\ref{sec:defects}) --- which
+is the feedback loop working, not the launch failing. Under the kit's
+evidence cap, this launch is what moved the brownfield path, the
+inventory step, settled-by-practice, and the honest-gap discipline from
+derived to verified.
+
+\subsection{mtiar: kit-as-reference review}
+\label{sec:cases:mtiar}
+
+A satirical writing project with nine governing documents and its own
+mature process discipline --- about as far from image processing as two
+repositories can sit. The kit was not installed; it was handed over as a
+reference standard, and the project reviewed its own governance against
+it, treating the kit as ``derived-tier hypotheses from four sibling
+projects, not gospel'' --- which is exactly the standing the kit claims.
+
+The review adopted five rules (among them the session-start briefing,
+the deletion rule, and the mirroring rule --- the last because the
+review caught a live violation of it in the project's own recent
+delivery and recorded the violation rather than silently fixing it),
+adapted three to the project's rhythm (annealing on a
+published-session cadence; a knowledge policy holding only the
+project's genuinely immutable documents), and declined three with
+recorded reasons --- including a tenth governing file, declined by a
+project self-aware enough to note that its own running joke is the
+ratio of instructions to output. Two mechanisms flowed back to the kit
+as hypotheses: a per-instruction tolerance measurement finer-grained
+than the annealing review, and a worked continuous-integration pattern.
+The declines are as much validation as the adoptions: ``not applicable,
+because'' is the kit's own definition of coverage, applied to the kit.
+
+\section{The Defect Ledger}
+\label{sec:defects}
+
+The kit's development style is to let use break it and to record every
+break. The ledger to date, compressed to the lessons:
+
+\begin{description}[leftmargin=2em]
+\item[Temporal-edge accretion.] Procedural documents grow at their
+  temporal edges, which is where content stops matching the document's
+  read schedule. Two instances (annealing in a knowledge file; the
+  working-session procedure in the birth document) produced the
+  placement rule.
+\item[Placement is necessary, not sufficient.] A prohibition phrased as
+  rationale (``a private repo cannot be fetched\ldots'') was present in
+  an instantiated charter and did not prevent the probe it described.
+  Rules need imperative grammar: \emph{do not attempt X; do Y instead}.
+\item[The check taxed the wrong resource.] The session-start check
+  originally asked the user to confirm a commit hash --- leaning the
+  system's one human-attested fact on human memory, the exact resource
+  the kit exists to relieve. Inverted: the zip is the attestation; the
+  assistant briefs the user, never the reverse.
+\item[Ask, don't probe.] A 404 cannot distinguish private from
+  nonexistent; a question can. Facts only the user holds are asked for.
+\item[The instructions sat in the one file that does not deploy.] The
+  human launch steps lived in the kit repository's root README, which
+  does not travel into \texttt{launch\_kit/}. The kit is now
+  self-describing wherever it lands.
+\item[The stamp had nothing to dereference.] The kit shipped provenance
+  stamping before it carried a version string. Fixed by carrying the
+  version in the kit's own README, read by the stamping step --- with an
+  honest branch for pre-versioned vendored copies.
+\item[The greenfield assumption.] The birth procedure assumed an empty
+  folder and met a working codebase on its first outing
+  (\S\ref{sec:birth}).
+\end{description}
+
+Every entry above shares a signature: the defect was found by a human or
+by use, recorded rather than worked around, and returned to the kit as a
+versioned change with a decision entry behind it. That loop --- not any
+individual rule --- is the kit's actual mechanism.
+
+\section{Open Decisions and Trajectory}
+\label{sec:open}
+
+Recorded open, with settling conditions, as the kit's own discipline
+requires:
+
+\begin{itemize}[leftmargin=2em]
+\item \textbf{Uncertainty classes for the kit itself} --- open since
+  birth. Settled by enough instantiations to see whether kit-level
+  failures cluster in a way that wants naming.
+\item \textbf{The periodic annealing review} --- designed, installed,
+  never yet run anywhere. Its first execution (likely the writing
+  project's review zero) is the settling event for the review
+  mechanism's efficacy tier.
+\item \textbf{The greenfield launch path} --- rewritten for the vendored
+  deployment and untested; the first empty-folder launch settles it.
+\item \textbf{The evidence vocabulary} --- two field coinages queued for
+  adoption from observed use.
+\item \textbf{PAT-based currency verification} --- deferred with a named
+  trigger: adopt only if zip-as-attestation checkably fails once.
+\item \textbf{Edge cases} --- the kit's user intends broad use, from
+  image processing to satire, and the honest expectation is that some
+  principle here breaks under a project shape not yet met. The kit's
+  answer is not robustness but the loop of \S\ref{sec:defects}: friction
+  becomes a recorded defect, a decline becomes a reasoned entry, and
+  both flow back.
+\end{itemize}
+
+The deeper trajectory question is the one the kit's own charter names as
+its wall: the gap between what is written and what is practised. A kit
+rule nobody follows is worse than no rule, because it makes the document
+unreliable as a whole. The prefer-removing principle, the decoration
+test, and the journaled no-change verdict all exist to keep the written
+and the practised from drifting apart --- and whether they succeed is,
+appropriately, an empirical question the next projects will answer.
+
+\end{document}

@@ -6,6 +6,51 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0018 — The kit repo carries a manuscript; the kit mandates none
+
+- **Date:** 2026-07-28
+- **Status:** accepted
+
+**Context.** `pointcloud-uncertainty` — one of the four lineage projects —
+maintains a versioned, typeset design document as its human-readable record
+of principles and methodology. The user judged the kit's development worth
+the same treatment, with the explicit scoping that the kit must not force a
+manuscript on every launched project.
+
+**Decision.** `docs/design/Launch_Kit_Manuscript.tex` is this repo's own
+artifact, created on demand, with mechanics inherited from
+`pointcloud-uncertainty`'s design doc: a `\docversion`/`\docstatus` pair as
+single source of truth, stamped into every page footer; a revision history
+kept twice (preamble comments and a printed page-1 table); an abstract that
+accretes per revision. Deliberate departures from the source mechanics: LF
+line endings (this repo's byte rules govern) and no TikZ (no pipeline
+figures to draw; fewer packages, higher portability). The compiled PDF is
+committed alongside the source as a deliberate exception to
+build-outputs-are-ignored: the human-readable form is the point, the user's
+environment carries no TeX toolchain, and the rule is that the PDF
+regenerates in the same delivery whenever the source changes. LaTeX
+intermediates (`.aux`, `.log`, `.out`, `.toc`) are ignored.
+
+**The kit is unchanged.** No manuscript axis, rule, or template is added.
+Axis 1 already lets each project choose its documentation surface; a
+creative-writing project declining a typeset design document is that axis
+functioning. The manuscript pattern is available as lineage for any project
+that wants it, exactly as it was available to this one.
+
+**Alternatives rejected.** *Add a manuscript rule or optional axis to the
+kit* — lost: it fails the traceability rule (one project's preference, not
+an observed cross-project need) and grows the kit against
+prefer-removing. *Ship `.tex` only, no PDF* — lost: the deliverable is the
+readable document, and the reader cannot build it. *Adopt the mechanics
+byte-for-byte, CRLF included* — lost: this repo's environment axis governs
+its own files.
+
+**Evidence.** The document compiles clean (pdflatex, two passes, zero
+errors, no undefined references) — verified, output retained. Its content
+accuracy against this repo's record is structurally checked: every claim
+traces to a decision entry, journal entry, or transcript in this
+conversation's record, but no independent reader has reviewed it.
+
 ## D-0017 — v0.4: fixes earned by the first instantiation
 
 - **Date:** 2026-07-28

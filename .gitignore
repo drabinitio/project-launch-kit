@@ -1,2 +1,8 @@
 .DS_Store
 Thumbs.db
+# LaTeX intermediates (the PDF is committed deliberately: D-0018)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz

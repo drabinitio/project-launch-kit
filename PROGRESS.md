@@ -89,6 +89,24 @@ None yet.
 
 ## 6. Journal
 
+### 2026-07-28 — the manuscript
+- **Did:** wrote `docs/design/Launch_Kit_Manuscript.tex` v01 (draft), the
+  human-readable record of the kit's principles and development, with
+  mechanics inherited from `pointcloud-uncertainty`'s design document
+  (D-0018): version/status commands stamped in every footer, twice-kept
+  revision history, accreting abstract. Fourteen sections spanning the axis
+  model through the defect ledger, with the three case studies as the
+  validation section. Compiled clean; PDF committed as a deliberate
+  exception with the regenerate-with-source rule; TeX intermediates
+  ignored. The kit itself is untouched — no manuscript mandate, per the
+  user's explicit scoping.
+- **Found:** writing the manuscript forced one honest sentence the README
+  only implies: self-instantiation is claimed as a defect harvest, never
+  as validation. Also confirmed in passing that the sandbox carries
+  pdflatex — recorded here so no future session re-discovers it.
+- **Next:** the manuscript is a draft pending the user's read; v0.5 queue
+  unchanged.
+
 ### 2026-07-28 — v0.4: what the first launch taught
 - **Did:** shipped the four fixes `inkextract` earned (D-0017): version string
   in `kit/README.md` read by the stamping step; anchor may be born open and
