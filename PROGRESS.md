@@ -96,6 +96,26 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 — oblivious-context run 2: the fix held; a new gap found
+- **Did:** the author re-ran the evaluation post-fix — fresh context, same
+  distrust prompt, a different (older) evaluator after the strongest was
+  unavailable; the substitution and its caveat were registered before the
+  run, alongside predictions. Transcript verified against the repo: every
+  checkable factual claim in it is correct.
+- **Found:** the fixed defects were not found, and the same unexercised
+  facts the first run read as self-contradiction this run read as candor —
+  identical facts, opposite grade; the difference is the fix. Prediction
+  ledger: staleness-gone confirmed; the recorded prose-convention
+  discrepancy went unnoticed (a fact about the read's depth, not the
+  defect); one finding arrived off-list — **the deployment evidence is
+  unverifiable from inside this artifact**, sitting at attested tier for
+  any outside reader, which the repo nowhere admits. TODO item opened.
+  Instrument notes at n=2 banked in the v0.6 bullet, including the
+  placement rule's fifth confirmation, first from outside the siblings.
+- **Next:** the verifiability paragraph and the ledger entry both ride
+  manuscript v04; this repo's own periodic review remains the standing
+  item most armed by this arc.
+
 ### 2026-08-03 — first oblivious-context evaluation; staleness fixed
 - **Did:** the author ran the kit's first oblivious-context evaluation — an
   outside session, public repo, explicit distrust framing — and brought the

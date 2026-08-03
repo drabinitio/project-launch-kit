@@ -147,7 +147,19 @@ Open questions belong in `PROGRESS.md` §5.
     instrument is cheap, adversarial by construction, and found what the
     author, the assistant, and two overlays missed; it belongs in the kit's
     written toolset alongside the retrofit tools. Defect-ledger entry
-    queued below for manuscript v04.
+    queued below for manuscript v04. **Run 2, 2026-08-03, post-fix, a
+    different evaluator (older model — the strongest was unavailable, noted
+    for the record):** every checkable factual claim in its transcript
+    verified against the repo (commit count, sole author, decision count,
+    date range); the two fixed defects not found, and the same unexercised
+    facts regraded from self-contradiction to candor — the cleanest
+    available evidence the fix held, within the changed-evaluator caveat
+    registered before the run. One new finding banked (verifiability item
+    below). Instrument notes at n=2: evaluator variance is real (the
+    "inapplicable outside this workflow" estimate ranged from ~half to
+    ~90% between readers), and both readers independently landed on the
+    placement rule as the kit's most portable idea — its fifth
+    confirmation, the first from outside the sibling projects.
   - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
     and scope — retrofit-path evidence only).** Four pointers walked
     (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
@@ -205,6 +217,19 @@ Open questions belong in `PROGRESS.md` §5.
       than answered: D-0012 removes mutable documents from knowledge entirely,
       so no refresh rule is needed. Removing the thing that goes stale beat
       regulating its staleness.
+- [ ] **State the verifiability status of the deployment evidence** — found
+      by oblivious-context run 2: the case-study evidence (`inkextract`,
+      `mtiar`) cites repos not present in this one, so from inside this
+      artifact every deployment claim sits at **attested** tier — a reader
+      cannot distinguish a verified case study from an invented one without
+      access to those repos. The kit's own vocabulary applies to itself and
+      the repo nowhere says so. Fix: one honest paragraph (README status
+      block and/or manuscript v04) naming where the evidence lives, each
+      repo's visibility, and that deployment claims are checkable only
+      against those repos — plus this repo's session records as the trail.
+      Traceable to an observed instance; the finding is the kit's own
+      evidence discipline, applied from outside.
+
 - [ ] **Manuscript v04: defect-ledger entry for the stale status prose** —
       the README status block and `PROGRESS.md` §1's closing paragraph
       asserted a superseded state (v0.4 header; "nothing has survived
