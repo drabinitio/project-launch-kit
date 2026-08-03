@@ -96,6 +96,30 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 — the lineage lands: related work, and the identity sentence
+- **Did:** shipped the Related Work section to the root README and the
+  manuscript (v05, PDF rebuilt), prompted by campaign run 8's finding
+  that a traceability-obsessed methodology had cited no prior art — the
+  kit's own failure mode, an axis never mentioned, applied to its
+  intellectual context. Four lineages recorded (decision records,
+  coverage disciplines, epistemic-honesty practices, AI-native repo
+  governance), the laboratory notebook named as the ancestor truer than
+  any, and the provenance stated as convergence on a shared constraint
+  surface — evidential because it lands on non-obvious choices — rather
+  than borrowing. The ETH context-file study verified against its arXiv
+  source before citation; its instructions-help-overviews-don't finding
+  sits on the charter's side. Identity sentence adopted and placed at the
+  head of the root README, author-ratified in the run-8 exchange; the
+  `kit/README.md` copy queued for v0.7. Run 8 and the identity reveal
+  recorded in the campaign notes.
+- **Found:** the author's own account of origin — laboratory-notebook
+  discipline from academic research and structural engineering, two
+  fields where wrong and unfounded are distinct failures and both are
+  unacceptable — is now on the record as the kit's provenance, replacing
+  inference with statement.
+- **Next:** the periodic review; and the first fresh-context oblivious
+  run since the instrument reset, whenever a new reader lineage opens.
+
 ### 2026-08-03 — v0.6 shipped: the deliverable answers the campaign
 - **Did:** built v0.6 in one overlay with this record, so the commit that
   logs the criticism is the commit that moves the deliverable. `kit/`

@@ -17,7 +17,7 @@
 %   record the revision in the history table on page 1.
 %   Mechanics inherited from pointcloud-uncertainty's design document.
 % ---------------------------------------------------------------------
-\newcommand{\docversion}{04}
+\newcommand{\docversion}{05}
 \newcommand{\docstatus}{draft}   % "draft" | "final"
 
 % Revision history (also printed as a table on page 1)
@@ -44,6 +44,12 @@
 %         gains the stale-status-prose and dirty-tree entries; the
 %         verifiability statement lands in the case studies; Trajectory
 %         staleness fixed. Written at kit v0.6.
+%   05 -- related work and lineage: four lineages plus the laboratory
+%         notebook named as the true ancestor; the one-sentence identity
+%         adopted; the convergence-not-borrowing provenance account and
+%         the wrong-versus-unfounded duality recorded. Prompted by an
+%         outside prior-art review (campaign run 8). Written at kit
+%         v0.6.
 % ---------------------------------------------------------------------
 
 \pagestyle{fancy}
@@ -119,7 +125,13 @@ answer to each is now in the deliverable rather than the queue. One
 outside reading supplied the manuscript's sharpest self-description:
 the launch kit is the byproduct; the artifact is the defect-driven
 self-revision loop, which, unlike the deployments, is fully verifiable
-from inside this repository's committed history.
+from inside this repository's committed history. Revision 05 takes the
+position the coverage discipline had omitted on itself: a Related Work
+section locating the kit among decision records, coverage frameworks,
+epistemic-honesty practices, and the active spec-driven field, under the
+identity the campaign's final exchange produced --- a project-launch kit
+for establishing laboratory-notebook discipline, generalized off the
+bench to span code and prose.
 \end{abstract}
 
 \tableofcontents
@@ -156,6 +168,13 @@ Version & Summary \\
      release built in answer. Ledger gains two entries; the deployment
      evidence's verifiability status is stated in the case studies;
      Trajectory staleness corrected. Written at kit v0.6. \\
+\hline
+05 & Related work and lineage: decision records, coverage disciplines,
+     epistemic-honesty practices, and AI-native repo governance, with
+     the laboratory notebook named as the ancestor truer than any; the
+     one-sentence identity adopted; provenance stated as convergence on
+     a shared constraint surface, not borrowing. Prompted by an outside
+     prior-art review. Written at kit v0.6. \\
 \hline
 \end{tabular}
 \end{center}
@@ -230,6 +249,81 @@ a CI pipeline, or any particular documentation surface beyond the charter
 and the four living documents. Axis~1 lets each project choose its
 documentation to fit its work; a creative-writing project declining a
 typeset design document is that axis functioning, not a gap.
+
+\section{Related Work and Lineage}
+\label{sec:related}
+
+This section exists because an outside prior-art review (campaign run 8,
+\S\ref{sec:cases:campaign}) observed its absence: a methodology whose
+central virtue is traceability had cited its lineage only to four sibling
+repositories. The omission was the kit's own failure mode --- an axis
+never mentioned --- applied to its intellectual context. The position, now
+taken, in four lineages:
+
+\textbf{Decision records.} The decision log is recognizably an
+Architecture Decision Record log in Nygard's 2011 form --- context,
+decision, consequences, statuses including superseded --- with two
+tightenings the successor formats also reached independently: the
+rejected alternative is mandatory (the gap MADR was built to close), and
+every open axis carries an explicit settling condition, which is ADR
+practice's reconsideration trigger made structural rather than advisory.
+
+\textbf{Coverage disciplines.} Coverage-not-completion is the checklist
+tradition's thesis, and more formally the architecture-viewpoint
+tradition (ISO/IEC/IEEE 42010; the Zachman framework's insistence that a
+blank cell be a known gap rather than an invisible one). The
+open-questions-versus-open-tasks distinction mirrors the assumption log
+and RAID register of project-management practice.
+
+\textbf{Epistemic-honesty practices.} Evidence tiers are
+graded-confidence ladders, kin to levels of evidence in medicine and
+assurance levels in safety-critical standards. ``What would settle
+this'' is preregistration. The nothing-mutable-in-knowledge rule is the
+docs-as-code single-source-of-truth argument; dispositions are the
+epistemic-status tagging convention made mandatory rather than
+voluntary.
+
+\textbf{AI-native repository governance.} The active field. Spec-driven
+development shares the spec-as-source-of-truth thesis and independently
+identifies context drift --- the living asset that silently stops being
+read or being true --- as the central failure mode, which is the
+placement rule and the stale-copy discipline arrived at from the forward
+path. The lightweight instruction-file convention
+(\texttt{AGENTS.md} and kin) is the charter's cousin; the first rigorous
+evaluation of such files (ETH Z\"urich, 2026) found that repository
+overviews do not improve agent task success while explicit instructions
+are well followed and should be evaluated before adoption --- a
+distinction the charter sits on the correct side of by construction, and
+a conclusion that restates this kit's own evidence rule.
+
+\subsection{The truer ancestor, and the provenance of the discipline}
+
+The ancestor truer than any of the above is the laboratory notebook:
+dated, append-only, contemporaneous rather than reconstructed, recording
+what was done, what was expected, and what happened, kept so the work
+can be trusted and reconstructed by someone who was not there ---
+frequently the author, later, after the reasoning has evaporated. The
+living documents, the decision log, and the evidence tiers are that one
+instrument, generalized off the bench.
+
+The provenance account, stated so the convergence is not mistaken for
+borrowing: the author's discipline comes from academic research and
+structural engineering, and the assistant's vocabulary comes from
+training on the same standards of practice the lineages above encode.
+The two domains fail in opposite directions --- research is unforgiving
+about the \emph{unfounded} (a claim outrunning its evidence tier),
+engineering about the \emph{wrong} (the unverified calculation that
+bears load) --- and the kit carries a guard for each because it was
+pressure-tested against both, which is also why it does not specialize
+to software. What makes the convergence evidential rather than
+decorative is that it lands on the non-obvious choices: mandatory
+rejected alternatives, explicit state over settled-versus-open, rules
+living where their triggers fire. Shared constraint surfaces, not shared
+sources. What is claimed as distinctive is the cross-domain scope and
+the treatment of the specific ways a governing document can lie ---
+stale copies, plausible placeholders, rules stored where they never
+fire, claims unverifiable from inside --- as named, first-class failure
+modes.
 
 \section{The Axis Model}
 \label{sec:axes}

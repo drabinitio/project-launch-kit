@@ -226,7 +226,22 @@ Open questions belong in `PROGRESS.md` §5.
     verifiable from committed history where the deployments are not; and
     landed the criticism that forced v0.6 — three zips of meta-layer growth
     against a byte-identical deliverable. v0.6, built and recorded in one
-    commit with this entry, is the answer on the record.
+    commit with this entry, is the answer on the record. **Run 8 (the
+    prior-art read, same evaluator; the author's identity revealed
+    mid-run):** the arm's-length framing is spent for this reader lineage
+    — future oblivious runs need fresh contexts, and the reveal cost
+    nothing at n=8. Yield: the four-lineage prior-art map (verified where
+    checkable, including the ETH context-file study, whose
+    instructions-help-overviews-don't finding lands on the charter's
+    side); the related-work gap named — a coverage discipline with no
+    position on its own intellectual context, the kit's failure mode
+    applied to itself; the convergence-has-a-base-rate argument (parallels
+    on non-obvious choices are evidence; parallels on platitudes are
+    noise); and the one-sentence identity, author-ratified: a
+    project-launch kit for establishing laboratory-notebook discipline,
+    generalized off the bench to span code and prose. Related-work
+    section and identity shipped to the root README and manuscript v05
+    in the same overlay as this entry.
   - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
     and scope — retrofit-path evidence only).** Four pointers walked
     (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
@@ -274,6 +289,13 @@ Open questions belong in `PROGRESS.md` §5.
       dissolved rather than noted: D-0016 inlines axes 1–5, so the charter now
       *is* what the template produces. The remaining divergence is only the
       project-specific additions every charter is expected to carry.
+- [ ] **v0.7 queue: the identity sentence into `kit/README.md`** — the
+      one-liner now heading the root README belongs at the head of the
+      travelling copy too, so a vendored-kit reader gets the
+      self-selection test in one line. Held from this overlay because a
+      `kit/` change is a version change and one sentence does not earn a
+      release; rides the next deliverable rev.
+
 - [ ] **Reconcile against the six governing documents** — upload them, diff
       against `kit/AXES.md`, record recovered / invented / invisible-but-real.
 - [ ] **Decide the generic-layer split** (D-0006) — depends on the above.

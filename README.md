@@ -1,5 +1,8 @@
 # project-launch-kit
 
+**A project-launch kit for establishing laboratory-notebook discipline,
+generalized off the bench to span code and prose.**
+
 *A development of how to develop.*
 
 This repo is the **development project for the kit** — the place where the kit
@@ -56,6 +59,58 @@ version of the procedure it ships.** It self-instantiated at v0.1, before the
 vendored-`launch_kit/` deployment existed as an idea. The only existing
 instantiation did not use the product — which is exactly why the first real
 launch is the evidence that matters.
+
+## Related work and lineage
+
+Added 2026-08-03, after an outside prior-art review found its absence — a
+coverage discipline that had taken no position on its own intellectual
+context. Four lineages, none the whole kit, each verified against sources
+where checkable:
+
+- **Decision records.** `DECISIONS.md` is recognizably an ADR log (Nygard,
+  2011: context, decision, consequences, statuses including superseded),
+  tightened: the rejected alternative is mandatory here, the gap the MADR
+  format was later built to close, and open axes carry an explicit settling
+  condition — ADR's "reconsideration trigger" made structural.
+- **Coverage disciplines.** Enumerate the dimensions; a blank cell is a
+  known gap, silence is the failure. The checklist tradition, the
+  architecture-viewpoint standards (ISO/IEC/IEEE 42010, Zachman), the
+  assumption log and RAID register.
+- **Epistemic-honesty practices.** Evidence tiers are graded-confidence
+  ladders (levels of evidence in medicine; assurance levels in
+  safety-critical standards). "What would settle this" is preregistration.
+  Nothing-mutable-in-knowledge is the docs-as-code single-source-of-truth
+  argument. Dispositions are epistemic-status tagging made mandatory.
+- **AI-native repo governance (the active field).** Spec-driven development
+  (constitution → specify → plan → implement; Spec Kit, OpenSpec, and kin)
+  shares the spec-as-source-of-truth thesis and independently names context
+  drift as the central failure mode — the placement rule and the stale-copy
+  discipline, arrived at from the forward path. The `AGENTS.md` convention
+  is the charter's lightweight cousin; the first rigorous evaluation of
+  such files (ETH Zürich, 2026) found repository *overviews* don't help
+  agents while *instructions* are well followed and should be evaluated
+  before adoption — a distinction this kit's charter sits on the right
+  side of, and a conclusion that is this kit's evidence rule in someone
+  else's words.
+
+The ancestor truer than any of these is the **laboratory notebook**: dated,
+append-only, contemporaneous, recording what was done, what was expected,
+and what happened, kept so the work can be trusted by someone who was not
+there — usually yourself, later. That is the living documents, the decision
+log, and the evidence tiers in one instrument, generalized here off the
+bench. The provenance is convergent, not borrowed: the author's discipline
+comes from academic research and structural engineering — fields where a
+confident wrong answer and an admitted gap are not interchangeable — and
+the assistant's vocabulary comes from training on the same standards of
+practice. Where this kit converges with the lineages above on non-obvious
+choices (mandatory rejected alternatives, state machines over settled
+versus open, rules living where their triggers fire), that is the
+constraint surface showing through, and it is claimed as validation, not
+priority. What is claimed as distinctive: the cross-domain scope (code and
+prose under one discipline), and treating the ways a governing document
+can *lie* — stale copies, plausible placeholders, rules stored where they
+never fire, claims unverifiable from inside — as named, first-class
+failure modes.
 
 ## Where things live
 
