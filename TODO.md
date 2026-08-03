@@ -272,7 +272,24 @@ Open questions belong in `PROGRESS.md` §5.
     the capable-reader assumption queued for v0.7 below. Patterns-first
     adoption concern noted, in tension with run 6's worked-examples
     request; "Unknown is a valid answer" staged as accessible phrasing
-    for the terminology review.
+    for the terminology review. **Run 10 (the fork challenged by the
+    author — "i think you've shifted the objective"):** the critic
+    conceded the decline's exact grounds without having heard them ("my
+    fork optimized the wrong objective... a better human project
+    template, but not a better human–AI collaboration protocol") and
+    produced the campaign's best sentence — the objective statement:
+    **minimize epistemic drift between the human, the repository, and
+    successive AI assistants over the lifetime of a project.** Also
+    yielded: the protocol-complexity versus cognitive-complexity
+    distinction (retroactively regrading runs 6 and 9 as measurements of
+    the wrong complexity); the failure-mode test, adopted above the
+    compression test in the adjudicator hierarchy (distinctions survive
+    by function, terms by economy); and the dependency-graph method for
+    the terminology session. The critic independently reinvented the
+    traceability rule as its "much stronger criterion" — the convergence
+    argument firing on a non-obvious choice from a reader who has never
+    seen the charter that states it. Objective statement shipped to the
+    manuscript (v06) and staged for the v0.7 purpose statement.
   - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
     and scope — retrofit-path evidence only).** Four pointers walked
     (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
@@ -320,6 +337,13 @@ Open questions belong in `PROGRESS.md` §5.
       dissolved rather than noted: D-0016 inlines axes 1–5, so the charter now
       *is* what the template produces. The remaining divergence is only the
       project-specific additions every charter is expected to carry.
+- [ ] **v0.7 queue: the objective statement into the purpose statement** —
+      "minimize epistemic drift between the human, the repository, and
+      successive AI assistants over the lifetime of a project" (run 10;
+      coined by an outside reader, ratified by the author) — the
+      complement of the identity sentence: what the kit *is* and what it
+      *optimizes*, one line each, at the head of `kit/README.md`.
+
 - [ ] **v0.7 queue: state the capable-reader assumption** — one sentence
       in the purpose statement: the kit assumes an assistant that can
       carry a dense charter every session; density is a design parameter
@@ -340,7 +364,16 @@ Open questions belong in `PROGRESS.md` §5.
 - [ ] **Reconcile against the six governing documents** — upload them, diff
       against `kit/AXES.md`, record recovered / invented / invisible-but-real.
 - [ ] **Decide the generic-layer split** (D-0006) — depends on the above.
-- [ ] **First periodic review of this repo** — exercise the charter's
+- [x] **First periodic review of this repo — run 2026-08-03**, every axis
+      walked, every verdict journaled including the no-changes
+      (`PROGRESS.md` §6). Outcomes: uncertainty classes settled from the
+      ledger's clusters (D-0022); the prose convention superseded by
+      practice (D-0023); prefer-removal superseded by the hazard and the
+      two tests, its four vetoes preserved (D-0024) — the decoration
+      test passed against prediction; founding principle, architecture,
+      identity-universality, and terminology stay provisional with their
+      conditions restated; runtime, environment, and version control
+      confirmed no-change. Original item follows: — exercise the charter's
       Annealing section on its author. Trigger: sessions accumulating with no
       `DECISIONS` entry behind them.
 - [x] **State when project-knowledge copies are refreshed** — dissolved rather
@@ -416,7 +449,10 @@ Open questions belong in `PROGRESS.md` §5.
       ("matching modulo a trailing `.git`") or instruct that anchors be
       recorded in remote form. Traceable to an observed instance, twice.
 
-- [ ] **Resolve the prose-convention discrepancy** — `ENVIRONMENT.md` declares
+- [x] **Resolve the prose-convention discrepancy — resolved by D-0023**
+      (review verdict three: practice wins, the written rule is
+      superseded to 80-column wrap). Original item: —
+      `ENVIRONMENT.md` declares
       one sentence per line; every file in the repo wraps at 80 columns with
       sentences sharing lines. A settled Environment axis contradicted by
       practice — annealing verdict 3: correct the practice or supersede the

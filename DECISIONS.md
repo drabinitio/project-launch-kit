@@ -6,6 +6,107 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0024 — The prefer-removal line superseded by the hazard and the two tests
+
+- **Date:** 2026-08-03
+- **Status:** accepted; supersedes the charter line, preserves its case law
+
+**Context.** The first periodic review ran the decoration test on "prefer
+removing a rule to adding one" and it **passed**: four genuine vetoes in the
+log (a kit-growth proposal, a divergence-management note, a refresh rule, a
+duplicate-statement file — D-0012, D-0016-era entries). The line is
+operative, not decoration. The author's standing position (recorded in
+D-0021): the strong form overshoots — rules encode lessons learned; the
+failure is exhaustiveness, not addition. Since D-0021, sharper criteria have
+been adopted on merit from the evaluation campaign: the failure-mode test
+(does this distinction eliminate a specific failure mode?) and the
+compression test (does this term eliminate repeated explanation, or merely
+rename?).
+
+**Decision.** The charter line is superseded, not deleted. New text: the
+accretion hazard named (coverage-versus-attention: every rule competes for
+a fixed attention budget), governed by the failure-mode test for
+distinctions and the compression test for terms. All four historical vetoes
+survive under the new criteria — each killed something that managed a
+problem instead of dissolving it, or duplicated a statement — so the case
+law carries forward unchanged.
+
+**Alternatives rejected.** *Delete the line as decoration* — lost on the
+evidence: the veto log is real. *Keep the strong form* — lost on the
+author's ruling and on precision: the new tests state what the old
+preference gestured at. *Defer to the terminology session* — lost: this is
+the charter's conduct rule, not kit vocabulary, and the review is exactly
+the mechanism for verdict-three corrections.
+
+**Consequences.** The charter edit rides this commit; **the charter mirrors
+into custom instructions, so the author performs the same replacement
+there** — the mirror rule makes this a two-place edit by design.
+
+## D-0023 — The prose convention superseded: practice wins
+
+- **Date:** 2026-08-03
+- **Status:** accepted; supersedes the written convention
+
+**Context.** `ENVIRONMENT.md` declares one sentence per line in `.md`
+prose; every file in the repo, including `ENVIRONMENT.md` itself, wraps at
+80 columns. The discrepancy has been an open TODO item since 2026-08-02.
+The review's third verdict applies: a settled convention contradicted by
+uniform practice is corrected or superseded, never left ambiguous.
+
+**Decision.** Supersede the written rule to match practice: prose wraps at
+80 columns. Practice is uniform across every file and every session;
+the written rule was never once followed; the sentence-per-line rationale
+(clean diffs) is real but has lost to the equally real readability of
+wrapped prose in every actual choice this project made.
+
+**Alternatives rejected.** *Correct practice to match the rule* — lost:
+it would churn every file in the repo to enforce a convention no reader
+has missed, failing the failure-mode test (no observed failure traces to
+wrapping). *Leave it recorded-but-unresolved* — lost: that is verdict
+three's named anti-pattern.
+
+**Consequences.** `ENVIRONMENT.md` and the charter's byte-rules line are
+edited in this commit; the charter mirror note applies.
+
+## D-0022 — The kit's uncertainty classes, settled from the defect ledger
+
+- **Date:** 2026-08-03
+- **Status:** accepted; settles an axis open since birth
+
+**Context.** Open since v0.1 with the settling condition: enough
+instantiations to see whether kit-level failures cluster in a way that
+wants naming. The review finds the condition met — not by instantiations
+alone, but by the defect ledger the campaign filled: seven-plus entries
+that cluster without forcing.
+
+**Decision.** Three classes, named from the clusters:
+
+1. **Placement failures** — discipline stored where its trigger does not
+   fire (temporal-edge accretion, rationale-instead-of-imperative, the
+   notices and principles that did not travel).
+2. **Drift failures** — written state diverging from true state (stale
+   copies, delta-editing survivors, the status prose that outlived two
+   releases).
+3. **Attestation failures** — state claimed without verification (the
+   hash-quiz that taxed human memory, the overlay that met a moved base,
+   the reply that travelled dirty).
+
+The taxonomy is legible under the project's objective statement: each
+class is one way the human, the repository, and successive assistants
+fall out of agreement. New defects are filed to a class or the taxonomy
+is amended — the classes are now load-bearing, not descriptive.
+
+**Alternatives rejected.** *Stay open pending a greenfield instantiation* —
+lost: the settling condition named clustering, not instantiation count,
+and the clusters are visible now; waiting would be patience past its
+evidence. *Adopt an instantiated project's classes* — lost: `mtiar`'s and
+`inkextract`'s classes are domain-specific by design; the kit's failures
+are its own.
+
+**Consequences.** The charter's Uncertainty classes section is rewritten
+from open to settled in this commit (mirror note applies); `PROGRESS.md`
+§5's first entry closes.
+
 ## D-0021 — Prefer-removal travels as a named hazard, not a rule
 
 - **Date:** 2026-08-03

@@ -29,7 +29,8 @@ Add the first time a constraint is hit, not the first time it is anticipated.
 ## File and byte conventions
 - **Line endings:** LF, uniform, all files.
 - **Encoding:** UTF-8; final newline present.
-- **Prose convention:** one sentence per line in all `.md` prose.
+- **Prose convention:** prose wraps at 80 columns (D-0023; supersedes the
+  earlier one-sentence-per-line declaration, which practice never followed).
 - **Escaping traps:** none hit yet.
 
 ## Data

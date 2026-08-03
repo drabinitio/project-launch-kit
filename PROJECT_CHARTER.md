@@ -40,17 +40,20 @@ The principle is provisional because two vetoes in one session is weak evidence;
 it stays provisional until it has forbidden something during ordinary work, not
 merely during its own design.
 
-### Uncertainty classes — *open*
+### Uncertainty classes — *settled* (D-0022, first periodic review)
 
-No taxonomy yet. An earlier attempt (fit / design / efficacy error) was a
-category error: it treated the kit as a project making empirical claims, when the
-kit's actual relationship to uncertainty is that it **asks** each project to name
-its classes. Whether a launcher itself needs classes, and what they would be, is
-unsettled.
+Three classes, named from the defect ledger's observed clusters, legible
+under the objective statement (each is one way the human, the repo, and
+successive assistants fall out of agreement):
 
-**Settled by:** enough instantiations to see whether kit-level failures cluster
-in a way that wants naming. Until then, open — a placeholder here would model
-exactly the failure the kit exists to prevent.
+1. **Placement failures** — discipline stored where its trigger does not
+   fire.
+2. **Drift failures** — written state diverging from true state.
+3. **Attestation failures** — state claimed without verification.
+
+New defects are filed to a class or the taxonomy is amended. The axis was
+open from birth with the condition "settled by enough evidence to see
+kit-level failures cluster"; the evaluation campaign's ledger met it.
 
 ### Architecture — *provisional*
 
@@ -120,9 +123,13 @@ Additions specific to this project:
   invention.** A rule that cannot be sourced is a preference. Where a rule is
   asserted on trajectory rather than prevalence, say so in place (worked example:
   the four-living-document note in `AXES.md` §1).
-- **Prefer removing a rule to adding one.** The kit's failure mode is
-  accumulating rules nobody follows, at which point it becomes the thing it was
-  built to replace.
+- **The accretion hazard governs additions and removals** (D-0024,
+  superseding the prefer-removal preference; its four vetoes carry
+  forward). Every rule, distinction, and term competes for a fixed
+  attention budget — coverage versus attention. A distinction earns its
+  place by eliminating a specific failure mode; a term earns its place by
+  eliminating repeated explanation. What fails either test is removed;
+  what passes is kept without apology.
 - **This repo vendors no `launch_kit/`** — it *is* the kit. The frozen-copy
   mechanism (D-0014) has nothing to freeze here; `kit/` is live and under
   development.
@@ -181,7 +188,8 @@ Settling an open axis happens here — see **Annealing** above.
 - **Platform:** assistant sandbox (Ubuntu); user on Windows via GitHub Desktop;
   forward-slash POSIX paths in repo files.
 - **Toolchain:** none. Markdown only — no build, no tests, no dependencies.
-- **Byte rules:** UTF-8, LF, final newline, one sentence per line in prose.
+- **Byte rules:** UTF-8, LF, final newline, prose wrapped at 80 columns
+  (D-0023 — practice superseded the sentence-per-line convention).
 - **The wall this project actually hits:** the gap between what is written and
   what is practised. A kit rule nobody follows is worse than no rule, because it
   makes the document unreliable as a whole.

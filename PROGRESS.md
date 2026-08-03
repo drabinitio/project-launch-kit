@@ -10,7 +10,7 @@ Updated in the same commit as the change it describes.
 | Axis enumeration (`kit/AXES.md`) | built | derived from four source repos (structurally checked) | 11 axes; kit-asserts / project-answers split |
 | Charter template | built; v0.6 adds the accretion hazard, base-stamp steps, outbound rule | `inkextract`'s charter instantiated from it 2026-07-27 (v0.3 form) | three-state dispositions |
 | Bootstrap procedure | built | not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
-| Annealing discipline | built | first full exercise observed in an adopting project, 2026-08-03 direct reading (D-0020) — retrofit path, cadence adapted; not yet exercised by a kit-birthed project or by this repo | two triggers; rationale in D-0004 |
+| Annealing discipline | built | exercised by an adopting project (2026-08-03, D-0020) and by this repo (first periodic review, 2026-08-03: D-0022/23/24, all verdicts journaled); not yet exercised by a kit-birthed project | two triggers; rationale in D-0004 |
 | Working-session procedure | built | moved into the charter v0.3 (D-0013) | seven steps; deliver and ship are separate |
 | Human launch procedure | built | **followed once** — `inkextract` chartered 2026-07-27/28 (verified) | `kit/README.md`; step-zero fork exercised on the existing-repo branch |
 | Living-document templates | built | shapes observed in `affective-dynamics` | four, `*_TEMPLATE.md` at kit root since v0.2 (D-0010) |
@@ -55,11 +55,10 @@ None yet.
 
 ## 5. Open uncertainties
 
-- **The kit's own uncertainty classes** — *open*; matters because every
-  instantiated project is asked to name its classes and the kit cannot; settled
-  by enough instantiations to see whether kit-level failures cluster in a way
-  that wants naming. A placeholder here would model the exact failure the kit
-  exists to prevent.
+- **The kit's own uncertainty classes** — *settled 2026-08-03* (D-0022,
+  first periodic review): placement / drift / attestation, named from the
+  defect ledger's observed clusters. Kept in this list one cycle as a
+  worked example of an open uncertainty closing by its own condition.
 - **Is Architecture (coarse-then-resolve, bench vs. pipeline) universal?** —
   *provisional*; deeply operative in two of four source projects, not obviously
   in the other two; may be a domain pattern over-generalized. Settled by
@@ -95,6 +94,34 @@ None yet.
   the two were never the same text playing the same role.
 
 ## 6. Journal
+
+### 2026-08-03 — the first periodic review: every axis, every verdict
+- **Did:** ran the charter's periodic review, the whole session, verdicts
+  chosen per axis and recorded here including the no-changes. Settled:
+  uncertainty classes (D-0022 — placement / drift / attestation, from the
+  ledger's clusters). Superseded: the prose convention (D-0023 — practice
+  wins, 80-column wrap is now the written rule) and the prefer-removal
+  line (D-0024 — the hazard plus the failure-mode and compression tests;
+  four historical vetoes preserved under the new criteria). No change,
+  said explicitly: founding principle (provisional — operates
+  affirmatively everywhere, but its veto-form settling condition is
+  strictly unmet); architecture and identity-universality (provisional —
+  their condition names an instantiation unlike the sources; mtiar's
+  retrofit record informs but does not meet it); terminology (provisional
+  — apparatus complete, decision deferred to its own session because it
+  touches kit/ vocabulary); runtime, environment, version control, and
+  the six-documents item (conditions stand). The stacked-overlay episode
+  reviewed and closed without a new rule: the base stamp was the gate,
+  no uncovered failure mode — the new criteria's first decline.
+- **Found:** the decoration test passed against prediction — prefer-
+  removal held four genuine vetoes, so D-0024 is supersession with case
+  law, not deletion of decoration; the predicted-empty log would have
+  been weaker evidence than the operative one. And run 10's objective
+  statement made the uncertainty-class taxonomy legible: all three
+  classes are modes of the drift the kit exists to minimize.
+- **Next:** the terminology session (v0.7-adjacent, full apparatus
+  staged); the charter mirror — the author performs the D-0022/23/24
+  section replacements in custom instructions, same commit.
 
 ### 2026-08-03 — run 9: the fork, the compression test, and a decline
 - **Did:** recorded campaign run 9 — the deepest cross-vendor read, and
