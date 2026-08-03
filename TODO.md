@@ -291,7 +291,18 @@ Open questions belong in `PROGRESS.md` §5.
     traceability rule as its "much stronger criterion" — the convergence
     argument firing on a non-obvious choice from a reader who has never
     seen the charter that states it. Objective statement shipped to the
-    manuscript (v06) and staged for the v0.7 purpose statement.
+    manuscript (v06) and staged for the v0.7 purpose statement. **Run 11
+    (the thread pulled once more):** the critic's closing recommendation
+    — state the architecture up front: repo carries memory, AI carries
+    context, human carries authority — is the purpose statement shipped
+    in v0.6, which this same reader quoted and called the strongest idea
+    in run 9. It reconstructed and recommended what it had praised, with
+    no memory of either: cross-session drift performed by the reviewer on
+    itself — the thesis demonstrated by its examiner. Keepers to the
+    manuscript (v08): the working-memory-not-documentation distinction
+    (names the category error behind three "too heavy" critiques), the
+    substrate-assignment architecture (author-ratified, carbon/silicon),
+    and the protocol-boundary test joining the adjudicators.
   - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
     and scope — retrofit-path evidence only).** Four pointers walked
     (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
@@ -365,6 +376,13 @@ Open questions belong in `PROGRESS.md` §5.
       self-selection test in one line. Held from this overlay because a
       `kit/` change is a version change and one sentence does not earn a
       release; rides the next deliverable rev.
+
+- [ ] **v0.8 queue: the working-memory line** — one sentence near the head
+      of the root README: this repo is not documentation; it is
+      externalized working memory, structured for the reader that
+      reconstructs, not the reader that skims. Passes the failure-mode
+      test on three observed instances (runs 6, 9, 11 all graded working
+      memory by documentation's rubric).
 
 - [ ] **Reconcile against the six governing documents** — upload them, diff
       against `kit/AXES.md`, record recovered / invented / invisible-but-real.

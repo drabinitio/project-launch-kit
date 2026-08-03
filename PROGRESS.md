@@ -95,6 +95,19 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 (late) — run 11 to the manuscript; the examiner drifts
+- **Did:** captured run 11 in manuscript v08 before close: the critic
+  reconstructed and recommended the purpose statement it had quoted and
+  praised in run 9 — cross-session drift performed by the reviewer on
+  itself, the campaign's purest datum. Also to the manuscript: the
+  working-memory/documentation distinction, the substrate-assignment
+  architecture in the author's carbon/silicon terms (now also in the
+  abstract), and the protocol-boundary test as the vocabulary's third
+  adjudicator. One v0.8 queue item opened (the working-memory line,
+  three instances behind it). PDF rebuilt.
+- **Next:** sleep. Then: greenfield launch, six documents, or wherever
+  the thread pulls.
+
 ### 2026-08-03 — v0.7: the docket clears; the vocabulary litigated by count
 - **Did:** ran the terminology session with the full apparatus and shipped
   v0.7 in the same overlay. The tier question was decided by counted
