@@ -1,0 +1,22 @@
+Copyright (c) 2026 Rye Waldman
+
+This work is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the license, and
+indicate whether changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+## Scope
+
+The license covers this repository's own contents: the axis enumeration, the
+bootstrap and annealing procedures, the charter and living-document templates,
+and this repo's documentation.
+
+It does not extend to the documents a project *produces* by filling in those
+templates. An instantiated charter, and the living documents that grow from the
+template shapes, belong to the project that wrote them, under whatever license
+that project chooses. The templates are inputs, not a claim on the output.

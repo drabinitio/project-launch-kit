@@ -189,8 +189,14 @@ Settling an open axis happens here — see **Annealing** above.
 ## Version control and deliverables — *settled*
 
 Per `kit/AXES.md` §3: overlay zip at repo paths, archive listing shown, commit
-Summary + Description with each change. Repo is **private**; license deferred,
-trigger recorded in `README.md`.
+Summary + Description with each change. **License: CC BY 4.0**, © 2026 Rye
+Waldman, chosen at the trigger the deferral named — before the kit left private
+use (D-0019). The grant covers the kit and this repo's documents, including the
+manuscript; it does not reach the charters and living documents an instantiated
+project writes from the templates. The notice travels: `kit/LICENSE` rides in
+every vendored copy, since step 1 copies only `kit/`. **Contributions are not
+accepted; issues are.** Repo **visibility is the user's to state** — never
+probed, and not inferred from this line.
 
 **Versioning:** the kit versions as one set — the axis list, the charter
 template (its Annealing section included), the bootstrap procedure, and the

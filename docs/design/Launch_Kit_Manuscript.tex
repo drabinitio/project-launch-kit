@@ -17,7 +17,7 @@
 %   record the revision in the history table on page 1.
 %   Mechanics inherited from pointcloud-uncertainty's design document.
 % ---------------------------------------------------------------------
-\newcommand{\docversion}{01}
+\newcommand{\docversion}{02}
 \newcommand{\docstatus}{draft}   % "draft" | "final"
 
 % Revision history (also printed as a table on page 1)
@@ -26,6 +26,11 @@
 %         delivery, evidence discipline, retrofit tools, and the three
 %         case studies (self-instantiation, inkextract, mtiar), written
 %         at kit v0.4.
+%   02 -- licensing: CC BY 4.0 chosen at the deferral's trigger; the
+%         travelling notice (kit/LICENSE) and why the grant stops short
+%         of template-derived output; two defect-ledger entries (the
+%         notice that did not travel; the overlay that met a moved
+%         base). Written at kit v0.5.
 % ---------------------------------------------------------------------
 
 \pagestyle{fancy}
@@ -82,6 +87,11 @@ self-instantiation, the chartering of an image-processing project
 (\emph{inkextract}), and a reference-standard governance review of a
 satirical writing project (\emph{mtiar}). A defect ledger records what the
 first days of real use broke, and why each break improved the design.
+Revision 02 adds the licensing decision: an attribution licence chosen at
+the deferral's own recorded trigger, carried \emph{inside} the vendored
+kit because the distribution step was found to strand a root licence
+behind, and scoped to stop short of the documents projects write from the
+templates --- a launcher's licence, not a governor's.
 \end{abstract}
 
 \tableofcontents
@@ -99,6 +109,11 @@ Version & Summary \\
      provenance and manifest identification, delivery mechanics, evidence
      discipline, retrofit tools, three case studies, defect ledger.
      Written at kit v0.4. \\
+\hline
+02 & Licensing: CC BY 4.0 at the deferral's own trigger; the travelling
+     notice and the scope that stops short of template-derived output;
+     defect ledger gains the notice that did not travel and the overlay
+     that met a moved base. Written at kit v0.5. \\
 \hline
 \end{tabular}
 \end{center}
@@ -508,6 +523,33 @@ worked case behind the never-edit rule: the tempting fix --- a
 rejected, because a hash is falsifiable by anyone holding the kit's
 history and a label is not.
 
+\subsection{The licence travels with the kit}
+\label{sec:license}
+
+The kit is licensed CC~BY~4.0, chosen when its own recorded trigger fired
+--- \emph{add a licence before any of this leaves private use} --- rather
+than when the question first felt interesting. The choice turned on a
+structural fact: the kit's product is derivative works of its own text,
+since every launch copies the templates into another repository
+permanently. That rules out share-alike terms as a category error --- a
+governor clause on a launcher --- and it ruled out the MIT reflex on
+mechanics: MIT preserves notices on \emph{redistribution}, not credit on
+\emph{use}, so a launched project would owe nothing. Attribution on use is
+what the provenance stamp already practises culturally; CC~BY makes the
+legal counterpart point the same direction.
+
+Two placements carry one grant. The root \texttt{LICENSE} covers the
+repository; \texttt{kit/LICENSE} restates the grant inside the folder
+that travels, because the copy step of \S\ref{sec:provenance} takes only
+\texttt{kit/} --- a root licence never reaches a vendored copy. The
+travelling notice is self-scoping: a reader who finds it inside
+\texttt{launch\_kit/} is told it licenses the kit alone, that the
+surrounding project's licence is its own decision, and that documents
+written from the templates belong to the project that wrote them. The
+grant stopping short of the output is what makes the licence a launcher's
+licence: attribution is a provenance claim, and provenance is the one
+thing the frozen folder was already carrying.
+
 \section{Delivery Mechanics}
 \label{sec:delivery}
 
@@ -704,6 +746,22 @@ break. The ledger to date, compressed to the lessons:
 \item[The greenfield assumption.] The birth procedure assumed an empty
   folder and met a working codebase on its first outing
   (\S\ref{sec:birth}).
+\item[The notice did not travel.] Choosing a licence exposed that the
+  copy step takes only \texttt{kit/}, so a root \texttt{LICENSE}
+  strands behind while the templates it covers ship into every launched
+  repository. The kit's own distribution step structurally prevented
+  downstream compliance with the attribution licence it had just chosen.
+  Fixed by a self-scoping notice inside the folder that travels
+  (\S\ref{sec:license}).
+\item[The overlay met a moved base.] An overlay built against one commit
+  was extracted onto a tree three commits ahead, silently reverting the
+  intervening content in every file it carried. All pre-ship checks
+  passed, and the delivery's ``no deletions'' claim was true --- against
+  the stale base. The defect was caught by a human noticing a file size,
+  recovered in full from git history, and the reverting commit undone
+  before push. The candidate rule --- an overlay names the HEAD it was
+  built against, and extraction is valid only onto that HEAD --- is
+  queued rather than patched in silently, per the kit's own discipline.
 \end{description}
 
 Every entry above shares a signature: the defect was found by a human or

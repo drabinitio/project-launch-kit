@@ -6,6 +6,102 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0019 — CC BY 4.0, travelling with the kit; contributions closed, issues open
+
+- **Date:** 2026-08-02
+- **Status:** accepted
+
+**Context.** `README.md` carried a deferral with a checkable trigger: *add a
+license before any of this leaves private use.* Sharing the kit with an outside
+reader fires it. The choice is not the usual values question, because of a
+structural fact peculiar to this repo: **the kit's product is derivative works
+of its own text.** Every project launched from it copies the templates into its
+repo root and keeps them permanently. And the choice surfaced a distribution
+defect: `kit/README.md` step 1 copies only `kit/`, so a root `LICENSE` never
+reaches a vendored copy — the kit's own copy step structurally prevented
+downstream compliance with whatever attribution license it chose.
+
+**Decision — CC BY 4.0, in two placements; kit bumps to v0.5.**
+Attribution-permissive: adaptation and commercial use permitted, credit
+required. One grant, two files: root `LICENSE` covers the repository —
+kit, documents, manuscript — and `kit/LICENSE` restates the grant inside the
+folder that travels, self-scoped so a reader who finds it inside a vendored
+`launch_kit/` cannot mistake it for the surrounding project's license. Both
+state that the grant **does not reach the documents produced by filling in the
+templates** — those belong to the instantiating project, under whatever terms
+it chooses. `BOOTSTRAP.md`'s skeleton `LICENSE` item now says "your project's
+own" and names the distinction. The travelling notice changes what a vendored
+copy contains, which is exactly what the version string names: **v0.5**, with
+the previously queued v0.5 scope retargeted to v0.6 unchanged.
+
+Contributions are closed and issues are open, stated in `README.md`. The
+reasoning is not gatekeeping: sole copyright is the thing that is cheap to keep
+and expensive to recover, and the kit's own traceability rule — every rule
+traceable to an observed instance or an explicit invention — is hard to honour
+across merged patches from authors whose observed instances are not visible
+here. Issues carry the same evidence at no cost to either.
+
+**Alternatives rejected.** *Copyleft (CC BY-SA, GPL, MPL)* — rejected, but the
+scope of the objection was overstated when first raised in discussion and is
+corrected here. ShareAlike attaches to **Adapted Material**, and an instantiated
+charter qualifies — it starts as a copy of `CHARTER_TEMPLATE.md` and, since
+D-0016's pattern, inlines axes 1–5 as prose. It does **not** reach the
+project's code (a Collection is not an Adaptation) and does not trigger at all
+for a project that never publishes its charter. So the real cost is narrower
+than "encumbers every launched project": a repo whose `LICENSE` says one thing
+and whose `PROJECT_CHARTER.md` must say another, needing per-file notes
+forever, plus adoption friction from legal review that blocks anything
+copyleft-shaped without reading how narrow the obligation is. The dispositive
+objection is identity, not law: **ShareAlike is a governor clause.** This kit's
+stated nature is that it acts once at birth and is never consulted again,
+including by itself. A term that permanently constrains what every launched
+project may do with its own governing document contradicts that. Credit is a
+provenance claim; share-alike is a jurisdiction claim. The strongest case *for*
+it — preventing a substantially developed closed fork — is weakened here by
+contributions being closed, so "improvements flow back" is not a mechanism this
+project uses anyway. *MIT* — the default reflex, rejected on a factual
+correction: MIT requires notice preservation in *redistributed copies*, not
+credit on *use*, so a project launched from the kit would owe nothing. CC BY's
+attribution requirement extends to use, which matches what the kit already does
+culturally via the provenance stamp in every instantiated charter. *CC0 /
+public domain* — maximal freedom, but discards attribution entirely and is
+awkward in some jurisdictions. *Keep the license at root only* — the default
+that was actually shipped first, and caught by the user before commit: it
+licenses the repo while leaving every vendored copy bare, failing the
+attribution mechanics of the very license chosen. *A `VERSION`-style label
+instead of a full notice in `kit/`* — lost to the same reasoning as the
+manifest decision: the folder is frozen and self-describing, and a notice that
+travels must carry its own scope statement or it misleads. *Keep deferring* —
+rejected because the deferral's own trigger had fired; a trigger not honoured
+when it fires is worse than no trigger, being the exact "rule nobody follows"
+failure this charter names as the wall it hits.
+
+**Consequences.** Easier: the kit can be shared and published without a loose
+end; vendored copies carry their own attribution; instantiated projects are
+provably unencumbered; the informal provenance stamp now has a legal
+counterpart pointing the same direction. Harder: CC BY is slightly unusual on
+GitHub, where a code-shaped license is the reflex, and the kit now maintains
+two statements of one grant — accepted because they serve different readers,
+and both are inside the versioned set the changelog binds together.
+Irreversible in one direction only — recipients of a version keep its terms
+permanently; future versions may be relicensed while sole authorship holds,
+which is the stake the closed-contributions rule protects.
+
+**Recorded gap, not a defect to hide.** Both license files identify CC BY 4.0
+and link the canonical legalcode rather than reproducing it. The full text was
+not fetchable from the authoring sandbox, and reconstructing a legal document
+from recall would be precisely the fabrication this charter forbids.
+Consequence: GitHub's license detector matches full text, so the repo sidebar
+will not label the license until the official text is pasted into the root
+`LICENSE`. Tracked in `TODO.md`.
+
+**Evidence.** The trigger and its wording are **verified** (`README.md`
+inspected). That step 1 copies only `kit/`, leaving a root license behind, is
+**verified** (`kit/README.md` inspected). That the license text says what is
+described here is **asserted** — identified from the canonical name and URL,
+not fetched. That the scope statements are legally redundant rather than
+load-bearing is **derived**. Nobody in this decision is a lawyer.
+
 ## D-0018 — The kit repo carries a manuscript; the kit mandates none
 
 - **Date:** 2026-07-28

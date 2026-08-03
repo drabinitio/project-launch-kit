@@ -89,6 +89,32 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-02 — the licence deferral fires, and the overlay meets a moved base
+- **Did:** chose CC BY 4.0 and closed the `README.md` deferral at the trigger
+  it named — before the kit leaves private use (D-0019). Root `LICENSE` and a
+  self-scoping `kit/LICENSE` added; the second exists because `kit/README.md`
+  step 1 copies only `kit/`, so a root licence never reaches a vendored copy —
+  the kit's own distribution step structurally prevented downstream
+  attribution. Kit bumps to **v0.5**; the queued v0.5 scope retargets to v0.6
+  unchanged. Contributions closed, issues open. Manuscript revised to v02 in
+  the same delivery, PDF regenerated per D-0018's rule.
+- **Found:** (1) The licence choice turned on a structural fact, not a values
+  preference — **the kit's product is derivative works of its own text** —
+  which rules out MIT's reflex fit and narrows copyleft's appeal; the
+  dispositive objection to ShareAlike is identity, not law: it is a governor
+  clause on a launcher. (2) A delivery-mechanics defect, the session's second:
+  an overlay built against `db80253` was extracted onto `d6b9159`, silently
+  reverting three commits' worth of content in the files it carried. Every
+  pre-ship check passed; "no deletions" was true only against the stale base.
+  Caught by the user, from file size; recovered in full from history; the
+  reverting commit undone before push. The base-stamp rule is queued for v0.6
+  (`TODO.md` Now) rather than patched silently. (3) The session's own CRLF
+  check was broken under `dash` (`$'\r'` is a bashism) and reported clean on
+  files that were not — the fix ran under `od`; a reminder that a check that
+  cannot fail is not a check.
+- **Next:** user pastes the legalcode into root `LICENSE`; visibility decision;
+  v0.6 queue now carries the base-stamp rule alongside the 07-28 items.
+
 ### 2026-07-28 — the manuscript
 - **Did:** wrote `docs/design/Launch_Kit_Manuscript.tex` v01 (draft), the
   human-readable record of the kit's principles and development, with

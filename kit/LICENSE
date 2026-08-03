@@ -1,0 +1,24 @@
+Copyright (c) 2026 Rye Waldman
+
+The project-launch-kit — this folder's contents: the axis enumeration, the
+bootstrap procedure, the charter and living-document templates, and this
+notice's companion README — is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+## Scope — read this if you found this file inside launch_kit/
+
+This file licenses the KIT — the frozen folder it sits in — not the project
+around it.
+
+- Your project's license is its own decision and lives at your repo root.
+  Nothing here constrains it.
+- The charter and living documents your project wrote by filling in these
+  templates are YOURS, under whatever terms you choose. The templates are
+  inputs, not a claim on the output.
+- What CC BY asks of you is only this: if you redistribute or adapt the kit
+  itself, credit the source and note your changes. Keeping this frozen
+  folder intact — which the kit's own provenance rule already requires —
+  satisfies the attribution obligation for the vendored copy.

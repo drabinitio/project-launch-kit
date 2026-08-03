@@ -109,8 +109,10 @@ that produce placeholders:
       `DECISIONS.md` entry stating why, not a silent exception.
 - [ ] `.gitattributes` if line endings are per-file load-bearing; otherwise pick
       a uniform policy and record it in `ENVIRONMENT.md`.
-- [ ] `LICENSE` — or, while private, record the deferral **and its trigger** in
-      the README: not yet chosen; add before the work leaves private use.
+- [ ] `LICENSE` — **your project's own**, or, while private, record the deferral
+      **and its trigger** in the README: not yet chosen; add before the work
+      leaves private use. `launch_kit/LICENSE` is not it — that file licenses
+      the vendored kit and says nothing about your project.
 
 ## 4. Seed the living documents
 

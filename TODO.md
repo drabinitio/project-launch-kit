@@ -5,6 +5,47 @@ Open questions belong in `PROGRESS.md` §5.
 
 ## Now
 
+- [ ] **Paste the official CC BY 4.0 legalcode into the root `LICENSE`**
+  - **Where:** replace the body of `LICENSE`, keeping the copyright line and
+    the Scope section; source is
+    `https://creativecommons.org/licenses/by/4.0/legalcode`. `kit/LICENSE`
+    stays as the short self-scoping notice — a 7,500-word legal text inside
+    every vendored copy serves no reader there.
+  - **Why:** GitHub's license detector matches against full text, so the repo
+    sidebar shows no license label until it is present. The current file names
+    and links the license correctly but was authored where the canonical text
+    could not be fetched (D-0019).
+  - **Validation:** GitHub's repo sidebar reads "CC BY 4.0" after the push.
+
+- [ ] **Decide and execute repo visibility**
+  - **Where:** GitHub settings; a user action, not an overlay
+  - **Why:** the license is chosen, so the blocker the deferral named is gone.
+    Two things to do first if publication is wanted: (1) skim `git log` — the
+    history goes public with the tree; (2) confirm the author identity in the
+    commits is the one intended to be public. All commits are authored
+    `drabinitio <rye.waldman@gmail.com>` (verified 2026-08-02); rewriting that
+    is far cheaper before publication than after.
+  - **Validation:** `README.md` and the charter say nothing about visibility
+    that the user has not stated — the charter's never-probe rule holds.
+
+- [ ] **Design the overlay base-stamp rule** — queue for v0.6 alongside the
+      delivery items already there
+  - **What:** an overlay names the HEAD it was built against; extraction is
+    valid only onto that HEAD, and the pre-ship "no deletions" claim is scoped
+    to it explicitly. Candidate homes: `AXES.md` axis 3, the charter's working
+    session steps 4 and 6.
+  - **Why (observed instance, 2026-08-02):** the first license overlay was
+    built against `db80253` and extracted onto a tree at `d6b9159`, silently
+    reverting the v0.5 queue (46 lines), the manuscript decision entry, and
+    the manuscript journal entry — every check passed, the delivery said "no
+    deletions," and both statements were true only against the stale base. The
+    defect was caught by the user noticing file size, not by any written
+    check. Recovered in full from git history; the reverting commit was
+    undone before push.
+  - **Validation:** the rule exists in imperative grammar (per the
+    placement-is-not-sufficient finding) and the next overlay delivery states
+    its base hash.
+
 - [x] **Make `ANNEALING.md` travel to instantiated projects** — resolved
       differently than designed: the file is dissolved into an **Annealing**
       section of the charter itself (D-0011), so the mechanism travels wherever
@@ -40,9 +81,11 @@ Open questions belong in `PROGRESS.md` §5.
 
 ## Next
 
-- [ ] **v0.5 — name what the kit is for, and carry the retrofit tools.**
+- [ ] **v0.6 — name what the kit is for, and carry the retrofit tools.**
       Queued from the post-launch conversations of 2026-07-28; recorded here so
-      the repo remembers it rather than a chat.
+      the repo remembers it rather than a chat. *(Queued as v0.5 until
+      2026-08-02; retargeted unchanged when the license release took that
+      number — D-0019.)*
   - Purpose statement in `kit/README.md`: **the repo remembers, the assistant
     reads, the user decides** — any step requiring the human to remember what
     the repo could carry is a defect by definition. This is the test the old

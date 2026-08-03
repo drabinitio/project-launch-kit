@@ -61,12 +61,40 @@ one.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.5 | 2026-08-02 | The license travels with the kit: CC BY 4.0 chosen at the deferral's own trigger (D-0019); `kit/LICENSE` added because step 1 copies only `kit/`, so a root `LICENSE` never reaches a vendored copy — the kit's own distribution step structurally prevented downstream attribution compliance. The vendored notice is self-scoping: it licenses the kit alone, and states that template-derived documents belong to the instantiating project. `BOOTSTRAP.md`'s skeleton `LICENSE` item now distinguishes the project's own license from `launch_kit/LICENSE`. The queue previously labelled v0.5 retargets to v0.6, unchanged in content. |
 | 0.4 | 2026-07-28 | Fixes earned by the first instantiation (`inkextract`): kit version string carried in `kit/README.md` and read by the stamping step; source-of-truth anchor may be born open and settled by publication; session-start check inverted — the uploaded zip is the attestation, the assistant briefs the user, never asks them to confirm a hash or recall repo state; never-probe-the-anchor and ask-don't-infer rules; axis 8 veto-log exception for chartered projects (D-0017). |
 | 0.3 | 2026-07-27 | Kit vendored into each project as `launch_kit/`; birth is an ordinary working session (D-0014). Working-session procedure moved from `BOOTSTRAP.md` into the charter, with the placement rule generalized into axis 1 (D-0013). Project knowledge holds nothing mutable; repo URL anchors the charter; session-start identity check; connectors ruled out as sources of truth (D-0012). Launch instructions moved into `kit/README.md` with a greenfield/brownfield fork; brownfield birth made evidence-first (D-0015). |
 | 0.2 | 2026-07-27 | Flat kit mirroring project knowledge; templates renamed `*_TEMPLATE.md` at kit root; `ANNEALING.md` dissolved into the charter's Annealing section; `BOOTSTRAP.md` rewritten around kit-into-knowledge deployment; delivery handover split into its own working-session step; overlay-cannot-delete rule added to axis 3. |
 | 0.1 | 2026-07-27 | Initial baseline: eleven axes with kit-asserts/project-answers split; three-state dispositions; bootstrap and annealing procedures; four living-document templates; self-instantiation with eight bootstrap decisions. |
 
+## Contributing
+
+**External contributions are not accepted.** The kit is single-authored by
+design: sole copyright is what keeps its terms changeable, and a methodology
+document assembled from merged patches loses the traceability rule it asks of
+everyone else — every rule traceable to an observed instance or an explicit
+invention.
+
+**Issues are welcome, and are the useful channel.** A missing axis, a rule that
+misfires, friction from a real launch — that is the evidence the kit is built to
+consume, and v0.4 exists because exactly that came back from `inkextract`. Fixes
+are authored here and recorded in `DECISIONS.md`; where an issue caused one, the
+entry says so.
+
+Forking is the remedy for a disagreement the issue tracker does not resolve, and
+the license permits it without asking.
+
 ## License
 
-Not yet chosen — the repo is private. **Trigger:** add one before any of this
-leaves private use.
+[CC BY 4.0](LICENSE) — Creative Commons Attribution 4.0 International.
+© 2026 Rye Waldman. Chosen at the deferral's own trigger — before the kit left
+private use (D-0019).
+
+Use it, adapt it, launch projects from it, commercially or not; credit the
+source and say whether you changed it. The notice travels: `kit/LICENSE` rides
+inside every vendored `launch_kit/` copy, because the root file does not.
+
+**The license does not reach the output.** Charters and living documents
+produced by filling in these templates belong to the project that produced them,
+under whatever license that project chooses. A kit that encumbered the projects
+it launched would be unusable for the one thing it is for.
