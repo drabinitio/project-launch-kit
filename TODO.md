@@ -87,6 +87,12 @@ Open questions belong in `PROGRESS.md` §5.
       the repo remembers it rather than a chat. *(Queued as v0.5 until
       2026-08-02; retargeted unchanged when the license release took that
       number — D-0019.)*
+  - **The accretion hazard travels (D-0021):** one sentence in
+    `CHARTER_TEMPLATE.md`'s Annealing section — accretion is the standing
+    hazard of any governing-document system, and the review's third
+    verdict is its removal mechanism. Awareness, not preference;
+    validation: the sentence exists in imperative-free hazard grammar and
+    the next instantiated charter carries it.
   - Purpose statement in `kit/README.md`: **the repo remembers, the assistant
     reads, the user decides** — any step requiring the human to remember what
     the repo could carry is a defect by definition. This is the test the old
@@ -285,16 +291,17 @@ Open questions belong in `PROGRESS.md` §5.
       Validation: the next outbound artifact states the commit it was
       zipped at.
 
-- [ ] **Decide whether prefer-removal travels** — the charter's "prefer
-      removing a rule to adding one" names the kit's own biggest failure
-      mode (rule accretion until it becomes the thing it replaced), and an
-      outside reader (run 6) independently rediscovered exactly that risk
-      as their top concern — but the principle lives in this repo's
-      project-specific charter additions and ships nowhere in `kit/`. A
-      launched project never receives the guard against the design's named
-      risk. Open question for the reusable layer: does it belong in
-      `AXES.md` as generic discipline, or is it workshop-specific? The
-      placement rule's own logic argues for travel; discussion pending.
+- [x] **Decide whether prefer-removal travels** — decided 2026-08-03, by the
+      author: **as a named hazard, not a rule** (D-0021). The awareness
+      travels — one sentence in the charter template's Annealing section
+      naming accretion as the standing hazard and the review's third
+      verdict as the removal mechanism — while the preference stays home,
+      on traceability (no destination instance) and on character (the
+      commitment inverts when inherited; adoption-on-merit is the observed
+      healthy crossing pattern). The author's reasoning superseding the
+      home line's strength is in the entry. Implementation queued in v0.6
+      below; the home-charter softening question rides the periodic
+      review.
 
 - [ ] **Manuscript v04: defect-ledger entry for the stale status prose** —
       the README status block and `PROGRESS.md` §1's closing paragraph

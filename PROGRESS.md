@@ -96,6 +96,26 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 — prefer-removal settled: hazard travels, preference stays
+- **Did:** the author ruled on the open travel question — named hazard,
+  not rule (D-0021). Entry recorded with the author's own reasoning: the
+  home line was always a little strong; rules encode lessons learned, and
+  the real failure is exhaustiveness — every incident its own rule until
+  the constraints stiffen — not addition itself. TODO item closed;
+  implementation (one sentence in the template's Annealing section)
+  queued into v0.6; the home-charter softening question routed to the
+  periodic review as verdict-three material.
+- **Found:** the settlement is itself a worked example of the pattern it
+  chose — the decision declines to export a preference and exports the
+  awareness instead, exactly the adoption-on-merit crossing the record
+  already shows working (D-0010; `mtiar`'s declined tenth file). Also on
+  the record: the assistant made the same no-op edit slip a third time in
+  three sessions (an insert attempted as an identical-string replace) —
+  now a pattern for its own conduct, noted here so the count is kept.
+- **Next:** the periodic review holds three armed items: the section-level
+  staleness class, the home-line softening, and the decoration-test check
+  on the home principle's own veto log.
+
 ### 2026-08-03 — the evaluation campaign closes: six runs, the yield recorded
 - **Did:** consolidated runs 3–6 into the record. README gains the
   verifiability paragraph — run 2's finding retired against the artifact,

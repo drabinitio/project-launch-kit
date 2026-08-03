@@ -6,6 +6,55 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0021 — Prefer-removal travels as a named hazard, not a rule
+
+- **Date:** 2026-08-03
+- **Status:** accepted
+
+**Context.** Run 6 of the evaluation campaign independently named process
+accretion — the kit becoming harder to launch than the projects it helps —
+as the design's top risk. The guard against it, this charter's "prefer
+removing a rule to adding one," ships nowhere in `kit/`: a launched project
+never receives the principle protecting against the design's own named
+failure mode. Three prior findings say a guard stored where its trigger does
+not fire fails.
+
+**Decision.** The **awareness travels; the preference does not.** The
+charter template's Annealing section gains one sentence naming accretion as
+the standing hazard of any governing-document system and pointing at the
+review's third verdict as the built-in removal mechanism. Implementation
+rides v0.6 — a `kit/` change is a version change, and one sentence does not
+justify its own release. The author's reasoning, recorded in the author's
+own terms: the home principle was always a little strong. Rules are
+typically added because of a lesson learned, so a blanket removal-preference
+overshoots; the actual failure is **exhaustiveness** — encoding every
+possible incident as its own rule, painting the project into a corner of
+unreasonably stiff constraints, instead of holding a core set of principles
+that generalize. The hazard formulation captures that; the preference
+formulation does not.
+
+**Alternatives rejected.** *Ship the preference as a rule in `AXES.md`* —
+lost on traceability: no instantiated project has been observed suffering
+accretion, and "plausibly good everywhere" is exactly the reasoning the
+traceability rule exists to block. Lost also on character: a project that
+receives its skepticism-of-rules *as an inherited rule* holds the
+commitment in inverted form; the observed healthy pattern is
+adoption-on-merit at the destination (D-0010 at `inkextract`; `mtiar`
+declining a tenth governing file with no inherited principle needed).
+*Leave it home* — lost on the observed instance: an outside reader
+rediscovered the risk from scratch because nothing that travels names it,
+the third placement failure on the record.
+
+**Consequences.** Easier: launched projects arrive knowing the hazard and
+already owning the removal mechanism, without inheriting a disposition.
+Forecloses: nothing — a project that observes accretion in itself adopts
+whatever preference its own evidence supports. Opens, and deliberately held
+separate: whether this repo's own charter line should be softened to match
+the author's stated position. Held because the charter mirrors into the
+project's custom instructions, so an amendment is the author's to perform
+in both places — queued for the periodic review, where a written line
+diverging from the author's actual position is verdict-three material.
+
 ## D-0020 — Direct reading of `mtiar`, and the strict boundary on what crosses
 into this public repo
 
