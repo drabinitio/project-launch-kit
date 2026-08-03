@@ -167,7 +167,9 @@ Open questions belong in `PROGRESS.md` §5.
     decision: run 9's shrink proposal (observed / inferred / reported)
     against the counter-claim that *structurally checked* survives the
     test — most campaign findings landed there — checkable against usage
-    counts in this repo's own documents.
+    counts in this repo's own documents. **Resolved by D-0025 (v0.7):**
+    counted usage decided it — attested adopted, the shrink declined,
+    routes formalized, ported-and-checked flagged.
   - **Oblivious-context evaluation, first run 2026-08-03** — the fresh-agent
     field-test instrument observed in `mtiar`'s record, pointed at the kit:
     an outside session given the public repo under an explicit distrust
@@ -337,14 +339,17 @@ Open questions belong in `PROGRESS.md` §5.
       dissolved rather than noted: D-0016 inlines axes 1–5, so the charter now
       *is* what the template produces. The remaining divergence is only the
       project-specific additions every charter is expected to carry.
-- [ ] **v0.7 queue: the objective statement into the purpose statement** —
+- [x] **v0.7 queue — cleared 2026-08-03, all three items in the release:**
+      identity sentence and objective statement at the head of
+      `kit/README.md`; capable-reader assumption in the boundary
+      paragraph. Original items follow. — objective statement:
       "minimize epistemic drift between the human, the repository, and
       successive AI assistants over the lifetime of a project" (run 10;
       coined by an outside reader, ratified by the author) — the
       complement of the identity sentence: what the kit *is* and what it
       *optimizes*, one line each, at the head of `kit/README.md`.
 
-- [ ] **v0.7 queue: state the capable-reader assumption** — one sentence
+- [x] *(cleared with the above)* — one sentence
       in the purpose statement: the kit assumes an assistant that can
       carry a dense charter every session; density is a design parameter
       matched to the origin platform's capability class, not an
@@ -354,7 +359,7 @@ Open questions belong in `PROGRESS.md` §5.
       whole class of simplification suggestions by stating the scope
       they fall outside of.
 
-- [ ] **v0.7 queue: the identity sentence into `kit/README.md`** — the
+- [x] *(cleared with the above)* — the
       one-liner now heading the root README belongs at the head of the
       travelling copy too, so a vendored-kit reader gets the
       self-selection test in one line. Held from this overlay because a

@@ -6,6 +6,54 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0025 — The terminology session: attested adopted, the shrink declined
+
+- **Date:** 2026-08-03
+- **Status:** accepted; resolves the taxonomy question open since 2026-08-02
+
+**Context.** The taxonomy item held two pulls (internal coinage pressure to
+grow the tier vocabulary; external accessibility pressure to shrink it),
+an adjudicator hierarchy adopted from the campaign (the failure-mode test
+for distinctions, the compression test for terms), the dependency-graph
+method, and the objective statement as the criterion anchor. The session
+ran the tests against **counted usage in the corpus** (verified tier: 80
+uses of *verified*, 22 *structurally checked*, 32 *derived*, 15
+*attested*, 13 each *asserted*/*assumed*, 2 *ported-and-checked* — both
+its own definition).
+
+**Decision.** Four parts. (1) **Attested is adopted** into the template's
+ladder, between derived and asserted: stated by the party who holds the
+fact; the maximum tier for facts checkable only against a source the
+reader lacks. Fifteen working uses without ever being defined — it
+adopted itself; the decision records what practice already did. (2) **The
+shrink proposal (observed / inferred / reported) is declined**, verified
+against usage: *structurally checked* alone carries 22 working claims
+whose coherence-is-not-truth distinction the shrink would erase; the
+proposal optimizes cognitive complexity where the ladder exists for
+protocol complexity. (3) **Settlement routes are formalized** as
+annotations on *settled* — by decision / by practice / by evidence — from
+live field use (2 and 4 uses respectively for the latter two). (4)
+**Ported-and-checked stays, flagged**: zero exercised instances in this
+corpus, but its habitat is code projects this repo cannot test; removed
+if the next code-project reading shows it idle. The charter glossary
+survives whole — every term has case law, including the decoration test,
+which operated in D-0024.
+
+**Alternatives rejected.** *Shrink the ladder* — lost on counted usage
+(above). *Adopt attested informally* — lost: fifteen undefined uses is
+drift-in-progress; the definition is the fix. *Remove ported-and-checked
+now* — lost on habitat: absence of use in a documentation repo is weak
+evidence about a code-project term; the flag with a named trigger is the
+traceable form. *Grow the disposition states* (settled-by-evidence as a
+fourth state) — lost: routes annotate, states stay three; a fourth state
+would fail the failure-mode test (no ambiguity it resolves that the
+annotation does not).
+
+**Consequences.** Template ladder and AXES disposition section edited
+(v0.7); the terminology decision that was deferred from the periodic
+review is closed; the manuscript's open-trajectory bullet on the evidence
+vocabulary resolves.
+
 ## D-0024 — The prefer-removal line superseded by the hazard and the two tests
 
 - **Date:** 2026-08-03

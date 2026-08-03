@@ -95,6 +95,27 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 — v0.7: the docket clears; the vocabulary litigated by count
+- **Did:** ran the terminology session with the full apparatus and shipped
+  v0.7 in the same overlay. The tier question was decided by counted
+  usage (verified tier): attested adopted — fifteen working uses that had
+  never been defined; the shrink declined — structurally checked alone
+  carries 22 claims the collapse would erase; settlement routes
+  formalized from live use; ported-and-checked flagged with a removal
+  trigger rather than removed from the wrong habitat. D-0025. The three
+  queued one-liners landed at the head of `kit/README.md`: identity,
+  objective, capable-reader. Manuscript to v07 (trajectory bullet on the
+  evidence vocabulary resolves; PDF rebuilt). Charter mirror confirmed
+  in-session: the assistant's own context carries the D-0022/23/24 text.
+- **Found:** the vocabulary decision was, in the end, empirical — every
+  ruling traces to a count in the corpus, which is the only way this
+  project would have wanted its words litigated. The one term the tests
+  failed was one no critic named; the fifteen-use term no one had
+  defined was the real drift, caught by the session the campaign armed.
+- **Next:** the six governing documents (needs uploads); a greenfield
+  launch remains the standing evidence gap; otherwise the queue is, for
+  the first time since birth, empty of armed items.
+
 ### 2026-08-03 — the first periodic review: every axis, every verdict
 - **Did:** ran the charter's periodic review, the whole session, verdicts
   chosen per axis and recorded here including the no-changes. Settled:

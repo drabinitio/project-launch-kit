@@ -1,6 +1,11 @@
 # project-launch-kit
 
-**Kit version: 0.6** — the string `BOOTSTRAP.md` stamps into a new charter.
+**A project-launch kit for establishing laboratory-notebook discipline,
+generalized off the bench to span code and prose.** Its objective: minimize
+epistemic drift between the human, the repository, and successive AI
+assistants over the lifetime of a project.
+
+**Kit version: 0.7** — the string `BOOTSTRAP.md` stamps into a new charter.
 The changelog lives in the kit repo's root `README.md`; a vendored copy is
 frozen at this version by definition.
 
@@ -34,7 +39,12 @@ negative results recorded, uncertainty that never pools. It is not tuned for
 shipping velocity, and judged by ship-fast standards it will always read as
 heavy; that is a boundary, not a defect. For a weekend script or a throwaway
 prototype, skip the machinery — read `AXES.md` once as a checklist and take
-what generalizes. That is the right dose, not a lesser one.
+what generalizes. That is the right dose, not a lesser one. One more
+assumption, stated: the kit assumes an assistant that can carry a dense
+charter every session. The density is protocol precision for the reading
+model — distinctions that specify behavior unambiguously — not prose for
+human comfort; simplifications whose beneficiary is a weaker reader are out
+of scope by design.
 
 ## Launching a project — do this
 

@@ -92,7 +92,14 @@ deliberate departures and want a `DECISIONS.md` entry._
     never claim a run that did not happen, never invent output, invariant checks
     before and after algorithmic changes.
 - **Tag every substantive claim with its evidence tier:** verified /
-  ported-and-checked / structurally checked / derived / asserted / assumed.
+  ported-and-checked / structurally checked / derived / attested / asserted /
+  assumed. **Attested** (adopted from field use, D-0025): stated by the
+  party who holds the fact — the uploaded zip on repo state, the user on
+  visibility or intent — the maximum tier available for facts checkable
+  only against a source the reader lacks; distinct from *asserted*, a bare
+  claim with no such standing. *Ported-and-checked* carries a flag: the one
+  ladder term with no exercised instance in the kit's own corpus; removed
+  if the next code-project reading shows it idle.
   {Any permanent caps the uncertainty classes impose.}
 - **Instrument honestly.** Time the loads, not just the compute. A timer that
   starts after the expensive line reports 0.0s and lies.

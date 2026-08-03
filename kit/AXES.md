@@ -26,9 +26,12 @@ down, not implied:
   §5 (open uncertainties — things not known, as distinct from things not yet
   done).
 
-A provisional or open axis is not a defect. An *unmarked* one is. See the
-charter's **Annealing** section for how these states change over the life of
-the project.
+A provisional or open axis is not a defect. An *unmarked* one is. A settled
+axis records its **route** (D-0025, formalized from field use): *by
+decision* (the default — reasoning in `DECISIONS.md`), *by practice* (a
+brownfield habit examined and kept), or *by evidence* (a measurement or
+constraint settled it). See the charter's **Annealing** section for how
+these states change over the life of the project.
 
 ## Settling schedule
 
