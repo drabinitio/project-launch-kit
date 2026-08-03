@@ -29,8 +29,10 @@ Open questions belong in `PROGRESS.md` §5.
       licence label was already confirmed on the private repo, so no
       validation remains that publication would add.
 
-- [ ] **Design the overlay base-stamp rule** — queue for v0.6 alongside the
-      delivery items already there
+- [x] **Design the overlay base-stamp rule** — **shipped in v0.6**: axis 3
+      states the rule in imperative grammar and the charter template carries
+      it in working-session steps 4 and 6; every delivery in this repo since
+      2026-08-02 has stated its base hash, so the rule ships pre-exercised
   - **What:** an overlay names the HEAD it was built against; extraction is
     valid only onto that HEAD, and the pre-ship "no deletions" claim is scoped
     to it explicitly. Candidate homes: `AXES.md` axis 3, the charter's working
@@ -82,7 +84,15 @@ Open questions belong in `PROGRESS.md` §5.
 
 ## Next
 
-- [ ] **v0.6 — name what the kit is for, and carry the retrofit tools.**
+- [x] **v0.6 — shipped 2026-08-03.** Purpose statement with the honest
+      applicability boundary, briefing shape, mid-session conduct rule,
+      retrofit section (four tools, adoption-on-merit noted), accretion
+      hazard into the template (D-0021), base-stamp and outbound rules into
+      axis 3 and the working session, anchor `.git` equivalence. Not built,
+      deliberately: the taxonomy extension (both pulls recorded, undecided)
+      and the oblivious-context instrument write-up (campaign section of
+      manuscript v04 is its record; whether it joins the retrofit tools in
+      `kit/` waits for a second project to run it). Queued scope follows:
       Queued from the post-launch conversations of 2026-07-28; recorded here so
       the repo remembers it rather than a chat. *(Queued as v0.5 until
       2026-08-02; retargeted unchanged when the license release took that
@@ -208,7 +218,15 @@ Open questions belong in `PROGRESS.md` §5.
     into the purpose-statement item above), the process-accretion risk
     independently rediscovered (see the prefer-removal item below), and
     shrink-pressure on the vocabulary (folded into the taxonomy bullet).
-    Plus a third post-fix coherence pass finding nothing.
+    Plus a third post-fix coherence pass finding nothing. **Run 7 (the
+    reframe read, same evaluator as runs 2–3, post-D-0021 zip):** verified
+    the shipped verifiability paragraph and D-0021 as substantive; supplied
+    the campaign's sharpest self-description — the launch kit is the
+    byproduct, the artifact is the defect-driven self-revision loop, fully
+    verifiable from committed history where the deployments are not; and
+    landed the criticism that forced v0.6 — three zips of meta-layer growth
+    against a byte-identical deliverable. v0.6, built and recorded in one
+    commit with this entry, is the answer on the record.
   - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
     and scope — retrofit-path evidence only).** Four pointers walked
     (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
@@ -281,8 +299,10 @@ Open questions belong in `PROGRESS.md` §5.
       the complete fix, not a substitute for one. Remainder rides
       manuscript v04: the same statement in the case-studies section.
 
-- [ ] **Artifacts leave the project at a commit, never as a dirty tree** —
-      rule candidate from run 3's observed instance: the author rezipped an
+- [x] **Artifacts leave the project at a commit, never as a dirty tree** —
+      **shipped in v0.6**, axis 3 and a closing note on the template's
+      working session. Was a rule candidate from run 3's observed
+      instance: the author rezipped an
       extracted-but-uncommitted overlay for outside review, and the reader
       caught the dirty state and graded it untrustworthy — correctly, by
       this project's own physics. The charter's delivery steps govern
@@ -303,7 +323,15 @@ Open questions belong in `PROGRESS.md` §5.
       below; the home-charter softening question rides the periodic
       review.
 
-- [ ] **Manuscript v04: defect-ledger entry for the stale status prose** —
+- [x] **Manuscript v04 — done 2026-08-03**, with more than the queued entry:
+      ledger gains the stale-status-prose entry (with the read-the-section
+      corollary) and the dirty-tree entry; the campaign has its own case-study
+      subsection; the verifiability statement lands at the head of the case
+      studies; and the Trajectory section's annealing bullet was found
+      carrying the exact staleness class the new ledger entry names ("never
+      yet run anywhere," three sections after the case study reporting the
+      run) — corrected, and left visible in place as a worked instance.
+      Original queued scope follows for the record: —
       the README status block and `PROGRESS.md` §1's closing paragraph
       asserted a superseded state (v0.4 header; "nothing has survived
       contact with a real instantiation") through two subsequent releases
@@ -314,7 +342,8 @@ Open questions belong in `PROGRESS.md` §5.
       same-commit rule needs a read-the-section corollary. Ride the next
       manuscript revision rather than rebuilding the PDF for one entry.
 
-- [ ] **State the anchor-match rule's `.git`-suffix equivalence** — observed
+- [x] **State the anchor-match rule's `.git`-suffix equivalence** — done in
+      v0.6, `AXES.md` §2 and the template's step 2. Originally observed
       2026-08-03 at `inkextract`'s first live anchor check: its criterion
       said "character for character," and the pass holds only modulo the
       conventional `.git` suffix a git remote carries and a recorded anchor

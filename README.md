@@ -23,7 +23,7 @@ birth, and is never consulted again — including by itself.
 
 ## This repo's own status
 
-**v0.5 — public, CC BY 4.0, with two deployments read as evidence.** The
+**v0.6 — public, CC BY 4.0, with two deployments read as evidence.** The
 evidence splits by path. **Birth path** (`inkextract`, chartered
 2026-07-27/28): the walk worked, four defects came back and are fixed below,
 and the brownfield path, the inventory step, settled-by-practice, and the
@@ -78,6 +78,7 @@ one.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.6 | 2026-08-03 | The deliverable answers the evaluation campaign. `kit/README.md` gains the purpose statement (the repo remembers, the assistant reads, the user decides) with an honest applicability boundary — laboratory practice, not shipping velocity; skip it for a weekend script — plus the session-start briefing shape, the ask-don't-quiz conduct rule generalized to mid-session, and the retrofit section (four tools, adoption on merit). The accretion hazard travels into the charter template's Annealing section (D-0021). The overlay base-stamp rule and the outbound-at-a-commit rule land in axis 3 and the working session, each traceable to an observed instance. Anchor matching stated modulo a trailing `.git`. Scope queued since 2026-07-28, grown by seven adversarial readings. |
 | 0.5 | 2026-08-02 | The license travels with the kit: CC BY 4.0 chosen at the deferral's own trigger (D-0019); `kit/LICENSE` added because step 1 copies only `kit/`, so a root `LICENSE` never reaches a vendored copy — the kit's own distribution step structurally prevented downstream attribution compliance. The vendored notice is self-scoping: it licenses the kit alone, and states that template-derived documents belong to the instantiating project. `BOOTSTRAP.md`'s skeleton `LICENSE` item now distinguishes the project's own license from `launch_kit/LICENSE`. The queue previously labelled v0.5 retargets to v0.6, unchanged in content. |
 | 0.4 | 2026-07-28 | Fixes earned by the first instantiation (`inkextract`): kit version string carried in `kit/README.md` and read by the stamping step; source-of-truth anchor may be born open and settled by publication; session-start check inverted — the uploaded zip is the attestation, the assistant briefs the user, never asks them to confirm a hash or recall repo state; never-probe-the-anchor and ask-don't-infer rules; axis 8 veto-log exception for chartered projects (D-0017). |
 | 0.3 | 2026-07-27 | Kit vendored into each project as `launch_kit/`; birth is an ordinary working session (D-0014). Working-session procedure moved from `BOOTSTRAP.md` into the charter, with the placement rule generalized into axis 1 (D-0013). Project knowledge holds nothing mutable; repo URL anchors the charter; session-start identity check; connectors ruled out as sources of truth (D-0012). Launch instructions moved into `kit/README.md` with a greenfield/brownfield fork; brownfield birth made evidence-first (D-0015). |

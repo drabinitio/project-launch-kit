@@ -17,7 +17,7 @@
 %   record the revision in the history table on page 1.
 %   Mechanics inherited from pointcloud-uncertainty's design document.
 % ---------------------------------------------------------------------
-\newcommand{\docversion}{03}
+\newcommand{\docversion}{04}
 \newcommand{\docstatus}{draft}   % "draft" | "final"
 
 % Revision history (also printed as a table on page 1)
@@ -37,6 +37,13 @@
 %         split); case studies extended with tiered findings;
 %         \kitversion corrected to 0.5 (unbumped at rev 02). Written at
 %         kit v0.5.
+%   04 -- the evaluation campaign (seven adversarial readings) and the
+%         v0.6 release it forced: purpose statement with applicability
+%         boundary, briefing shape, retrofit tools, accretion hazard
+%         (D-0021), base-stamp and outbound-at-a-commit rules; ledger
+%         gains the stale-status-prose and dirty-tree entries; the
+%         verifiability statement lands in the case studies; Trajectory
+%         staleness fixed. Written at kit v0.6.
 % ---------------------------------------------------------------------
 
 \pagestyle{fancy}
@@ -55,7 +62,7 @@
   \renewcommand{\footrulewidth}{0.4pt}%
 }
 
-\newcommand{\kitversion}{0.5}
+\newcommand{\kitversion}{0.6}
 
 \title{The Project Launch Kit:\\
 Coverage, Not Completion\\[4pt]
@@ -103,7 +110,16 @@ delivered as repositories, each was read directly as evidence in the
 kit's own working session, under a recorded procedure, a strict boundary
 on what deployment material may enter a public artifact, and an explicit
 split between what validates the birth path and what validates the
-retrofit path.
+retrofit path. Revision 04 records the evaluation campaign --- seven
+adversarial readings across two vendors, run against the public
+repository under an explicit distrust framing --- and the v0.6 release
+it forced: the campaign found real staleness defects, an evidence
+verifiability gap, and a missing applicability boundary, and the kit's
+answer to each is now in the deliverable rather than the queue. One
+outside reading supplied the manuscript's sharpest self-description:
+the launch kit is the byproduct; the artifact is the defect-driven
+self-revision loop, which, unlike the deployments, is fully verifiable
+from inside this repository's committed history.
 \end{abstract}
 
 \tableofcontents
@@ -132,6 +148,14 @@ Version & Summary \\
      (D-0020); the mtiar and inkextract case studies extended with
      tiered findings; the retrofit/birth evidence split stated; title
      kit-version macro corrected to 0.5. Written at kit v0.5. \\
+\hline
+04 & The evaluation campaign: seven adversarial readings (two
+     same-instrument oblivious runs, a fix-verification read, a
+     cross-vendor no-measurement, a cross-vendor convergence, an
+     adversarial cross-vendor pass, and the reframe read), and the v0.6
+     release built in answer. Ledger gains two entries; the deployment
+     evidence's verifiability status is stated in the case studies;
+     Trajectory staleness corrected. Written at kit v0.6. \\
 \hline
 \end{tabular}
 \end{center}
@@ -664,6 +688,19 @@ the target already has.
 \section{Case Studies}
 \label{sec:cases}
 
+A statement this section owes its reader, in the kit's own vocabulary:
+the deployment repositories cited below are not in this repository and
+are not public, so from inside this artifact every deployment claim
+sits at \emph{attested} tier --- a reader here cannot distinguish a
+verified case study from an invented one. What this repository carries
+instead is the trail: dated session records, commit history, and
+decision entries produced as the evidence accumulated, checkable for
+internal consistency though not against the deployments themselves.
+The gap was found by an outside review and is recorded rather than
+smoothed; the campaign subsection below is the one body of evidence
+that carries no such cap, because its every step is in this
+repository's own committed history.
+
 \subsection{Self-instantiation}
 \label{sec:cases:self}
 
@@ -788,6 +825,57 @@ designed. The cap is stated with the finding: four pointers were
 walked, not the whole record, so the claim is ``no failures in what was
 examined,'' at structurally checked tier, not ``no failures exist.''
 
+\subsection{The evaluation campaign: seven adversarial readings}
+\label{sec:cases:campaign}
+
+With the repository public, the author ran it through seven external
+readings in a single day, most under an explicit distrust framing
+(``he's probably an idiot; verify everything against the contents'').
+The campaign borrowed its instrument from the writing project's
+fresh-agent field tests: an oblivious context is the isolation, and a
+verification pass against the artifact --- run on every claim before
+anything is recorded --- is the calibration certificate, attached to
+the reading rather than the reader.
+
+The yield, run by run: run 1 found two real staleness defects no
+internal check had caught, both the same shape --- targeted edits
+updating a spot while adjacent prose asserting the superseded state
+survived. Run 2, post-fix, with a different evaluator, did not find
+them, and regraded the same unexercised facts from self-contradiction
+to candor --- identical facts, opposite verdict; the difference is the
+fix. It also found the verifiability gap this section now opens with.
+Run 3, a fix-verification read with priors, was triggered by the
+author's own process slip --- a reply zipped from a dirty working tree
+--- and the reader caught the uncommitted state and graded it
+untrustworthy by the methodology's own logic: the instrument enforcing
+the discipline against its author. Run 4, cross-vendor at a free tier
+that could not ingest files, returned a complete confabulation ---
+an entire plausible web application invented from the repository's
+name, zero claims surviving verification --- replicating the
+confabulation pattern the writing project's field tests had documented,
+and yielding a standing precondition: confirm ingestion before reading
+a verdict. Run 5, cross-vendor with ingestion confirmed, was the
+correlated-bias check, and it returned clean: a non-Anthropic reader
+converged with the same-instrument runs on verdict, portable core, and
+weaknesses, and independently judged the visible revision history
+authentic. Run 6, the same reader pressed adversarially, produced the
+applicability-boundary finding --- four convergent instances across
+both vendors, against a repository that nowhere said when \emph{not}
+to use it. Run 7 supplied the reframe quoted in the abstract, and the
+criticism that shaped the release this revision documents: across three
+zips the meta-layer had grown while the deliverable sat still. v0.6 is
+the answer --- every queued finding converted into kit content in one
+release, recorded in the same commit that logs the criticism.
+
+Two instrument notes survive the campaign. Evaluator temperament is
+real variance: the same distrust prompt bought a teardown from one
+reader and was declined by another, and estimates of the kit's
+generality differed by a factor of five. And the placement rule was
+independently identified as the most portable idea by every reader who
+ingested the files --- same-instrument and cross-vendor alike --- which
+is as close to instrument-independent replication as a one-day campaign
+can produce.
+
 \section{The Defect Ledger}
 \label{sec:defects}
 
@@ -836,8 +924,23 @@ break. The ledger to date, compressed to the lessons:
   the stale base. The defect was caught by a human noticing a file size,
   recovered in full from git history, and the reverting commit undone
   before push. The candidate rule --- an overlay names the HEAD it was
-  built against, and extraction is valid only onto that HEAD --- is
-  queued rather than patched in silently, per the kit's own discipline.
+  built against, and extraction is valid only onto that HEAD --- was
+  queued rather than patched in silently, per the kit's own discipline,
+  and shipped in v0.6 with an observed instance behind it.
+\item[The status prose survived two edits.] The README status block and
+  a progress-table footer asserted a superseded state (``nothing has
+  survived contact with a real instantiation'') through two releases and
+  two overlays --- one of which edited a table cell three lines above
+  the contradicting sentence. Found by the campaign's first outside
+  reading, not by any internal check. The failure shape: delta-editing
+  updates the spot and spares the adjacent prose. The corollary now on
+  record: an edit is not complete until the section it lands in has
+  been re-read whole.
+\item[The reply travelled dirty.] The author's response to an external
+  review was zipped from a working tree with uncommitted changes, and
+  the reviewer correctly graded it as the one species of state the
+  methodology distrusts. The outbound rule shipped in v0.6: anything
+  that leaves the project leaves at a commit and states which one.
 \end{description}
 
 Every entry above shares a signature: the defect was found by a human or
@@ -855,10 +958,17 @@ requires:
 \item \textbf{Uncertainty classes for the kit itself} --- open since
   birth. Settled by enough instantiations to see whether kit-level
   failures cluster in a way that wants naming.
-\item \textbf{The periodic annealing review} --- designed, installed,
-  never yet run anywhere. Its first execution (likely the writing
-  project's review zero) is the settling event for the review
-  mechanism's efficacy tier.
+\item \textbf{The periodic annealing review} --- run in full by the
+  writing project (its review zero, on an adapted cadence), which
+  settles the mechanism's efficacy for the retrofit path. Still unrun:
+  a kit-birthed project's review, and this repository's own --- the
+  latter now the most-armed item in the queue, holding the
+  staleness-class check, a charter-line softening, and a decoration
+  test.
+  \emph{(This bullet itself carried the staleness it names: through
+  revision 03 it read ``never yet run anywhere,'' three sections after
+  the case study reporting the run. Corrected here, and left visible as
+  a worked instance of the ledger's delta-editing entry.)}
 \item \textbf{The greenfield launch path} --- rewritten for the vendored
   deployment and untested; the first empty-folder launch settles it.
 \item \textbf{The evidence vocabulary} --- two field coinages queued for
@@ -876,8 +986,10 @@ requires:
 The deeper trajectory question is the one the kit's own charter names as
 its wall: the gap between what is written and what is practised. A kit
 rule nobody follows is worse than no rule, because it makes the document
-unreliable as a whole. The prefer-removing principle, the decoration
-test, and the journaled no-change verdict all exist to keep the written
+unreliable as a whole. The accretion hazard (softened from a
+removal-preference by D-0021, on the author's ruling that the failure
+is exhaustiveness, not addition), the decoration test, and the
+journaled no-change verdict all exist to keep the written
 and the practised from drifting apart --- and whether they succeed is,
 appropriately, an empirical question the next projects will answer.
 

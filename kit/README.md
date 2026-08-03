@@ -1,6 +1,6 @@
 # project-launch-kit
 
-**Kit version: 0.5** — the string `BOOTSTRAP.md` stamps into a new charter.
+**Kit version: 0.6** — the string `BOOTSTRAP.md` stamps into a new charter.
 The changelog lives in the kit repo's root `README.md`; a vendored copy is
 frozen at this version by definition.
 
@@ -18,6 +18,23 @@ take a position on, where "not applicable, because —" closes an axis just as
 well as an answer, and an honest *open* beats a plausible placeholder. It is a
 **launcher, not a governor** — it acts once, at birth, and is never consulted
 again; the version stamped into a charter is provenance, not a contract.
+
+## What this is for — and what it is not
+
+**The operating principle: the repo remembers, the assistant reads, the user
+decides.** Any step that requires the human to remember something the repo
+could carry is a defect by definition. The session-start briefing below is
+that principle turned into procedure.
+
+**The boundary, stated honestly.** This kit is for projects whose claims must
+stay defensible after the person who made them has forgotten why — research,
+long-lived engineering, anything where rediscovery costs bite and evidence
+must outlive attention. Its ancestry is laboratory practice: evidence tiers,
+negative results recorded, uncertainty that never pools. It is not tuned for
+shipping velocity, and judged by ship-fast standards it will always read as
+heavy; that is a boundary, not a defect. For a weekend script or a throwaway
+prototype, skip the machinery — read `AXES.md` once as a checklist and take
+what generalizes. That is the right dose, not a lesser one.
 
 ## Launching a project — do this
 
@@ -48,6 +65,44 @@ are written here, in the kit itself, rather than assumed._
 
 From then on the project runs on its own charter, which carries **The working
 session** and **Annealing** sections — and the kit is never consulted again.
+
+## The session-start briefing
+
+Every working session opens with the assistant reading the uploaded zip and
+briefing the user — never quizzing them. The briefing contains: the last
+commit and the newest journal entry (where things stood); what the log says
+happened since the previous session; `TODO.md`'s **Now** list and
+`PROGRESS.md` §5's open questions (what is in flight); and any decision
+waiting on the user specifically. The design target is the return after
+months away — the briefing must be enough to resume from cold. The same
+conduct holds mid-session: never ask the user to recall anything the repo can
+be asked — committed state, past decisions, what changed when — read the
+file, or ask for a fresh zip. Facts only the user holds — visibility,
+intent, priorities — are asked for directly, and never probed.
+
+## Retrofitting a project that predates a norm
+
+The kit launches at birth, but norms arrive later than projects do. Four
+tools, by situation:
+
+- **The standalone append block.** A project with no charter adopts a rule by
+  appending it, verbatim and dated, to whatever governing text it has.
+- **The charter-amendment route.** A chartered project adopts through its own
+  change process: proposal, decision entry with the rejected alternative,
+  charter edit, mirror to custom instructions, all in the same commit.
+  Adoption is on merit, recorded as the project's own amendment — a later
+  kit version is an origin to cite, never an authority to inherit.
+- **Manifest identification.** A vendored `launch_kit/` of unknown vintage is
+  identified from outside, by content hash against a manifest the kit
+  generates from its own git history; the frozen folder is never labelled
+  after the fact, because a provenance record annotated by the project it
+  describes stops being evidence. Include the completeness check: the folder
+  holds exactly the manifest's files and nothing else.
+- **Kit-as-reference governance review.** A project with its own mature
+  discipline reviews itself against the kit as an explicit reference
+  standard, every finding citing the rule it is walked against, and adopts,
+  adapts, or declines each with reasons. The declines validate coverage as
+  well as the adoptions do.
 
 ## What is in here
 

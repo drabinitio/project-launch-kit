@@ -126,6 +126,10 @@ deliberate departures and want a `DECISIONS.md` entry._
   theatre.
 - **Provisional with no settling condition is not patience.** The review names
   it as a finding.
+- **The standing hazard of any governing-document system is accretion** —
+  rules outgrowing the work they govern until the documents become the
+  project. The review's third verdict exists to remove and repair as well as
+  to correct; a review that only ever adds has stopped doing half its job.
 
 ## The working session
 
@@ -135,19 +139,26 @@ stored where it is not read when its trigger occurs is not a procedure._
 
 1. **Upload the source of truth** at the start of any session that builds,
    changes, or documents the project.
-2. **Assistant checks the upload** — remote URL against the anchor, HEAD hash,
-   branch, dirty state — and **orients**, stating what it inspected, before
-   proposing anything.
+2. **Assistant checks the upload** — remote URL against the anchor (modulo a
+   trailing `.git`), HEAD hash, branch, dirty state — and **orients**, stating
+   what it inspected, before proposing anything.
 3. **Discuss, then build.** Tradeoffs before code.
-4. **Prepare the delivery:** overlay zip built at repo paths, archive listing
-   shown, commit Summary + Description written, pre-ship checks run, deletions
-   named explicitly (an overlay cannot express one).
+4. **Prepare the delivery:** overlay zip built at repo paths **against a
+   stated base commit**, archive listing shown, commit Summary + Description
+   written, pre-ship checks run, deletions named explicitly (an overlay
+   cannot express one). The checks are true only against the stated base.
 5. **Ship it.** The artifact is handed over. This is its own step because the
    two have failed separately: every check in step 4 can pass with the zip
    still unsent, and only this step notices.
-6. **User extracts** over the repo root, reviews the diff, commits, pushes.
+6. **User extracts** over the repo root **at the stated base**, reviews the
+   diff, commits, pushes. Extraction onto any other commit silently reverts
+   the intervening work.
 7. **Living documents were updated in the same overlay** as the change they
    describe. If they were not, the delivery is incomplete.
+
+Outbound artifacts obey the same physics in reverse: anything that leaves the
+project — a zip for review, evaluation, or another project — leaves at a
+commit, never as a dirty tree, and states the commit it was made at.
 
 Settling an open axis happens here, in the ordinary course of work — see
 **Annealing** above.

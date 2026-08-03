@@ -101,7 +101,8 @@ Where neither holds — reading and advising on a large codebase, or consulting 
 
 **Session-start check: the assistant reads, reports, and briefs — the user
 only uploads.** From the zip's `.git`, read the remote URL (must match the
-charter's anchor — identity **verified**), HEAD hash, branch, and dirty state,
+charter's anchor, modulo a conventional trailing `.git` — identity
+**verified**), HEAD hash, branch, and dirty state,
 and **state them as a briefing**: what the last commit is, what the log says
 happened since the previous session, what the living documents say is open.
 **The uploaded zip is the attestation of current state.** Never ask the user
@@ -130,6 +131,20 @@ copy/paste-ready commit **Summary** (imperative, ≤72 characters) and
 **Description** (the *why*, what was deliberately left alone, the evidence
 tier), provided proactively, one per logical commit. The user commits via GitHub
 Desktop.
+
+**Every overlay states the base commit it was built against**, and extraction
+is valid only onto that HEAD. The pre-ship checks — the "no deletions" claim
+in particular — are true only against the stated base; an overlay extracted
+onto a moved base silently reverts the intervening work while every check
+passes. Observed once, recovered from git history, and the recovery is not
+the rule: the stamp is.
+
+**Anything that leaves the project leaves at a commit, never as a dirty
+tree.** An outbound zip — for review, for evaluation, for another project —
+states the commit it was made at. Uncommitted state is exactly what this
+discipline exists to distrust, and an outside reader will read it that way
+too. Observed once: a reply to an external review travelled as a dirty tree,
+and the reviewer correctly graded it untrustworthy by this rule's own logic.
 
 **Project answers.** Nothing structural. Only local detail — repo host, branch
 conventions, whether CI runs the pre-ship checks.

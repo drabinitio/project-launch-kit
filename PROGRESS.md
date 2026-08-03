@@ -8,7 +8,7 @@ Updated in the same commit as the change it describes.
 | Component | Status | Validated | Notes |
 |---|---|---|---|
 | Axis enumeration (`kit/AXES.md`) | built | derived from four source repos (structurally checked) | 11 axes; kit-asserts / project-answers split |
-| Charter template | built | not yet instantiated against a real project | three-state dispositions |
+| Charter template | built; v0.6 adds the accretion hazard, base-stamp steps, outbound rule | `inkextract`'s charter instantiated from it 2026-07-27 (v0.3 form) | three-state dispositions |
 | Bootstrap procedure | built | not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
 | Annealing discipline | built | first full exercise observed in an adopting project, 2026-08-03 direct reading (D-0020) — retrofit path, cadence adapted; not yet exercised by a kit-birthed project or by this repo | two triggers; rationale in D-0004 |
 | Working-session procedure | built | moved into the charter v0.3 (D-0013) | seven steps; deliver and ship are separate |
@@ -95,6 +95,30 @@ None yet.
   the two were never the same text playing the same role.
 
 ## 6. Journal
+
+### 2026-08-03 — v0.6 shipped: the deliverable answers the campaign
+- **Did:** built v0.6 in one overlay with this record, so the commit that
+  logs the criticism is the commit that moves the deliverable. `kit/`
+  changes: purpose statement with the honest applicability boundary
+  (research condition named — claims that must outlive the attention of
+  whoever made them), briefing shape, mid-session ask-don't-quiz rule,
+  retrofit section, accretion hazard into the template (D-0021), overlay
+  base-stamp rule (queued since 2026-07-28, shipped with its observed
+  instance), outbound-at-a-commit rule, anchor `.git` equivalence.
+  Manuscript to v04: campaign subsection, two ledger entries, the
+  verifiability statement at the head of the case studies, PDF rebuilt.
+  Run 7 recorded in the campaign notes. Root README changelog row 0.6.
+- **Found:** the read-the-section corollary earned its keep on its first
+  outing — the manuscript's Trajectory section still said the annealing
+  review was "never yet run anywhere," three sections after v03's own case
+  study reporting the run in full. Fixed, and left visible in place as a
+  worked instance of the ledger entry it validates. Also on the record:
+  what v0.6 deliberately does not include — the taxonomy extension (both
+  pulls recorded, undecided) and promoting the oblivious-context
+  instrument into `kit/` (waits for a second project to run it).
+- **Next:** this repo's own periodic review — every session of this arc
+  has armed it further, and the campaign's accretion critique is exactly
+  the question its third verdict exists to answer.
 
 ### 2026-08-03 — prefer-removal settled: hazard travels, preference stays
 - **Did:** the author ruled on the open travel question — named hazard,
