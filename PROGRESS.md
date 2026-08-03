@@ -89,6 +89,24 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-02 — the legalcode lands
+- **Did:** root `LICENSE` now carries the full CC BY 4.0 legalcode, closing
+  the recorded gap from D-0019. Source: the canonical `legalcode.txt`,
+  provided by the user in-session after a direct link showed the fetch path
+  the authoring sandbox lacks is available to the conversation's fetch tool —
+  the earlier "not fetchable" was true of one tool and over-generalized to
+  the environment. `kit/LICENSE` unchanged: the short self-scoping notice is
+  the right artifact inside a vendored copy.
+- **Found:** the TODO item as written ("keep the Scope section") conflicted
+  with its own validation criterion (detector labels the repo): custom prose
+  in `LICENSE` risks the near-verbatim match. Departure recorded in the
+  checked-off item; the scope statement survives in `README.md` and
+  `kit/LICENSE`. Tier honesty: the pasted text is **structurally checked**
+  against the in-session source, not byte-verified against the file on
+  creativecommons.org.
+- **Next:** push; visibility decision (author-identity check first) — the
+  last open item from the licence work.
+
 ### 2026-08-02 — the licence deferral fires, and the overlay meets a moved base
 - **Did:** chose CC BY 4.0 and closed the `README.md` deferral at the trigger
   it named — before the kit leaves private use (D-0019). Root `LICENSE` and a

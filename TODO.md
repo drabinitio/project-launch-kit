@@ -5,17 +5,17 @@ Open questions belong in `PROGRESS.md` §5.
 
 ## Now
 
-- [ ] **Paste the official CC BY 4.0 legalcode into the root `LICENSE`**
-  - **Where:** replace the body of `LICENSE`, keeping the copyright line and
-    the Scope section; source is
-    `https://creativecommons.org/licenses/by/4.0/legalcode`. `kit/LICENSE`
-    stays as the short self-scoping notice — a 7,500-word legal text inside
-    every vendored copy serves no reader there.
-  - **Why:** GitHub's license detector matches against full text, so the repo
-    sidebar shows no license label until it is present. The current file names
-    and links the license correctly but was authored where the canonical text
-    could not be fetched (D-0019).
-  - **Validation:** GitHub's repo sidebar reads "CC BY 4.0" after the push.
+- [x] **Paste the official CC BY 4.0 legalcode into the root `LICENSE`** —
+      done 2026-08-02, from the canonical `legalcode.txt` provided by the user
+      in-session (transcribed verbatim; **structurally checked**, not
+      byte-verified against the source file, which arrived as pasted text
+      rather than on disk). **Deliberate departure from this item as written:**
+      the Scope section moved out of `LICENSE` rather than being kept —
+      GitHub's detector matches near-verbatim text, and custom prose risks
+      failing the very validation this item names. The copyright line stays
+      (detectors ignore it); the scope statement lives on in `README.md`'s
+      License section and `kit/LICENSE`, so nothing is lost. Validation
+      unchanged: the sidebar reads "CC BY 4.0" after the push.
 
 - [ ] **Decide and execute repo visibility**
   - **Where:** GitHub settings; a user action, not an overlay
