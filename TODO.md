@@ -133,6 +133,21 @@ Open questions belong in `PROGRESS.md` §5.
     "verified against an attested manifest" at identification. Two is this
     kit's own threshold; the tier/disposition vocabulary is incomplete and
     should be extended from these observed uses, not invented.
+  - **Oblivious-context evaluation, first run 2026-08-03** — the fresh-agent
+    field-test instrument observed in `mtiar`'s record, pointed at the kit:
+    an outside session given the public repo under an explicit distrust
+    framing ("verify everything against the contents"). Results banked: the
+    self-application independently confirmed (the reader diffed template
+    heading structures unprompted); the volunteered-evidence-against-itself
+    candor named the repo's most convincing feature; the never-launched-by-
+    its-own-procedure caveat read as strength; **two real staleness defects
+    found** (README status block, `PROGRESS.md` §1 closing paragraph) that
+    no internal check had caught — both the same failure shape, prose
+    asserting a superseded state surviving adjacent targeted edits. The
+    instrument is cheap, adversarial by construction, and found what the
+    author, the assistant, and two overlays missed; it belongs in the kit's
+    written toolset alongside the retrofit tools. Defect-ledger entry
+    queued below for manuscript v04.
   - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
     and scope — retrofit-path evidence only).** Four pointers walked
     (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
@@ -190,6 +205,17 @@ Open questions belong in `PROGRESS.md` §5.
       than answered: D-0012 removes mutable documents from knowledge entirely,
       so no refresh rule is needed. Removing the thing that goes stale beat
       regulating its staleness.
+- [ ] **Manuscript v04: defect-ledger entry for the stale status prose** —
+      the README status block and `PROGRESS.md` §1's closing paragraph
+      asserted a superseded state (v0.4 header; "nothing has survived
+      contact with a real instantiation") through two subsequent releases
+      and two overlays — one of which edited a table cell three lines above
+      the contradicting sentence. Found by the first oblivious-context
+      evaluation, not by any internal check. Signature for the ledger:
+      delta-editing updates the spot and spares the adjacent prose; the
+      same-commit rule needs a read-the-section corollary. Ride the next
+      manuscript revision rather than rebuilding the PDF for one entry.
+
 - [ ] **State the anchor-match rule's `.git`-suffix equivalence** — observed
       2026-08-03 at `inkextract`'s first live anchor check: its criterion
       said "character for character," and the pass holds only modulo the

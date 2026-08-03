@@ -23,16 +23,22 @@ birth, and is never consulted again — including by itself.
 
 ## This repo's own status
 
-**v0.4 — one real launch survived: `inkextract` was chartered 2026-07-27/28.**
-The walk worked; four defects came back and are fixed below. Most claims
-remain at derived tier, but the brownfield path, the inventory step,
-settled-by-practice, and the honest-gap discipline now have verified
-instances. First greenfield launch and the first annealing review remain
-unexercised. Everything is
-at *derived* tier: reasoned from four observed projects, not tested by
-launching one. First instantiation (`inkextract`) is the next item in
-`TODO.md`, and friction it encounters is a kit defect to record, not to work
-around.
+**v0.5 — public, CC BY 4.0, with two deployments read as evidence.** The
+evidence splits by path. **Birth path** (`inkextract`, chartered
+2026-07-27/28): the walk worked, four defects came back and are fixed below,
+and the brownfield path, the inventory step, settled-by-practice, and the
+honest-gap discipline hold **verified** instances — extended 2026-08-03 by a
+direct reading of the delivered repo, where the session-start anchor check
+and the vendored-copy identification were observed firing by their own
+written conditions. **Retrofit path** (`mtiar`, kit-as-reference review
+2026-07-28, direct reading 2026-08-03): the annealing discipline exercised in
+full by an adopting project, the placement rule confirmed a fourth time, and
+no observed departure that was not deliberate and logged. Still unexercised:
+the first **greenfield** launch, and **this repo's own** periodic review —
+an adopting project's review validates the mechanism, not this repo's use of
+it. Rules without an exercised instance remain capped at *derived*, per the
+kit's own evidence rule. Friction any launch encounters is a kit defect to
+record, not to work around.
 
 A caveat the record should carry plainly: **this repo was never launched by any
 version of the procedure it ships.** It self-instantiated at v0.1, before the

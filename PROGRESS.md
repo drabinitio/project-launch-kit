@@ -17,9 +17,16 @@ Updated in the same commit as the change it describes.
 | The kit's own charter + living docs | built | self-instantiated 2026-07-27 | this file among them |
 | Claude project (instructions + knowledge) | built | knowledge emptied of mutable content 2026-07-27 (D-0012) | charter in instructions; source of truth is the session zip alone |
 
-**Built and validated:** nothing has survived contact with a real instantiation.
-Everything above is at **derived** tier — reasoned from four observed projects,
-not tested by launching one.
+**Built and validated, stated by path:** the **birth path** holds verified
+instances via `inkextract` (brownfield launch, inventory, settled-by-practice,
+honest-gap; anchor check and manifest identification observed firing by their
+own written conditions, 2026-08-03); the **retrofit path** holds its first
+full exercise via `mtiar` (kit-as-reference review; annealing run in full by
+an adopting project). Unexercised, and therefore still capped at **derived**:
+the greenfield launch, and this repo's own periodic review. The cap is the
+kit's permanent evidence rule, not a phase — a rule's efficacy cannot exceed
+derived until an instantiation exercises it, and it applies rule by rule, not
+to the kit as a block.
 
 ## 2. Founding principle and uncertainty classes
 
@@ -88,6 +95,27 @@ None yet.
   the two were never the same text playing the same role.
 
 ## 6. Journal
+
+### 2026-08-03 — first oblivious-context evaluation; staleness fixed
+- **Did:** the author ran the kit's first oblivious-context evaluation — an
+  outside session, public repo, explicit distrust framing — and brought the
+  transcript back as feedback. Both reported defects verified against the
+  files and fixed: the README status block rewritten to v0.5 with the
+  two-path evidence split, and §1's closing paragraph above rewritten to
+  agree with its own table. TODO gains the instrument (v0.6 evidence
+  bullet) and queues the manuscript-v04 defect-ledger entry.
+- **Found:** the two defects share one shape — targeted diffs updated a
+  spot while adjacent prose asserting the superseded state survived. Owned
+  in this record: the 08-03 direct-reading overlay edited the annealing
+  cell in §1's table and did not read the contradicting paragraph three
+  lines below it. The same-commit rule as practised covers what a diff
+  touches, not what a section says; the queued ledger entry names the
+  read-the-section corollary. Also banked from the transcript: the
+  self-application independently confirmed, the candor read as the repo's
+  most convincing feature, and the caveat paragraph doing exactly the work
+  it was written for.
+- **Next:** this repo's own periodic review is now well-armed — the review
+  walks whole sections, which is precisely the check delta-editing skips.
 
 ### 2026-08-03 — direct reading of `inkextract`; manuscript to v03
 - **Did:** read `inkextract`'s delivered repo under the D-0020 procedure —
