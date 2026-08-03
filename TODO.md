@@ -158,8 +158,16 @@ Open questions belong in `PROGRESS.md` §5.
     **Counter-pressure now on record (run 6):** an outside reader found
     the existing vocabulary formalism-heavy and would shrink the term
     count. Both pulls are empirical — internal coinage pressure to grow,
-    external accessibility pressure to shrink — and the charter's
-    prefer-removal principle adjudicates when this is decided.
+    external accessibility pressure to shrink. **Adjudicator adopted from
+    run 9 (a critic's criterion, taken on merit): the compression test** —
+    a term earns its place if it eliminates repeated explanation
+    elsewhere; it is removed if it merely renames an ordinary idea. This
+    is the traceability standard pointed at vocabulary, and it supersedes
+    the prefer-removal principle as the named adjudicator. Staged for the
+    decision: run 9's shrink proposal (observed / inferred / reported)
+    against the counter-claim that *structurally checked* survives the
+    test — most campaign findings landed there — checkable against usage
+    counts in this repo's own documents.
   - **Oblivious-context evaluation, first run 2026-08-03** — the fresh-agent
     field-test instrument observed in `mtiar`'s record, pointed at the kit:
     an outside session given the public repo under an explicit distrust
@@ -241,7 +249,30 @@ Open questions belong in `PROGRESS.md` §5.
     project-launch kit for establishing laboratory-notebook discipline,
     generalized off the bench to span code and prose. Related-work
     section and identity shipped to the root README and manuscript v05
-    in the same overlay as this entry.
+    in the same overlay as this entry. **Run 9 (deep cross-vendor read,
+    ingestion confirmed by content — it quotes v0.6 text):** the richest
+    cross-vendor yield. Findings converted: coverage-versus-attention
+    (the accretion hazard given its mechanism — axes, reviews, and
+    distinctions compete for a fixed attention budget; recorded here as
+    the sharpened form of D-0021's hazard) and the compression test
+    (folded into the taxonomy item below as its adjudicator). Also
+    produced: the first derivative work under the CC BY 4.0 grant — the
+    reader declined to present its redesign as a revision of the
+    original, insisted on fork framing with documented rationale, and
+    shipped its own edition; an outside model enforcing the
+    provenance/authority separation on itself, unprompted, joins the
+    dirty-tree episode in the file of reviewers enforcing the
+    methodology. The fork itself was evaluated and **declined with
+    reasons** (author's ruling): review-grade evidence is a lower tier
+    than operating evidence, and a redesign with zero exercised
+    instances does not replace structures with exercised instances
+    behind them — the kit's own cap, applied symmetrically; and the
+    fork optimizes a different objective (minimal reader load) than the
+    kit (defensibility after attention loss), a mismatch surfaced as
+    the capable-reader assumption queued for v0.7 below. Patterns-first
+    adoption concern noted, in tension with run 6's worked-examples
+    request; "Unknown is a valid answer" staged as accessible phrasing
+    for the terminology review.
   - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
     and scope — retrofit-path evidence only).** Four pointers walked
     (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
@@ -289,6 +320,16 @@ Open questions belong in `PROGRESS.md` §5.
       dissolved rather than noted: D-0016 inlines axes 1–5, so the charter now
       *is* what the template produces. The remaining divergence is only the
       project-specific additions every charter is expected to carry.
+- [ ] **v0.7 queue: state the capable-reader assumption** — one sentence
+      in the purpose statement: the kit assumes an assistant that can
+      carry a dense charter every session; density is a design parameter
+      matched to the origin platform's capability class, not an
+      oversight. Surfaced by run 9's fork (which optimizes for a weaker
+      reader) and backed by the ETH finding already cited in Related
+      Work: instructions are followed, overviews waste tokens. Closes a
+      whole class of simplification suggestions by stating the scope
+      they fall outside of.
+
 - [ ] **v0.7 queue: the identity sentence into `kit/README.md`** — the
       one-liner now heading the root README belongs at the head of the
       travelling copy too, so a vendored-kit reader gets the

@@ -96,6 +96,29 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 — run 9: the fork, the compression test, and a decline
+- **Did:** recorded campaign run 9 — the deepest cross-vendor read, and
+  the first derivative work under the license (the reader refused to
+  frame its redesign as a revision, shipped it as its own fork with
+  rationale — the provenance/authority discipline enforced by a critic
+  on itself). Converted two findings: coverage-versus-attention as the
+  mechanism behind D-0021's hazard, and the compression test as the
+  taxonomy question's adjudicator, with the shrink proposal and the
+  four-tier counter-claim staged for the decision. Queued the
+  capable-reader assumption for v0.7. Declined the fork itself, on the
+  author's ruling, with the reasons in the record: review-grade
+  evidence does not outrank operating evidence, and the fork optimizes
+  a different objective for a weaker reader.
+- **Found:** the decline is the kit-as-reference discipline running in
+  reverse — adopt, adapt, or decline with reasons — applied to material
+  flowing toward the kit instead of from it. Nine runs in, the campaign
+  has now produced adopted rules, adapted criteria, and a reasoned
+  decline: full coverage of the response space.
+- **Next:** the periodic review docket is full — staleness class,
+  home-line softening, decoration test, and a terminology question with
+  an adjudicator and staged proposals. It should run soon, as its own
+  session's work.
+
 ### 2026-08-03 — the lineage lands: related work, and the identity sentence
 - **Did:** shipped the Related Work section to the root README and the
   manuscript (v05, PDF rebuilt), prompted by campaign run 8's finding
