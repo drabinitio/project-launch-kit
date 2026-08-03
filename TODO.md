@@ -106,7 +106,11 @@ Open questions belong in `PROGRESS.md` §5.
     other — **exercised once, 2026-07-28: `inkextract`'s copy identified as
     v0.3/`e906ece`, 8/8 files verified on the receiving end, plus a
     completeness check the receiving assistant added that belongs in the
-    written procedure**); and **kit-as-reference governance review**
+    written procedure. Closed from both ends 2026-08-03: the kit's own
+    session regenerated `kit/` at `e906ece` from its git history and
+    matched all eight vendored files directly, no manifest in the chain —
+    the identification's recorded residual (manifest provenance) is
+    dissolved, verified**); and **kit-as-reference governance review**
     (projects with their own mature discipline — the kit handed over as an
     explicit reference standard, every finding citing the rule it is walked
     against, so the review is auditable rather than theatre. Exercised once,
@@ -165,11 +169,12 @@ Open questions belong in `PROGRESS.md` §5.
       what was examined," **structurally checked**, not "no failures
       exist."
 
-- [ ] **Update the manuscript case studies under the D-0020 boundary** —
-      held at the author's direction until the generated `inkextract`
-      project is delivered; then both case studies (`inkextract`, `mtiar`)
-      update in one public-facing pass, `mtiar` material drawn only from
-      the general findings above.
+- [x] **Update the manuscript case studies under the D-0020 boundary** —
+      done 2026-08-03, manuscript v03: both case studies extended with the
+      direct readings (`inkextract` from its delivered repo, `mtiar` within
+      the D-0020 boundary), the retrofit/birth evidence split stated in the
+      abstract, and the title's kit-version macro corrected to 0.5 (found
+      unbumped at rev 02). PDF rebuilt in the same overlay, clean compile.
 
 - [x] **Note that this repo's charter is not what the template produces** —
       dissolved rather than noted: D-0016 inlines axes 1–5, so the charter now
@@ -185,6 +190,16 @@ Open questions belong in `PROGRESS.md` §5.
       than answered: D-0012 removes mutable documents from knowledge entirely,
       so no refresh rule is needed. Removing the thing that goes stale beat
       regulating its staleness.
+- [ ] **State the anchor-match rule's `.git`-suffix equivalence** — observed
+      2026-08-03 at `inkextract`'s first live anchor check: its criterion
+      said "character for character," and the pass holds only modulo the
+      conventional `.git` suffix a git remote carries and a recorded anchor
+      URL typically doesn't. The kit's own charter anchor has the identical
+      property and its checks have passed the same way. Fix in the reusable
+      layer (`AXES.md` §2 / charter template): either state the equivalence
+      ("matching modulo a trailing `.git`") or instruct that anchors be
+      recorded in remote form. Traceable to an observed instance, twice.
+
 - [ ] **Resolve the prose-convention discrepancy** — `ENVIRONMENT.md` declares
       one sentence per line; every file in the repo wraps at 80 columns with
       sentences sharing lines. A settled Environment axis contradicted by

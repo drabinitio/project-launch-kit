@@ -89,6 +89,29 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 — direct reading of `inkextract`; manuscript to v03
+- **Did:** read `inkextract`'s delivered repo under the D-0020 procedure —
+  the first birth-path direct reading. Extended both manuscript case
+  studies with the readings, stated the retrofit/birth evidence split in
+  the abstract, bumped the manuscript to v03, rebuilt the PDF (clean
+  compile, 16 pp). Fixed in passing: the title's kit-version macro,
+  found unbumped at rev 02. TODO: manuscript item closed;
+  manifest-identification bullet gains the both-ends closure; new item
+  for the anchor `.git`-suffix wording.
+- **Found:** rules observed firing later by their own written conditions —
+  the anchor check converted `inkextract`'s source-of-truth axis exactly
+  as its settling condition specified; the vendored-copy identification
+  closed from both ends (8/8 against `e906ece` regenerated from this
+  repo's history, no manifest in the chain, **verified**); the launcher
+  model's cleanest worked example (a later-kit improvement adopted on
+  merit with the inheritance claim explicitly refused); the load-bearing
+  journal consequence observed functioning. One `.git`-suffix wording
+  defect, shared by this repo's own anchor; one hygiene finding
+  belonging to `inkextract`'s ledger (a reused commit message
+  under-describing its diff).
+- **Next:** `inkextract`-side session to land its findings in its own
+  files; the anchor-suffix fix rides the next reusable-layer overlay.
+
 ### 2026-08-03 — direct reading of `mtiar`: the kit measured in deployment
 - **Did:** read `mtiar`'s repo directly in the kit's own session — a
   deliberate inversion of the 07-28 kit-as-reference direction, entered as
