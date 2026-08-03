@@ -89,6 +89,27 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 — visibility settled; the licence arc closes
+- **Did:** checked off the last open item of the licence work. Visibility:
+  **public**, decided by the user; author identity stays
+  `drabinitio <rye.waldman@gmail.com>`, confirmed explicitly — the decision
+  was implied when the copyright line took the real name, but the checkbox
+  held open per ask-don't-infer until the user said it. No history rewrite.
+  Execution (the settings flip, the link to its first outside reader) is the
+  user's, immediately after this commit.
+- **Found:** the sidebar's "CC-BY-4.0 license" label was confirmed on the
+  **private** repo — GitHub's detector runs regardless of visibility, so the
+  legalcode item's validation criterion closed before publication rather
+  than depending on it. Also on the record: a screenshot of the owner's own
+  view was misread in-session as evidence of publication — Fork/Star
+  buttons and the About sidebar are owner-visible on private repos, and the
+  inference was promoted to premise before the Private badge corrected it.
+  The correction cost nothing because nothing had been done on top of it;
+  it is journaled because an unrecorded near-miss is indistinguishable from
+  no near-miss.
+- **Next:** nothing from the licence arc. The v0.6 queue is the standing
+  work; the first annealing review remains the standing trigger to watch.
+
 ### 2026-08-02 — the legalcode lands
 - **Did:** root `LICENSE` now carries the full CC BY 4.0 legalcode, closing
   the recorded gap from D-0019. Source: the canonical `legalcode.txt`,

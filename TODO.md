@@ -17,16 +17,17 @@ Open questions belong in `PROGRESS.md` §5.
       License section and `kit/LICENSE`, so nothing is lost. Validation
       unchanged: the sidebar reads "CC BY 4.0" after the push.
 
-- [ ] **Decide and execute repo visibility**
-  - **Where:** GitHub settings; a user action, not an overlay
-  - **Why:** the license is chosen, so the blocker the deferral named is gone.
-    Two things to do first if publication is wanted: (1) skim `git log` — the
-    history goes public with the tree; (2) confirm the author identity in the
-    commits is the one intended to be public. All commits are authored
-    `drabinitio <rye.waldman@gmail.com>` (verified 2026-08-02); rewriting that
-    is far cheaper before publication than after.
-  - **Validation:** `README.md` and the charter say nothing about visibility
-    that the user has not stated — the charter's never-probe rule holds.
+- [x] **Decide and execute repo visibility** — decided **public**, both
+      pre-flight checks closed, 2026-08-02/03. (1) Author identity: stays
+      `drabinitio <rye.waldman@gmail.com>`, **confirmed explicitly by the
+      user** — implied earlier when the copyright line took the real name,
+      which deanonymizes the handle more thoroughly than commit metadata
+      could, but held open per ask-don't-infer until stated. No history
+      rewrite. (2) Log skimmed across the licence sessions; nothing
+      unpublishable found. Execution — flipping the setting and sending the
+      link — is the user's, immediately following this commit; the sidebar's
+      licence label was already confirmed on the private repo, so no
+      validation remains that publication would add.
 
 - [ ] **Design the overlay base-stamp rule** — queue for v0.6 alongside the
       delivery items already there
