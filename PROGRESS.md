@@ -10,7 +10,7 @@ Updated in the same commit as the change it describes.
 | Axis enumeration (`kit/AXES.md`) | built | derived from four source repos (structurally checked) | 11 axes; kit-asserts / project-answers split |
 | Charter template | built | not yet instantiated against a real project | three-state dispositions |
 | Bootstrap procedure | built | not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
-| Annealing discipline | built | in the charter since v0.2 (D-0011); not yet exercised | two triggers; rationale in D-0004 |
+| Annealing discipline | built | first full exercise observed in an adopting project, 2026-08-03 direct reading (D-0020) — retrofit path, cadence adapted; not yet exercised by a kit-birthed project or by this repo | two triggers; rationale in D-0004 |
 | Working-session procedure | built | moved into the charter v0.3 (D-0013) | seven steps; deliver and ship are separate |
 | Human launch procedure | built | **followed once** — `inkextract` chartered 2026-07-27/28 (verified) | `kit/README.md`; step-zero fork exercised on the existing-repo branch |
 | Living-document templates | built | shapes observed in `affective-dynamics` | four, `*_TEMPLATE.md` at kit root since v0.2 (D-0010) |
@@ -88,6 +88,22 @@ None yet.
   the two were never the same text playing the same role.
 
 ## 6. Journal
+
+### 2026-08-03 — direct reading of `mtiar`: the kit measured in deployment
+- **Did:** read `mtiar`'s repo directly in the kit's own session — a
+  deliberate inversion of the 07-28 kit-as-reference direction, entered as
+  D-0020 with a standing boundary rule for what `mtiar` material may enter
+  this public repo (mechanism names, P-numbers, counts, dates, general
+  verdicts; never session content, sources, scrubs, or drafts). Findings
+  tiered into the v0.6 queue; annealing row in §1 updated. Manuscript case
+  studies deliberately untouched — queued to update with the `inkextract`
+  delivery.
+- **Found:** nothing resembling a kit failure. Every departure in the four
+  pointers walked is a deliberate, logged adaptation — the launcher model
+  behaving as designed. Scope held honestly: `mtiar` validates the retrofit
+  path, not the birth path, and the reading walked selected pointers, not
+  the whole record.
+- **Next:** deliver `inkextract`; then the one-pass manuscript update.
 
 ### 2026-08-03 — visibility settled; the licence arc closes
 - **Did:** checked off the last open item of the licence work. Visibility:

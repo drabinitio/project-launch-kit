@@ -129,6 +129,47 @@ Open questions belong in `PROGRESS.md` §5.
     "verified against an attested manifest" at identification. Two is this
     kit's own threshold; the tier/disposition vocabulary is incomplete and
     should be extended from these observed uses, not invented.
+  - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
+    and scope — retrofit-path evidence only).** Four pointers walked
+    (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
+    systematic audit; findings tiered accordingly:
+    - **Annealing exercised in full by an adopting project** (P-0073): a
+      complete periodic review ran after two logged deferrals, producing
+      per-axis verdicts *including journaled no-change verdicts* — the
+      kit's "an unrecorded review is indistinguishable from no review"
+      discipline observed in the wild. Cadence adapted (event-based on
+      output milestones, doubling, vs. the kit's absence-based trigger),
+      deliberately, logged. The event is **verified** in `mtiar`'s record;
+      as efficacy evidence for the annealing rule this is its first
+      exercise outside the kit, via the retrofit path.
+    - **Discretion line confirmed operating as described** (P-0073 +
+      JOURNAL): the measurement ran across every record in scope, its
+      founding prediction was contradicted by the data (zero "none" where
+      most were predicted), and the response was to read the measurement
+      and amend the instruction rather than force the prediction. Moves
+      this queued mechanism from described-secondhand to
+      **structurally checked** against the primary record.
+    - **Placement rule, fourth independent confirmation, new form**
+      (`waiting-room/README.md`): rules restated at the point of use, in
+      the directory they govern, explicitly for a reader arriving without
+      the process ledger — placement done proactively, not discovered as
+      a defect. **Structurally checked.**
+    - **Enforce-loudly-and-completely, worked live instance** (P-0084):
+      all guards run, violations accumulate, one failure reports the full
+      picture; tested with a deliberate violation before being relied on.
+      Strengthens the queued CI-verifies-not-performs hypothesis with a
+      tested implementation pattern. **Structurally checked.**
+    - **No contradictions of kit rules observed.** Every departure was
+      deliberate, logged, traceable — the kit adapting to the project it
+      reached, as designed. Honest cap: the finding is "no failures in
+      what was examined," **structurally checked**, not "no failures
+      exist."
+
+- [ ] **Update the manuscript case studies under the D-0020 boundary** —
+      held at the author's direction until the generated `inkextract`
+      project is delivered; then both case studies (`inkextract`, `mtiar`)
+      update in one public-facing pass, `mtiar` material drawn only from
+      the general findings above.
 
 - [x] **Note that this repo's charter is not what the template produces** —
       dissolved rather than noted: D-0016 inlines axes 1–5, so the charter now

@@ -6,6 +6,62 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0020 — Direct reading of `mtiar`, and the strict boundary on what crosses
+into this public repo
+
+- **Date:** 2026-08-03
+- **Status:** accepted
+
+**Context.** The 2026-07-28 precedent ran kit-as-reference: the kit travelled
+to `mtiar` as an explicit reference standard, and `mtiar` reviewed itself
+against it, every finding citing the rule it was walked against — the recorded
+answer to the unanchored-self-evaluation hazard. An assessment of how `mtiar`
+has *used* the kit since was begun in `mtiar`'s own context, and moved here on
+the deciding argument that its output edits this repo's `TODO.md` and
+`DECISIONS.md`, which need the session zip, not a search index. Moving it
+inverts the precedent's direction: this session the kit read `mtiar`'s repo
+directly as evidence. That is a different procedure from the one on record,
+so it is entered here as a deliberate choice rather than left as drift.
+Separately, this repo went public (D-0019) while `mtiar`'s zip carries
+material that must not: draft bodies, JOURNAL scrub records, and
+source-conversation provenance touching client work.
+
+**Decision.** Three parts.
+
+1. **The direct reading is a recognized second evidence procedure**, sibling
+   to the kit-as-reference review, with the direction named each time it runs:
+   *reference review* (the project audits itself against the kit, findings
+   cite rules) or *direct reading* (the kit reads the project's repo as
+   evidence for its own claims). Neither supersedes the other; they answer
+   different questions.
+2. **Boundary rule, standing, for all kit artifacts — this repo is public.**
+   `mtiar` material entering any kit file is limited to mechanism names,
+   ledger numbers (`P-NNNN` — meaningless outside `mtiar`'s own context, per
+   the author), counts, dates, and verdicts at the most general level.
+   Session content, source-conversation provenance, scrub records, and draft
+   bodies never cross, in any tier, for any purpose. The rule is standing
+   precisely so it does not depend on any one session remembering it.
+3. **Scope precision, so the evidence is not overstated:** `mtiar` was never
+   instantiated by the kit. It is evidence for the **retrofit path** — the
+   kit-as-reference route and the efficacy of rules adopted or adapted
+   through it. The birth path remains validated by `inkextract` alone.
+
+**Alternatives rejected.** *Running the assessment in `mtiar`'s chat*, which
+would have preserved the precedent's direction — rejected because editing this
+repo's files from a knowledge-search index violates the charter's
+source-of-truth rule; the deciding argument is where the changes commit.
+*Treating the boundary as per-session judgment* — rejected for the reason in
+part 2. *Recording the reading as a kit failure hunt* — rejected as a framing
+error; the author's read, checked against the record and confirmed: every
+departure observed is a deliberate, logged adaptation, which is the
+launcher-not-governor model operating as designed, not deviation from it.
+
+**Consequences.** Findings and their tiers land in `TODO.md`'s v0.6 queue
+(same overlay); `PROGRESS.md` §1's annealing row updates from "not yet
+exercised." The manuscript's `mtiar` case study is *not* updated in this
+overlay — held at the author's direction for the `inkextract` delivery, so
+both case studies update in one public-facing pass under this boundary.
+
 ## D-0019 — CC BY 4.0, travelling with the kit; contributions closed, issues open
 
 - **Date:** 2026-08-02
