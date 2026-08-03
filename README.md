@@ -40,6 +40,17 @@ it. Rules without an exercised instance remain capped at *derived*, per the
 kit's own evidence rule. Friction any launch encounters is a kit defect to
 record, not to work around.
 
+**Where the evidence lives, stated honestly:** the deployment case studies
+(`inkextract`, `mtiar`) cite repositories that are not in this one and are
+not public. From inside this artifact, every deployment claim therefore sits
+at **attested** tier — a reader here cannot distinguish a verified case study
+from an invented one, and the kit's own evidence vocabulary applies to the
+kit. What this repo does carry is the trail: dated session records, commit
+history, and decision entries produced as that evidence accumulated,
+checkable for internal consistency though not against the deployments
+themselves. This gap was found by an outside review (2026-08-03) and is
+recorded in the kit's own terms rather than smoothed over.
+
 A caveat the record should carry plainly: **this repo was never launched by any
 version of the procedure it ships.** It self-instantiated at v0.1, before the
 vendored-`launch_kit/` deployment existed as an idea. The only existing

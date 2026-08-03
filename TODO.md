@@ -91,6 +91,12 @@ Open questions belong in `PROGRESS.md` §5.
     reads, the user decides** — any step requiring the human to remember what
     the repo could carry is a defect by definition. This is the test the old
     hash-confirmation check failed, stated as a principle instead of a patch.
+    **Extended with an applicability boundary (four convergent instances,
+    runs 1–6, both vendors):** every reader flagged cost-versus-project-size
+    and the repo nowhere states when *not* to use the kit. The honest
+    boundary — long-lived projects where rediscovery costs bite; skip it
+    for a weekend script — currently exists only as evaluator phrasing.
+    The purpose statement names what the kit is for and what it is not for.
   - Briefing shape: what a session-start briefing contains (last commit and
     journal entry; `TODO` Now and §5 open questions; decisions waiting on the
     user specifically), with the return-after-months case as the design
@@ -133,6 +139,11 @@ Open questions belong in `PROGRESS.md` §5.
     "verified against an attested manifest" at identification. Two is this
     kit's own threshold; the tier/disposition vocabulary is incomplete and
     should be extended from these observed uses, not invented.
+    **Counter-pressure now on record (run 6):** an outside reader found
+    the existing vocabulary formalism-heavy and would shrink the term
+    count. Both pulls are empirical — internal coinage pressure to grow,
+    external accessibility pressure to shrink — and the charter's
+    prefer-removal principle adjudicates when this is decided.
   - **Oblivious-context evaluation, first run 2026-08-03** — the fresh-agent
     field-test instrument observed in `mtiar`'s record, pointed at the kit:
     an outside session given the public repo under an explicit distrust
@@ -158,8 +169,40 @@ Open questions belong in `PROGRESS.md` §5.
     below). Instrument notes at n=2: evaluator variance is real (the
     "inapplicable outside this workflow" estimate ranged from ~half to
     ~90% between readers), and both readers independently landed on the
-    placement rule as the kit's most portable idea — its fifth
-    confirmation, the first from outside the sibling projects.
+    placement rule as the kit's most portable idea — a fifth confirmation,
+    **amended on review (run 3's fair critique):** two sessions of the
+    same model are same-instrument replication in oblivious context, not
+    independent instruments; the first genuinely cross-instrument
+    confirmation arrived at run 5. **Run 3 (same chat as run 2 — a
+    fix-verification read, not an oblivious run):** triggered accidentally
+    by a dirty-tree zip — the author extracted the run-2 overlay and
+    rezipped before committing; the reader caught the uncommitted state
+    and graded it as the one species of state this methodology distrusts.
+    Correctly. The instrument enforced the methodology against its author;
+    yields the travels-at-a-commit rule candidate below. Also re-verified
+    the run-2 record's factual accuracy and conceded the verifiability
+    concession as genuine. **Run 4, cross-vendor (Gemini, free tier,
+    link-only): no measurement.** The channel could not ingest the
+    artifact; the output confabulated an entire plausible repository from
+    the name alone — a web application with a backend and database, none
+    of which exists; zero claims survived verification. Matches the
+    confabulation pattern `mtiar`'s field tests documented. Precondition
+    derived for all cross-vendor runs: confirm ingestion (ask for a file
+    path and a first line) before reading a word of the verdict. **Run 5,
+    cross-vendor (ChatGPT, free tier, ingestion confirmed): the
+    correlated-bias check, returned clean.** A non-Anthropic reader that
+    demonstrably read the files converged with both same-instrument runs
+    on verdict, portable core, and weaknesses, and independently judged
+    the visible revision history authentic from in-artifact evidence.
+    Zero new defects — the predicted low-yield outcome. Temperament
+    variance banked: it declined the adversarial framing the
+    same-instrument runs accepted. **Run 6 (same reader pressed
+    adversarially):** judgment-critiques, three converting to record —
+    the applicability-boundary gap (fourth convergent instance; folded
+    into the purpose-statement item above), the process-accretion risk
+    independently rediscovered (see the prefer-removal item below), and
+    shrink-pressure on the vocabulary (folded into the taxonomy bullet).
+    Plus a third post-fix coherence pass finding nothing.
   - **Direct reading of `mtiar`, 2026-08-03 (D-0020: procedure, boundary,
     and scope — retrofit-path evidence only).** Four pointers walked
     (P-0073, the JOURNAL discretion lines, P-0084, `waiting-room/`), not a
@@ -217,18 +260,41 @@ Open questions belong in `PROGRESS.md` §5.
       than answered: D-0012 removes mutable documents from knowledge entirely,
       so no refresh rule is needed. Removing the thing that goes stale beat
       regulating its staleness.
-- [ ] **State the verifiability status of the deployment evidence** — found
+- [x] **State the verifiability status of the deployment evidence** — found
       by oblivious-context run 2: the case-study evidence (`inkextract`,
       `mtiar`) cites repos not present in this one, so from inside this
       artifact every deployment claim sits at **attested** tier — a reader
       cannot distinguish a verified case study from an invented one without
       access to those repos. The kit's own vocabulary applies to itself and
-      the repo nowhere says so. Fix: one honest paragraph (README status
-      block and/or manuscript v04) naming where the evidence lives, each
-      repo's visibility, and that deployment claims are checkable only
-      against those repos — plus this repo's session records as the trail.
-      Traceable to an observed instance; the finding is the kit's own
-      evidence discipline, applied from outside.
+      the repo nowhere said so. **README half done 2026-08-03** — the
+      status block now carries the honest paragraph (evidence location,
+      attested tier, the session-record trail), retiring the finding
+      against the artifact rather than in a queue; run 3's fair jab that a
+      concession queued is cheaper than a fix shipped prompted the
+      pull-forward. The private repos stay private, so the paragraph *is*
+      the complete fix, not a substitute for one. Remainder rides
+      manuscript v04: the same statement in the case-studies section.
+
+- [ ] **Artifacts leave the project at a commit, never as a dirty tree** —
+      rule candidate from run 3's observed instance: the author rezipped an
+      extracted-but-uncommitted overlay for outside review, and the reader
+      caught the dirty state and graded it untrustworthy — correctly, by
+      this project's own physics. The charter's delivery steps govern
+      overlays coming in; nothing governs zips going out. Candidate homes:
+      an outbound step in the charter's working session, `AXES.md` axis 3.
+      Validation: the next outbound artifact states the commit it was
+      zipped at.
+
+- [ ] **Decide whether prefer-removal travels** — the charter's "prefer
+      removing a rule to adding one" names the kit's own biggest failure
+      mode (rule accretion until it becomes the thing it replaced), and an
+      outside reader (run 6) independently rediscovered exactly that risk
+      as their top concern — but the principle lives in this repo's
+      project-specific charter additions and ships nowhere in `kit/`. A
+      launched project never receives the guard against the design's named
+      risk. Open question for the reusable layer: does it belong in
+      `AXES.md` as generic discipline, or is it workshop-specific? The
+      placement rule's own logic argues for travel; discussion pending.
 
 - [ ] **Manuscript v04: defect-ledger entry for the stale status prose** —
       the README status block and `PROGRESS.md` §1's closing paragraph

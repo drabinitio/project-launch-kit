@@ -96,6 +96,33 @@ None yet.
 
 ## 6. Journal
 
+### 2026-08-03 — the evaluation campaign closes: six runs, the yield recorded
+- **Did:** consolidated runs 3–6 into the record. README gains the
+  verifiability paragraph — run 2's finding retired against the artifact,
+  not in a queue, after run 3's fair jab that a queued concession is
+  cheaper than a shipped fix. Independence wording amended per the same
+  run's critique (same-instrument replication, not independent
+  confirmation, until run 5). Two rule candidates opened:
+  travels-at-a-commit (from the dirty-tree episode) and prefer-removal
+  travel (below). The applicability-boundary gap and the terminology
+  counter-pressure folded into their standing v0.6 items.
+- **Found:** the campaign's shape, whole: two sharp same-instrument runs
+  found real defects; one fix-verification read enforced the methodology
+  against its own author's process slip; one cross-vendor channel failure
+  (full confabulation from the repo name, matching `mtiar`'s documented
+  pattern) validated the verification loop as the filter and produced the
+  ingestion-check precondition; one cross-vendor convergence returned the
+  correlated-bias check clean. Strongest new finding is an absence with
+  four convergent instances: no applicability boundary anywhere in the
+  artifact. Sharpest irony: the outside reader's top risk — process
+  accretion — is self-diagnosed in this charter's prefer-removal
+  principle, which ships nowhere in `kit/`. The guard against the design's
+  named failure mode does not travel; the placement rule applied to its
+  own author, a third time.
+- **Next:** the prefer-removal travel question is open for discussion with
+  the author; the periodic review of this repo remains the most-armed
+  standing item in the queue.
+
 ### 2026-08-03 — oblivious-context run 2: the fix held; a new gap found
 - **Did:** the author re-ran the evaluation post-fix — fresh context, same
   distrust prompt, a different (older) evaluator after the strongest was
