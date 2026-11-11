@@ -22,11 +22,11 @@ instances via `inkextract` (brownfield launch, inventory, settled-by-practice,
 honest-gap; anchor check and manifest identification observed firing by their
 own written conditions, 2026-08-03); the **retrofit path** holds its first
 full exercise via `mtiar` (kit-as-reference review; annealing run in full by
-an adopting project). Unexercised, and therefore still capped at **derived**:
-the greenfield launch, and this repo's own periodic review. The cap is the
-kit's permanent evidence rule, not a phase — a rule's efficacy cannot exceed
-derived until an instantiation exercises it, and it applies rule by rule, not
-to the kit as a block.
+an adopting project), and this repo's own periodic review ran 2026-08-03
+(D-0022/23/24). Unexercised, and therefore still capped at **derived**: the
+greenfield launch. The cap is the kit's permanent evidence rule, not a phase
+— a rule's efficacy cannot exceed derived until an instantiation exercises
+it, and it applies rule by rule, not to the kit as a block.
 
 ## 2. Founding principle and uncertainty classes
 
@@ -35,7 +35,8 @@ never as habit or example. Two vetoes so far, both from its own design session
 (charter §Founding principle) — weak evidence; it stays provisional until it
 forbids something during ordinary work.
 
-**Uncertainty classes: open.** See §5.
+**Uncertainty classes (settled, D-0022):** placement / drift / attestation,
+named from the defect ledger's observed clusters. See §5.
 
 ## 3. Invariants
 
@@ -94,6 +95,45 @@ None yet.
   the two were never the same text playing the same role.
 
 ## 6. Journal
+
+### 2026-11-11 — drift found at the session-start check; a hand-off arrives
+- **Did:** first session since 2026-08-03. The briefing read found four
+  stale statements, all **drift failures** (D-0022 class 2), fixed in this
+  commit: §2 here still called the uncertainty classes open; §1 here and
+  the root `README.md` status paragraph still listed this repo's own
+  periodic review as unexercised; `TODO.md` Now still carried the
+  `inkextract` instantiation unchecked. Verified by inspection against
+  D-0022, the 2026-08-03 review entry, and the 2026-07-28 entry.
+- **Found:** (1) Three of the four were falsified by the periodic-review
+  commit `bc83602` itself and passed through the two commits after it;
+  the `TODO.md` box has been stale since 2026-07-28. The same-commit rule
+  was followed for the documents each change touched, not for the
+  statements it falsified elsewhere. (2) Noted, not fixed here because
+  they change `kit/` or the charter: D-0025's *attested* tier is in
+  `kit/CHARTER_TEMPLATE.md` but not in the `kit/AXES.md` axis-5 ladder
+  or this charter's ladder; the root `README.md` status paragraph is
+  still headed v0.6; §1's bootstrap row reads "not yet run" beside a
+  launch row that reads "followed once".
+  (3) HEAD `290fc16` carries its base stamp and description in the
+  summary line; pushed history, left alone.
+- **Received:** an outside hand-off (2026-11-11, written against this HEAD)
+  proposing nine candidate decisions, D-A to D-I, for carrying the kit
+  onto Claude Code surfaces. Not in the repo yet. Its Claude Code claims
+  were re-checked this session against Anthropic's documentation for
+  `CLAUDE.md`, auto memory and permissions (**attested**); web-surface and
+  WSL claims were not re-checked. Everything it proposes is **derived**.
+- **Ruled by the user, not yet decision entries** (they land with the
+  release): the release is **1.0**, field-tested by the first Code launch
+  rather than held for it; versions are two numbers, major on a scope
+  change and minor for everything else; D-A as the hand-off wrote it —
+  `CLAUDE.md` is the charter and custom instructions become a pointer —
+  over the assistant's objection that a pointer is the delegation D-0013
+  and D-0016 removed; D-E amended — the autonomy regime may be born
+  provisional and anneals like an environment entry. Proposed and not
+  objected to: D-B, D-C, D-D's per-surface default, D-G's one line and
+  D-H as rules; D-F and D-I as named open uncertainties.
+- **Next:** read `kit/BOOTSTRAP.md` and the templates in full, then draft
+  1.0 against the commit this overlay produces.
 
 ### 2026-08-03 (late) — run 11 to the manuscript; the examiner drifts
 - **Did:** captured run 11 in manuscript v08 before close: the critic

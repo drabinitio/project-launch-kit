@@ -36,10 +36,10 @@ and the vendored-copy identification were observed firing by their own
 written conditions. **Retrofit path** (`mtiar`, kit-as-reference review
 2026-07-28, direct reading 2026-08-03): the annealing discipline exercised in
 full by an adopting project, the placement rule confirmed a fourth time, and
-no observed departure that was not deliberate and logged. Still unexercised:
-the first **greenfield** launch, and **this repo's own** periodic review —
-an adopting project's review validates the mechanism, not this repo's use of
-it. Rules without an exercised instance remain capped at *derived*, per the
+no observed departure that was not deliberate and logged. **This repo's
+own** periodic review ran 2026-08-03 (D-0022, D-0023, D-0024). Still
+unexercised: the first **greenfield** launch. Rules without an exercised
+instance remain capped at *derived*, per the
 kit's own evidence rule. Friction any launch encounters is a kit defect to
 record, not to work around.
 

@@ -65,7 +65,9 @@ Open questions belong in `PROGRESS.md` §5.
       curation principle rather than a file list; the kit's own flat layout and
       `_TEMPLATE` suffixes now enforce the rule structurally (D-0010).
 
-- [ ] **Instantiate `inkextract` from the kit**
+- [x] **Instantiate `inkextract` from the kit** — done 2026-07-27/28; the
+      walk completed and four defects came back, fixed in v0.4 (D-0017).
+      Box ticked 2026-11-11: the item sat unchecked through v0.4–v0.7.
   - **Where:** the existing `inkextract` repo — `kit/README.md` steps 0–7,
     then `kit/BOOTSTRAP.md` walked start to finish; chartered, not born
     (D-0015)
@@ -83,6 +85,17 @@ Open questions belong in `PROGRESS.md` §5.
     restructure.
 
 ## Next
+
+- [ ] **Draft 1.0 — the kit covers Claude Code surfaces**
+  - **Where:** `kit/` as one set, root `README.md` changelog, this charter's
+    Versioning paragraph, `DECISIONS.md`
+  - **Why:** v0.7 cannot be followed on Claude Code — launch steps 2–4 are
+    the zip and the Claude Project. Rulings so far are in the 2026-11-11
+    journal entry.
+  - **Validation:** the first Code launch follows the written path without
+    improvising one; friction comes back as kit defects.
+  - **Depends on:** `kit/BOOTSTRAP.md` and the templates read in full; the
+    hand-off's web-surface and WSL claims re-checked.
 
 - [x] **v0.6 — shipped 2026-08-03.** Purpose statement with the honest
       applicability boundary, briefing shape, mid-session conduct rule,
