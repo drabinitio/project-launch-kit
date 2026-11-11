@@ -10,6 +10,9 @@ is designed, versioned, and repaired as instantiations find its defects. The
 kit itself, with the launch instructions, is the `kit/` folder; **start at
 [`kit/README.md`](kit/README.md)** to launch a project from it.
 
+This repo is not documentation. It is externalized working memory,
+structured for the reader that reconstructs, not the reader that skims.
+
 ## What problem the kit solves
 
 Starting a project by uploading the last three repos and saying "work like
@@ -26,8 +29,9 @@ birth, and is never consulted again — including by itself.
 
 ## This repo's own status
 
-**v0.6 — public, CC BY 4.0, with two deployments read as evidence.** The
-evidence splits by path. **Birth path** (`inkextract`, chartered
+**1.0 — public, CC BY 4.0. The chat path has two deployments read as
+evidence; the Claude Code path, new in 1.0, has none.** The evidence splits
+by path. **Birth path** (`inkextract`, chartered
 2026-07-27/28): the walk worked, four defects came back and are fixed below,
 and the brownfield path, the inventory step, settled-by-practice, and the
 honest-gap discipline hold **verified** instances — extended 2026-08-03 by a
@@ -38,8 +42,10 @@ written conditions. **Retrofit path** (`mtiar`, kit-as-reference review
 full by an adopting project, the placement rule confirmed a fourth time, and
 no observed departure that was not deliberate and logged. **This repo's
 own** periodic review ran 2026-08-03 (D-0022, D-0023, D-0024). Still
-unexercised: the first **greenfield** launch. Rules without an exercised
-instance remain capped at *derived*, per the
+unexercised: the first **greenfield** launch, and **everything 1.0 says
+about Claude Code**, which was written from Anthropic's documentation and an
+outside review rather than from a launch (D-0026). Rules without an
+exercised instance remain capped at *derived*, per the
 kit's own evidence rule. Friction any launch encounters is a kit defect to
 record, not to work around.
 
@@ -133,6 +139,7 @@ one.
 
 | Version | Date | Change |
 |---|---|---|
+| 1.0 | 2026-11-11 | The kit covers Claude Code. The assistant declares its surface — local Code, cloud Code, or chat — and source of truth, delivery and the runtime default follow it (D-0027, D-0029, D-0030). The charter is instantiated as `CLAUDE.md` at the repo root; a Claude Project's custom instructions hold only a fixed pointer and the anchor URL, and the mirror rule is gone (D-0028). On Code the autonomy regime is an environment fact, recorded at birth and annealed (D-0031); nothing in `launch_kit/` is an instruction after birth (D-0032); mechanisms add to the prose and never replace it (D-0033). `AXES.md` axis 5 gains *attested*. Versions are now two numbers, major on a change of scope (D-0026). **The Code path is unexercised**: it is written from Anthropic's documentation (attested, read 2026-11-11) and capped at derived until a launch runs it. Two questions ship open — auto memory, and whether a charter this long is followed as well as a short one. |
 | 0.7 | 2026-08-03 | The docket clears. `kit/README.md` opens with the identity sentence and the objective statement (minimize epistemic drift between the human, the repository, and successive AI assistants), and states the capable-reader assumption — density is protocol precision for the reading model, not prose for human comfort. The terminology session (D-0025): *attested* adopted into the tier ladder from fifteen counted field uses; the shrink proposal declined against counted usage; settlement routes (by decision / practice / evidence) formalized as annotations; *ported-and-checked* flagged as the one term with no exercised instance, removal trigger named. |
 | 0.6 | 2026-08-03 | The deliverable answers the evaluation campaign. `kit/README.md` gains the purpose statement (the repo remembers, the assistant reads, the user decides) with an honest applicability boundary — laboratory practice, not shipping velocity; skip it for a weekend script — plus the session-start briefing shape, the ask-don't-quiz conduct rule generalized to mid-session, and the retrofit section (four tools, adoption on merit). The accretion hazard travels into the charter template's Annealing section (D-0021). The overlay base-stamp rule and the outbound-at-a-commit rule land in axis 3 and the working session, each traceable to an observed instance. Anchor matching stated modulo a trailing `.git`. Scope queued since 2026-07-28, grown by seven adversarial readings. |
 | 0.5 | 2026-08-02 | The license travels with the kit: CC BY 4.0 chosen at the deferral's own trigger (D-0019); `kit/LICENSE` added because step 1 copies only `kit/`, so a root `LICENSE` never reaches a vendored copy — the kit's own distribution step structurally prevented downstream attribution compliance. The vendored notice is self-scoping: it licenses the kit alone, and states that template-derived documents belong to the instantiating project. `BOOTSTRAP.md`'s skeleton `LICENSE` item now distinguishes the project's own license from `launch_kit/LICENSE`. The queue previously labelled v0.5 retargets to v0.6, unchanged in content. |

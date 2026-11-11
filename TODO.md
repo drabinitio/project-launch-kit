@@ -84,9 +84,33 @@ Open questions belong in `PROGRESS.md` §5.
   - **Depends on:** nothing — the three fixes above landed with the v0.2
     restructure.
 
+- [ ] **Commit the outside hand-off of 2026-11-11**
+  - **Where:** `docs/reviews/2026-11-11-claude-code-surfaces.md`, from the
+    user's original file, unedited
+  - **Why:** D-0026 to D-0033 cite it as their origin and it is not in the
+    repo; a citation that cannot be followed fails the traceability rule.
+    Not transcribed by the assistant: it arrived as pasted text, and a
+    retyped copy is not the original.
+  - **Validation:** the file is in the tree and the decision entries'
+    references resolve.
+
+- [ ] **First launch on Claude Code — the 1.0 field test**
+  - **Where:** the greenfield data project the hand-off names as its
+    motivating case; `kit/README.md` Code path, then `kit/BOOTSTRAP.md`
+  - **Why:** nothing 1.0 says about Code has been exercised. This is also
+    the first greenfield launch, so friction has two possible causes;
+    record which.
+  - **Validation:** the walk follows the written path without improvising
+    one; the birth journal names each 1.0 rule as followed, adapted, or
+    not followable; friction returns here as defects for 1.1; the three
+    new §5 questions each gain a first observation.
+  - **Depends on:** nothing.
+
 ## Next
 
-- [ ] **Draft 1.0 — the kit covers Claude Code surfaces**
+- [x] **Draft 1.0 — the kit covers Claude Code surfaces** — shipped
+      2026-11-11, D-0026 to D-0033. The hand-off's WSL claims were not
+      re-checked and stayed out of the kit.
   - **Where:** `kit/` as one set, root `README.md` changelog, this charter's
     Versioning paragraph, `DECISIONS.md`
   - **Why:** v0.7 cannot be followed on Claude Code — launch steps 2–4 are
@@ -390,7 +414,8 @@ Open questions belong in `PROGRESS.md` §5.
       `kit/` change is a version change and one sentence does not earn a
       release; rides the next deliverable rev.
 
-- [ ] **v0.8 queue: the working-memory line** — one sentence near the head
+- [x] **v0.8 queue: the working-memory line** — landed in 1.0, 2026-11-11.
+      One sentence near the head
       of the root README: this repo is not documentation; it is
       externalized working memory, structured for the reader that
       reconstructs, not the reader that skims. Passes the failure-mode

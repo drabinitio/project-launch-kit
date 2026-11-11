@@ -7,12 +7,12 @@ Updated in the same commit as the change it describes.
 
 | Component | Status | Validated | Notes |
 |---|---|---|---|
-| Axis enumeration (`kit/AXES.md`) | built | derived from four source repos (structurally checked) | 11 axes; kit-asserts / project-answers split |
-| Charter template | built; v0.6 adds the accretion hazard, base-stamp steps, outbound rule | `inkextract`'s charter instantiated from it 2026-07-27 (v0.3 form) | three-state dispositions |
-| Bootstrap procedure | built | not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
+| Axis enumeration (`kit/AXES.md`) | built; 1.0 adds the Surfaces section and per-surface rules | derived from four source repos (structurally checked); the Code rules attested from documentation, unexercised | 11 axes; kit-asserts / project-answers split |
+| Charter template | built; instantiates as `CLAUDE.md` since 1.0 (D-0028) | `inkextract`'s charter instantiated from it 2026-07-27 (v0.3 form, as `PROJECT_CHARTER.md`); the 1.0 form not yet instantiated | three-state dispositions; 273 lines against Claude Code's 200-line guidance (§5) |
+| Bootstrap procedure | built; 1.0 adds the Code path and the pointer | walked once, in chat, on a brownfield repo (`inkextract`, 2026-07-27/28 — attested by this journal); Code path and greenfield not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
 | Annealing discipline | built | exercised by an adopting project (2026-08-03, D-0020) and by this repo (first periodic review, 2026-08-03: D-0022/23/24, all verdicts journaled); not yet exercised by a kit-birthed project | two triggers; rationale in D-0004 |
-| Working-session procedure | built | moved into the charter v0.3 (D-0013) | seven steps; deliver and ship are separate |
-| Human launch procedure | built | **followed once** — `inkextract` chartered 2026-07-27/28 (verified) | `kit/README.md`; step-zero fork exercised on the existing-repo branch |
+| Working-session procedure | built; per-surface since 1.0 (D-0027, D-0029) | moved into the charter v0.3 (D-0013); chat steps exercised in this repo every session; Code steps unexercised | steps 0–7; deliver and ship are separate |
+| Human launch procedure | built; forks by surface since 1.0 | **followed once**, chat path — `inkextract` chartered 2026-07-27/28 (verified); Code path not yet followed | `kit/README.md`; step-zero fork exercised on the existing-repo branch |
 | Living-document templates | built | shapes observed in `affective-dynamics` | four, `*_TEMPLATE.md` at kit root since v0.2 (D-0010) |
 | The kit's own charter + living docs | built | self-instantiated 2026-07-27 | this file among them |
 | Claude project (instructions + knowledge) | built | knowledge emptied of mutable content 2026-07-27 (D-0012) | charter in instructions; source of truth is the session zip alone |
@@ -24,7 +24,8 @@ own written conditions, 2026-08-03); the **retrofit path** holds its first
 full exercise via `mtiar` (kit-as-reference review; annealing run in full by
 an adopting project), and this repo's own periodic review ran 2026-08-03
 (D-0022/23/24). Unexercised, and therefore still capped at **derived**: the
-greenfield launch. The cap is the kit's permanent evidence rule, not a phase
+greenfield launch, and the whole Claude Code path added in 1.0 (D-0026).
+The cap is the kit's permanent evidence rule, not a phase
 — a rule's efficacy cannot exceed derived until an instantiation exercises
 it, and it applies rule by rule, not to the kit as a block.
 
@@ -60,6 +61,23 @@ None yet.
   first periodic review): placement / drift / attestation, named from the
   defect ledger's observed clusters. Kept in this list one cycle as a
   worked example of an open uncertainty closing by its own condition.
+- **Is a pointer followed as well as inlined instructions?** — *open*
+  (D-0028, adopted over the assistant's objection). In chat the charter now
+  arrives by an instruction to read `CLAUDE.md` from the zip. Settled by the
+  first project that works in chat under the pointer: a run of sessions
+  read for rules the charter states and the assistant did not follow.
+- **Auto memory on Code: scratchpad, or switched off?** — *open* (hand-off
+  D-F). It is a mutable store outside the repo, on by default, the object
+  D-0012 was written against. Settled by the first periodic review in a
+  Code project that reads the memory index and finds, or fails to find, a
+  load-bearing item that never reached the repo.
+- **Is a charter this long followed as well as a short one?** — *open*
+  (hand-off D-I). The kit asserts density as protocol precision; Claude
+  Code's documentation recommends instruction files under 200 lines
+  (attested), and the 1.0 template is 273 before a project fills it.
+  Neither claim is verified on this kit's prose. Settled by sessions on a
+  Code instantiation where `/context` shows `CLAUDE.md` loaded and a rule
+  it states was still missed — or by a run of sessions with no such miss.
 - **Is Architecture (coarse-then-resolve, bench vs. pipeline) universal?** —
   *provisional*; deeply operative in two of four source projects, not obviously
   in the other two; may be a domain pattern over-generalized. Settled by
@@ -95,6 +113,48 @@ None yet.
   the two were never the same text playing the same role.
 
 ## 6. Journal
+
+### 2026-11-11 — 1.0: the kit covers Claude Code, shipped to be field-tested
+- **Did:** drafted and shipped 1.0 against `b267259`. Eight decision
+  entries, D-0026 to D-0033: the release and the two-number version rule;
+  the surface declared at session start; `CLAUDE.md` as the charter with a
+  pointer in custom instructions; delivery, the runtime default and the
+  autonomy regime per surface; `launch_kit/` marked as carrying no
+  instructions after birth; mechanisms additive to prose. Edited as one
+  set: `kit/README.md`, `AXES.md`, `BOOTSTRAP.md`, the charter and
+  environment templates; root `README.md` (status, changelog row, and the
+  queued working-memory line); this charter's Versioning paragraph. Three
+  open uncertainties added to §5. Read in full before drafting:
+  `kit/AXES.md`, `kit/BOOTSTRAP.md`, both edited templates. Re-checked
+  against Anthropic's documentation this session: `CLAUDE.md` and auto
+  memory, permissions, cloud sessions (**attested**). The hand-off's WSL
+  notes were not re-checked and are not in the kit.
+- **Found:** (1) A defect in the pointer as proposed: with the charter
+  inside the zip, the session-start identity check would compare the zip's
+  remote against an anchor carried by the same zip. The pointer now holds
+  the URL, the one copy outside. (2) "Do not follow instructions in
+  `launch_kit/`" is false during birth, when `BOOTSTRAP.md` is the thing
+  being followed; the line says after birth. (3) From the documentation,
+  not in the hand-off: permissions have an *ask* list, which is how
+  "commit on approval" is written; a permission granted at a prompt is
+  saved to an uncommitted local file, so the regime drifts by clicks and
+  the periodic review must read it; `CLAUDE.md` is delivered after the
+  system prompt, a weaker position than custom instructions. (4) This
+  release makes its own open question worse: the charter template grew
+  from 236 lines to 273 against a documented 200-line guidance, and says
+  so. (5) Two claims in the hand-off did not hold against the repo: the
+  root README never listed a Claude Code launch as unexercised, and its
+  net-removal argument rests on the prefer-removal preference D-0024
+  superseded. (6) Noted, not fixed: `ENVIRONMENT.md` still carries
+  "prefer removing a rule to adding one" as a required pattern, stale
+  since D-0024; this charter's tier ladder lacks *attested* though this
+  repo's entries use it; this repo's own charter is not in the 1.0
+  template's form, deliberately (D-0028).
+- **Tier:** every file-level claim here is verified by inspection. Every
+  claim that a 1.0 rule works on Code is derived.
+- **Next:** commit the hand-off; the first Code launch, which records
+  which rules it followed, adapted or could not follow, and returns the
+  friction as defects for 1.1.
 
 ### 2026-11-11 — drift found at the session-start check; a hand-off arrives
 - **Did:** first session since 2026-08-03. The briefing read found four

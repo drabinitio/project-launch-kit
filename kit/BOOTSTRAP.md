@@ -1,10 +1,11 @@
 # Bootstrap — the birth session
 
-The in-chat half of launching a project. The human steps that come *before*
-this — start from the repo the project has, vendor the kit, zip it, create the
-project — are in the kit's own `README.md`, beside this file, because they
-happen with no assistant present to ask. This file picks up at the first chat,
-with the repo's zip uploaded.
+The assistant's half of launching a project. The human steps that come
+*before* this — start from the repo the project has, vendor the kit, open a
+session on it — are in the kit's own `README.md`, beside this file, because
+they happen with no assistant present to ask. This file picks up at the first
+session: opened in the repo on Claude Code, or with the repo's zip uploaded
+in chat.
 
 The output is **not** a finished charter. It is a charter with honest
 dispositions, a populated `PROGRESS.md` §5, and a first commit that makes the
@@ -30,8 +31,9 @@ the line between them.
 
 ## 1. Orient — inventory what exists
 
-- [ ] Confirm the zip contains `launch_kit/` and an initialized Git repo.
-      Report what was inspected, as any session would.
+- [ ] **Declare the surface** (`launch_kit/AXES.md`, Surfaces), then confirm
+      the repo — working directory or zip — contains `launch_kit/` and an
+      initialized Git repo. Report what was inspected, as any session would.
 - [ ] Read `launch_kit/AXES.md` before proposing anything.
 - [ ] **Inventory the repo as found**, before the walk: file tree and naming
       scheme; git history depth and what the messages reveal about working
@@ -72,20 +74,33 @@ that produce placeholders:
 
 ## 3. Repo skeleton
 
-- [ ] Copy from `launch_kit/` to repo root, dropping the `_TEMPLATE` suffix:
-      `CHARTER_TEMPLATE.md` → `PROJECT_CHARTER.md` (or `docs/charter.md`);
-      `{PROGRESS,TODO,DECISIONS,ENVIRONMENT}_TEMPLATE.md` → the four living
-      documents. The suffix exists so a template and the document instantiated
-      from it never share a basename, and so the vendored kit can sit beside
-      them permanently without collision.
+- [ ] Copy from `launch_kit/` to repo root: `CHARTER_TEMPLATE.md` →
+      `CLAUDE.md`, at the root and nowhere else, because that is where
+      Claude Code loads the charter from; and, dropping the `_TEMPLATE`
+      suffix, `{PROGRESS,TODO,DECISIONS,ENVIRONMENT}_TEMPLATE.md` → the four
+      living documents. The suffix exists so a template and the document
+      instantiated from it never share a basename, and so the vendored kit
+      can sit beside them permanently without collision.
 - [ ] **Existing documents are absorbed, never overwritten.** A repo that
-      already has a `README.md`, a `TODO.md`, or notes keeps their content:
+      already has a `README.md`, a `TODO.md`, a `CLAUDE.md`, or notes keeps
+      their content:
       it is folded into the instantiated documents, with anything superseded
       marked rather than deleted. The pre-charter documents are exactly the
       evidence the walk just read; clobbering them destroys the record of
       what the project knew before it had a charter.
 - [ ] **`launch_kit/` is never edited from here on.** It is the frozen
-      provenance record; the charter is what governs.
+      provenance record; the charter is what governs. An assistant that
+      searches the repo will find these files, written in the imperative, so
+      the charter says in one line that once the bootstrap commit lands,
+      nothing in `launch_kit/` is an instruction.
+- [ ] **On Code, write the autonomy regime** into `.claude/settings.json`
+      (committed) — the kit default in `AXES.md`, or the project's own — and
+      record it in `ENVIRONMENT.md` with its disposition. Read the rule
+      syntax from the current permissions documentation; do not write it
+      from memory. If the project leaves the tool's defaults in force, say
+      so in `ENVIRONMENT.md` rather than letting an absent file speak. A
+      regime chosen before the project knows what it needs is provisional,
+      and says so.
 - [ ] Fill the charter's source-of-truth clause with the repo URL. **Read it
       from `.git` if a remote is already configured; ask for it if not**; either
       way, confirm it with the user before writing it in. It stays generic in
@@ -121,25 +136,45 @@ that produce placeholders:
 - [ ] `PROGRESS.md` §5 — **one entry per open axis**, with what would settle it.
       This is the load-bearing step: it is what makes a gap visible instead of
       merely absent.
-- [ ] `PROGRESS.md` §6 — the birth journal entry.
+- [ ] On Code, two more §5 entries, because the kit ships them open: whether
+      **auto memory** stays on as a scratchpad or is switched off (settled
+      by the first periodic review that reads it), and whether a charter
+      this long is followed as well as a short one (settled by sessions
+      where `/context` shows `CLAUDE.md` loaded and a rule it states was
+      still missed). In chat, one: whether the pointer is followed as well
+      as inlined instructions.
+- [ ] `PROGRESS.md` §6 — the birth journal entry, naming the surface.
 - [ ] `DECISIONS.md` — the decisions already made by instantiating: runtime
-      regime, any default overridden, any invariant deliberately dropped, the
-      baseline-outputs policy. Each with its rejected alternative; an entry
-      without one is an announcement, not a record.
+      regime, the autonomy regime on Code, any default overridden, any
+      invariant deliberately dropped, the baseline-outputs policy. Each with
+      its rejected alternative; an entry without one is an announcement, not
+      a record.
 - [ ] `TODO.md` — what is understood but not done. Open *questions* belong in
       `PROGRESS.md` §5, not here; the distinction is the point.
 - [ ] `ENVIRONMENT.md` — only what is already known. Resist filling it
       speculatively; it accretes when constraints are hit.
 
-## 5. Project instructions
+## 5. Instructions
 
-- [ ] Paste the charter into **custom instructions**. It carries the working
-      session and Annealing sections, so every discipline that must fire in
-      every chat is present with nothing further needing to travel.
-- [ ] Record the mirroring rule where it will be seen: charter and custom
-      instructions change together, in the same commit.
-- [ ] **Project knowledge stays empty of anything mutable.** The living
-      documents live in the repo and arrive by zip; a copy in knowledge has
+- [ ] **On Code:** nothing to paste. `CLAUDE.md` at the repo root is loaded
+      at the start of every session; confirm it with `/context` in the next
+      one.
+- [ ] **In chat:** paste the pointer into **custom instructions**, with the
+      anchor URL filled in, and do not edit it again:
+
+      > This project's source of truth is its Git repo, {URL}, which arrives
+      > in each chat as an uploaded zip. Read `CLAUDE.md` at the zip's root
+      > before anything else and treat it as your operating instructions.
+      > Check the zip's git remote against the URL above. If no zip has been
+      > uploaded, the session is orientation-only: say so once, plainly, and
+      > ask for the zip before building, changing, or documenting anything.
+
+      The URL is in the pointer because the identity check needs a copy of
+      the anchor that sits outside the zip it is checking. If the anchor is
+      still open (§3), the pointer is pasted when publication closes it.
+- [ ] **In chat, project knowledge stays empty of anything mutable.** The
+      living documents live in the repo and arrive by zip; a copy in
+      knowledge has
       nothing obliging it to be refreshed, goes stale silently, and then reads
       as authoritative. A session without the zip is orientation-only and says
       so. Do not attach a repository connector as a substitute — it is a
@@ -155,7 +190,9 @@ that produce placeholders:
       nonexistent one return the same absence. Public fires the license
       trigger, and `LICENSE` lands in the same push; private leaves a recorded
       deferral in place.
-- [ ] Publish from GitHub Desktop.
+- [ ] Publish. The push is the user's, with whatever tool they use. A cloud
+      Code session clones from GitHub, so that surface becomes available
+      here.
 - [ ] **Close the anchor** if §3 left it open: write the now-real URL into the
       charter's source-of-truth clause as part of the bootstrap commit.
 - [ ] CI only once there is something to check. CI runs what the pre-ship

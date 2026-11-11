@@ -1,8 +1,7 @@
 # ENVIRONMENT
 
 Hard constraints on how work in this project may be done.
-Binding on the assistant, and mirrored into the project instructions whenever it
-changes.
+Binding on the assistant. The charter carries the summary.
 **Add the first time a constraint is hit, not the first time it is anticipated.**
 
 ## Platform
@@ -40,10 +39,26 @@ changes.
 - **Canonical internal units:** {…}
 - **Formats in and out:** {…; where outputs land; what is never committed}
 
-## Assistant sandbox
+## Surfaces
+_One block per surface the project uses: local Code, cloud Code, chat._
+
+### {surface}
 - **Can execute:** {what, toward which evidence tier}
 - **Cannot execute:** {target runtime, if the default regime} → validation by
   {port stack} with invariant checks before and after.
-- **Read/edit access:** byte-exact read/edit requires the session source of
-  truth; a chunked index cannot back a byte-exact edit.
+- **Data present:** {what project data this surface can see}
+- **Read/edit access:** {Code: the working tree, directly | chat: byte-exact
+  read/edit requires the session zip; a chunked index cannot back a
+  byte-exact edit}
 - **Known tooling conflicts:** {none hit yet}
+
+## Autonomy regime (Code)
+- **Disposition:** {settled | provisional | open — tool defaults in force}
+- **Free:** {…}
+- **Asks:** {…}
+- **Denied:** {…}
+- **Where written:** `.claude/settings.json`, committed. Permissions granted
+  at a prompt land in `.claude/settings.local.json`, not committed; the
+  periodic review promotes or removes them.
+- **Auto memory:** {on | off}; {location}. Outside the repo; not shared
+  between machines or with cloud sessions.

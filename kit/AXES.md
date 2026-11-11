@@ -43,6 +43,29 @@ these states change over the life of the project.
   accrete as the work teaches you what the project actually is. Expect them to
   be open at birth; that is the normal case, not a gap in the setup.
 
+## Surfaces
+
+A session runs on one of three surfaces, and several rules below are
+conditional on which. **The assistant declares the surface at session
+start**, as an inference said out loud: a working directory with live git is
+Claude Code; an uploaded zip is chat.
+
+| | Local Code | Cloud Code | Chat |
+|---|---|---|---|
+| Repo arrives as | working directory | clone from GitHub | uploaded zip |
+| Changes leave as | commit the user approves | pushed branch the user merges | overlay zip |
+| Repo state is | read directly | read directly | attested by the upload |
+| Charter loads | automatically | automatically | through the pointer |
+| Assistant executes on | the user's machine | a cloud sandbox | a chat sandbox |
+
+*Local Code* is Claude Code in the repo on the user's machine; *cloud Code*
+is a Claude Code cloud session, started from the web or a phone; *chat* is a
+Claude Project. A project may alternate between them, because the repo is
+the source of truth on all three. The two Code columns are written from
+Anthropic's documentation (**attested**, read 2026-11-11), which changes;
+re-read it at birth. No instantiation has exercised them, so everything this
+kit says about Code is capped at **derived** until one does.
+
 ---
 
 ## 1. Documentation — settles at birth
@@ -53,12 +76,27 @@ updated in the same commit as the change they describe.
 
 **Placement rule — where a rule lives determines whether it fires.**
 Discipline that must operate in *every* session lives in the charter, because
-the charter is the one text guaranteed present in every chat. Everything else
-may live in a file. A rule stored where it is not present when its trigger
+the charter is the one text present in every session. Everything else may
+live in a file. A rule stored where it is not present when its trigger
 occurs is not a rule; it is a note about one. Asserted from two instances in
 this kit's own history — annealing sat in a knowledge file and its trigger was
 never once evaluated, and the working-session procedure sat in the birth
 document, where sessions after the first never read it.
+
+**The charter is `CLAUDE.md` at the repo root.** Claude Code loads it at the
+start of every session. A Claude Project's custom instructions hold only a
+fixed **pointer** — read `CLAUDE.md` from the uploaded zip; without the zip
+the session is orientation-only — and the repo URL. There is one governing
+text and no second copy to keep in step. The cost is stated: a chat with no
+zip has no charter, and whether a pointer is followed as well as inlined
+text is unmeasured.
+
+**Mechanisms add to the prose; they never replace it.** Claude Code can
+scope a rule to matching files, package a procedure as a skill, or enforce a
+rule with a hook or a permission setting regardless of the model's
+judgment. None of these fire in chat. A rule moved into one keeps its prose
+statement in the charter; a project that never uses chat may relax this by
+decision entry.
 
 **Project answers.** Which documents carry which of those, and at what
 granularity. Default: `PROGRESS.md` (state, invariants, glossary, journal),
@@ -81,12 +119,15 @@ conventions) plus testing; modifying a file needs the real bytes. If the source
 of truth is absent at the start of a working session, ask for it; if proceeding
 without it, say once, plainly, that the work is orientation-only and unverified.
 
-**Project answers.** What it is. Default: a zip of the current local repo,
-uploaded at the start of each working session. The repo's URL is recorded in
-the charter as the anchor the upload is checked against.
+**Project answers.** What it is. Default: the Git repo — on Code, the working
+directory or clone the session runs in; in chat, a zip of the current local
+repo, uploaded at the start of each working session. The repo's URL is
+recorded as the anchor the repo is checked against: in the charter, and in
+the chat pointer, which is the one copy that sits outside the zip it checks.
 
-**Project knowledge holds nothing mutable.** A copy of a changing document,
-placed where nothing obliges it to be refreshed, goes stale silently and then
+**In chat, project knowledge holds nothing mutable.** A copy of a changing
+document, placed where nothing obliges it to be refreshed, goes stale
+silently and then
 reads as authoritative — the failure is invisible precisely because the copy
 looks like the original. Excluding mutable documents dissolves the problem
 instead of adding a refresh rule to manage it. Living documents therefore live
@@ -103,12 +144,16 @@ Where neither holds — reading and advising on a large codebase, or consulting 
 *different* repo as reference — it is the better instrument.
 
 **Session-start check: the assistant reads, reports, and briefs — the user
-only uploads.** From the zip's `.git`, read the remote URL (must match the
-charter's anchor, modulo a conventional trailing `.git` — identity
-**verified**), HEAD hash, branch, and dirty state,
+only supplies the repo.** From git — the working directory on Code, the
+zip's `.git` in chat — read the remote URL (must match the anchor, modulo a
+conventional trailing `.git`), HEAD hash, branch, and dirty state,
 and **state them as a briefing**: what the last commit is, what the log says
 happened since the previous session, what the living documents say is open.
-**The uploaded zip is the attestation of current state.** Never ask the user
+In chat the match is against the pointer's copy of the anchor — identity
+**verified**; on Code the anchor and the remote come from the same working
+directory, so the match is a consistency check.
+**In chat, the uploaded zip is the attestation of current state**; on Code
+the state is read, not attested. Never ask the user
 to confirm a hash, recall whether something was committed or pushed, or vouch
 for currency from memory — the check exists to relieve memory, not to tax it,
 and the repo can be asked directly. If repo state matters mid-session, **ask
@@ -120,20 +165,29 @@ state, visibility, or existence — a private repo returns the same absence as a
 nonexistent one, and the probe manufactures ambiguity a question dissolves.
 Facts only the user holds — visibility, publication intent, licensing — are
 **asked for, never probed**. The URL is a comparison string for the identity
-check, not an endpoint.
+check, not an endpoint. On Code, comparing against the remote with git
+itself is not a probe; whether it runs is the autonomy regime's to say
+(axis 7).
 
 ## 3. Delivery — settles at birth
 
-**Kit asserts.** Every change ships as **one overlay zip at repo paths**, even
-for a single file, so placement is never ambiguous — not loose files, not inline
-code only. Only changed files; never `.git/`, data, exports, checkpoints, or
-build artifacts. The archive listing is shown before sending. **An overlay
-cannot express a deletion**; file deletions are named explicitly, in the
-delivery and in the commit description. Every change carries a
-copy/paste-ready commit **Summary** (imperative, ≤72 characters) and
-**Description** (the *why*, what was deliberately left alone, the evidence
-tier), provided proactively, one per logical commit. The user commits via GitHub
-Desktop.
+**Kit asserts.** Delivery follows the surface. On every surface, every change
+carries a commit **Summary** (imperative, ≤72 characters) and **Description**
+(the *why*, what was deliberately left alone, the evidence tier), provided
+proactively, one per logical commit — and the user decides what is committed
+and pushed.
+
+- **Local Code:** edits are made in place and the diff is the delivery. The
+  assistant shows `git status` and the diff summary, proposes the commit, and
+  commits only on the user's approval. Pushing is the user's.
+- **Cloud Code:** the work leaves as a branch pushed to the remote; merging
+  it is the user's.
+- **Chat:** every change ships as **one overlay zip at repo paths**, even for
+  a single file, so placement is never ambiguous — not loose files, not
+  inline code only. Only changed files; never `.git/`, data, exports,
+  checkpoints, or build artifacts. The archive listing is shown before
+  sending. **An overlay cannot express a deletion**; file deletions are
+  named explicitly, in the delivery and in the commit description.
 
 **Every overlay states the base commit it was built against**, and extraction
 is valid only onto that HEAD. The pre-ship checks — the "no deletions" claim
@@ -150,7 +204,7 @@ too. Observed once: a reply to an external review travelled as a dirty tree,
 and the reviewer correctly graded it untrustworthy by this rule's own logic.
 
 **Project answers.** Nothing structural. Only local detail — repo host, branch
-conventions, whether CI runs the pre-ship checks.
+conventions, the user's commit tool, whether CI runs the pre-ship checks.
 
 ## 4. Conduct — settles at birth
 
@@ -183,24 +237,30 @@ conventions, whether CI runs the pre-ship checks.
 
 ## 5. Runtime — settles at birth
 
-**Kit asserts.** The relationship between the assistant's sandbox and the
+**Kit asserts.** The relationship between where the assistant executes and the
 project's target runtime is declared explicitly, because the reachable evidence
 tiers follow from it. Tiers: **verified / ported-and-checked / structurally
-checked / derived / asserted / assumed**. Never claim a run that did not happen;
-never invent output. Algorithmic changes require invariant checks before and
-after, regardless of regime.
+checked / derived / attested / asserted / assumed**. Never claim a run that did
+not happen; never invent output. Algorithmic changes require invariant checks
+before and after, regardless of regime.
 
 **Project answers.** Which regime:
 
-- *Default* — **the sandbox cannot execute the target runtime.** Algorithmic
+- *Default* — **the assistant cannot execute the target runtime.** Algorithmic
   changes are validated by numerical port with invariant checks before and
   after; other edits by structural checks and reasoning. Target-runtime claims
   cannot reach verified.
-- *Inversion* — **the sandbox is the target runtime.** Claims can reach verified
-  with output shown. Residual honesty rules stand at full strength.
+- *Inversion* — **the assistant executes on the target runtime.** Claims can
+  reach verified with output shown. Residual honesty rules stand at full
+  strength.
 
-Overriding the default is a `DECISIONS.md` entry (worked example:
-affective-dynamics D-0012).
+**The default follows the surface.** In chat and in cloud Code the assistant
+executes in a sandbox that is not the user's machine, and the default regime
+applies. In local Code it executes on the user's machine; where that machine
+is the target runtime, inversion is the default. A project that uses more
+than one surface states the regime for each. Overriding the default for a
+surface is a `DECISIONS.md` entry (worked example: affective-dynamics
+D-0012).
 
 ## 6. Verification — settles early
 
@@ -220,7 +280,18 @@ every line intentional; invariants before and after; a test suite; CI.
 time they are **hit**, not the first time they are anticipated — including the
 workaround, written as a runnable instruction for the next session.
 
-**Project answers.** Platform, toolchain, available and explicitly unavailable
+**On Code, the autonomy regime is an environment fact:** what the assistant
+may do without asking — edit, run, commit, push, delete, reach the network.
+Some regime is always in force; if the project writes nothing, the tool's
+defaults are. So the regime in force is recorded at birth with a
+disposition — settled, honestly provisional, or open and running on the
+tool's defaults, said out loud — and is tightened or loosened afterwards by
+the two annealing triggers, like any other constraint. Permissions granted
+at a prompt accumulate in a local settings file outside the commit history;
+the periodic review reads it.
+
+**Project answers.** The surfaces in use and, on Code, the autonomy regime.
+Platform, toolchain, available and explicitly unavailable
 libraries, forbidden constructs, required idioms, byte conventions (encoding,
 line endings — which may be uniform or per-file load-bearing), canonical units,
 concurrency model, and the resource envelope, including **the wall the project
@@ -294,8 +365,14 @@ test against the uncertainty classes rather than a bare threshold.
 Answers the kit supplies so a project need not derive them, each overridable by
 a `DECISIONS.md` entry naming the rejected alternative:
 
-- **The sandbox cannot execute the target runtime.** (Overridden by
-  affective-dynamics D-0012 — inversion regime.)
+- **The assistant cannot execute the target runtime** — in chat and cloud
+  Code. (Overridden by affective-dynamics D-0012 — inversion regime.) In
+  local Code, inversion where the user's machine is the target.
+- **On local Code: reads and edits inside the repo are free; a commit asks;
+  pushes, rewrites of published history, branch deletion, and anything
+  outside the repo are denied.** Written into `.claude/settings.json` at
+  birth, with the rule syntax read from the current documentation rather
+  than from memory.
 - **Generated artifacts are not committed; regenerate rather than edit.**
   (Overridable: committed outputs as deliberate regression baselines, where the
   diff *is* the test.)

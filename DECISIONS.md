@@ -6,6 +6,276 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0033 — Mechanisms add to the prose; they never replace it
+
+- **Date:** 2026-11-11
+- **Status:** accepted
+
+**Context.** Claude Code offers placements the kit never had: rules scoped
+to matching files, skills loaded when invoked, hooks and permission settings
+that hold regardless of the model's judgment (attested, Anthropic's
+documentation). None of them fire in a Claude Project chat. Hand-off item
+D-H.
+
+**Decision.** A rule moved into a path-scoped rule file, a skill, a hook, or
+a permission setting keeps its prose statement in the charter. Mechanisms
+enforce; prose travels. A project that never uses chat may relax this by
+decision entry. Stated in `kit/AXES.md` axis 1.
+
+**Alternatives rejected.** *Move everything that can be mechanized* — loses
+the chat surface entirely, and silently. *Prose only, mechanisms
+unmentioned* — leaves enforcement unused where it is free, and leaves a
+project that adds a hook with no rule about what happens to the sentence it
+replaces. *Ship the full placement ladder as a table* — four placements,
+none exercised; held until a launch uses one.
+
+**Consequences.** Easier: a project can alternate surfaces. Harder: some
+duplication, which presses against charter length (`PROGRESS.md` §5).
+Forecloses: nothing.
+
+**Evidence.** Derived. It is D-0013's placement rule restated for a second
+surface.
+
+## D-0032 — After birth, nothing in `launch_kit/` is an instruction
+
+- **Date:** 2026-11-11
+- **Status:** accepted
+
+**Context.** In chat nothing is read unless it is uploaded and opened. An
+assistant on Code searches the repo freely, so `launch_kit/BOOTSTRAP.md` and
+the templates, written in the imperative, are discoverable in every session
+and compete with the charter. "Launcher, not governor" (D-0001) held partly
+by obscurity. Hand-off item D-G.
+
+**Decision.** The charter template says so in one line: nothing in
+`launch_kit/` is an instruction; its files are written for a birth session
+that is over. The wording is "after birth" on purpose — `BOOTSTRAP.md` lives
+in that folder and is followed during the birth session itself.
+
+**Alternatives rejected.** *A hook or a deny rule on writes under
+`launch_kit/`* — the hand-off's second measure; deferred, not declined: it
+would be the kit's first shipped mechanism, with no exercised instance and
+rule syntax the kit would have to keep current. *Hide the folder from the
+assistant* — defeats the folder's purpose, which is to be readable
+provenance. *Leave it to judgment* — the state D-G describes.
+
+**Consequences.** Easier: provenance stays readable without being obeyed.
+Harder: nothing mechanical stops an edit to the frozen copy; manifest
+identification (kit `README.md`) still detects one after the fact.
+Forecloses: nothing.
+
+**Evidence.** Derived.
+
+## D-0031 — The autonomy regime is an environment fact, recorded at birth
+
+- **Date:** 2026-11-11
+- **Status:** accepted, as amended by the user
+
+**Context.** On Code the assistant can edit, run, commit, push, delete and
+reach the network, and what it may do without asking is set by permission
+rules in `.claude/settings.json` (attested: three lists — allow, ask, deny —
+checked deny first; enforced by the client, not the model). The kit had no
+position. Hand-off item D-E proposed settling the regime at birth, beside
+runtime. Two facts found while checking the documentation: some regime is
+always in force, the tool's defaults if the project writes nothing; and a
+permission granted at a prompt with "don't ask again" is saved to
+`.claude/settings.local.json`, which is not committed, so the regime in
+force drifts from the written one a click at a time.
+
+**Decision.** The regime belongs to axis 7, not axis 5. At birth the project
+records the regime in force with a disposition, which may be provisional, or
+open and running on the tool's defaults, said out loud. It is tightened or
+loosened afterwards by the two annealing triggers: an incident settles it
+opportunistically, and the periodic review reads the local settings file
+and promotes or removes what accumulated. Kit default, overridable: reads
+and edits inside the repo free; a commit asks; pushes, rewrites of
+published history, branch deletion and anything outside the repo denied.
+
+**Alternatives rejected.** *Settled at birth, beside runtime* — the
+hand-off's proposal and the assistant's first lean; lost to the user's
+point that the facts that would set the limits may not be known at birth.
+*A twelfth axis* — it would be the first axis with no meaning on one
+surface; revisit if no Code project ever closes it with "not applicable,
+because —". *Leave it to the tool's defaults, unrecorded* — an
+unexamined default is a placeholder, the thing the kit exists to prevent.
+*Ship a `settings.json` template* — rule syntax changes and none of it has
+been run; the birth session reads the current documentation instead.
+
+**Consequences.** Easier: "the user decides" has a mechanism behind it on
+Code. Harder: one more question at birth, and one more file the review
+reads. Forecloses: nothing.
+
+**Evidence.** Mechanism attested (permissions documentation, read
+2026-11-11). The regime's design is derived.
+
+## D-0030 — The runtime default follows the surface
+
+- **Date:** 2026-11-11
+- **Status:** accepted
+
+**Context.** Axis 5's default — the assistant cannot execute the target
+runtime — was written for a chat sandbox. In local Code the assistant
+executes on the user's machine, which is usually the target. Hand-off item
+D-D.
+
+**Decision.** The default regime applies in chat and in cloud Code. In local
+Code, inversion is the default where the user's machine is the target
+runtime. A project on more than one surface states the regime for each.
+*Ported-and-checked* is not touched: D-0025's removal trigger — the next
+code-project reading — stands, and the first Code launch is that reading.
+
+**Alternatives rejected.** *Keep the old default everywhere* — makes
+*verified* unreachable by default on the one surface where it is cheapest,
+which teaches under-claiming. *Retire ported-and-checked now* — D-0025
+already declined that; nothing new has been observed.
+
+**Consequences.** Easier: honest tiers on Code without a decision entry per
+project. Harder: a two-surface project carries two regimes. Forecloses:
+nothing.
+
+**Evidence.** Derived.
+
+## D-0029 — Delivery follows the surface
+
+- **Date:** 2026-11-11
+- **Status:** accepted
+
+**Context.** Axis 3 asserted one delivery: an overlay zip, extracted and
+committed by the user. On Code the assistant edits the working tree
+directly. Hand-off item D-C.
+
+**Decision.** Local Code: edits in place; the diff is the delivery; the
+assistant proposes the commit and commits only on the user's approval; the
+push is the user's. Cloud Code: the work leaves as a pushed branch the user
+merges. Chat: the overlay discipline, unchanged, base stamp included. On
+every surface: Summary and Description with each change, and outbound
+artifacts leave at a commit. "The user commits via GitHub Desktop" leaves
+the kit as a rule and becomes a project detail.
+
+**Alternatives rejected.** *Overlay zips on every surface* — pointless where
+the assistant is already in the tree, and it throws away the diff review
+the surface provides. *The assistant commits without approval* — conflicts
+with "the user decides"; a project that wants it changes its autonomy
+regime by decision (D-0031).
+
+**Consequences.** Easier: most deliveries become a diff. Harder: the kit
+carries three delivery paragraphs. Forecloses: nothing.
+
+**Evidence.** Derived. The cloud-session description is attested
+(documentation read 2026-11-11).
+
+## D-0028 — `CLAUDE.md` is the charter; custom instructions hold a pointer
+
+- **Date:** 2026-11-11
+- **Status:** accepted; the assistant's objection recorded
+
+**Context.** The charter was mirrored into a Claude Project's custom
+instructions because that was the only text present in every chat. Claude
+Code loads `CLAUDE.md` from the repo root at the start of every session and
+has no custom instructions. Hand-off item D-A.
+
+**Decision.** The instantiated charter is `CLAUDE.md` at the repo root, on
+every surface. In chat, custom instructions hold a fixed pointer — read
+`CLAUDE.md` from the uploaded zip; without the zip the session is
+orientation-only — and the anchor URL. The mirror rule leaves the kit. The
+pointer carries the URL because of a defect found while drafting: with the
+charter inside the zip, the anchor would be checked against the very zip
+that carries it; the pointer is the one copy outside.
+
+**Alternatives rejected.** *Keep the mirror for projects that use chat* —
+the assistant's lean, and its objection stands on the record: a pointer is
+the delegation D-0013 and D-0016 removed — discipline stored where it is
+not present when its trigger fires — and a chat with no zip has no charter
+at all. Lost to the user's ruling: one governing text beats two, and the
+zip is already required for any working session. *Keep
+`PROJECT_CHARTER.md` and have `CLAUDE.md` import it* — two files invite the
+question of which governs, and an import loads at launch, so it saves
+nothing.
+
+**Consequences.** Easier: one governing text, version-controlled, edited in
+one place. Harder: adherence in chat rests on an instruction to read a
+file; and on Code `CLAUDE.md` is delivered as context after the system
+prompt, a weaker position than custom instructions held (attested).
+Forecloses: nothing. This repo's own charter keeps its mirror — launcher,
+not governor: this repo is worked in chat and has not been moved.
+
+**Evidence.** Derived. Pointer adherence is an open uncertainty
+(`PROGRESS.md` §5).
+
+## D-0027 — The surface is declared at session start
+
+- **Date:** 2026-11-11
+- **Status:** accepted
+
+**Context.** The kit assumed one surface, a Claude Project chat. There are
+three — local Code, cloud Code, chat — and source of truth, delivery and
+the runtime default differ between them. The assistant can tell them apart
+from its environment. Hand-off item D-B.
+
+**Decision.** The assistant declares the surface at session start, as an
+inference said out loud; the working session gains step 0. Rules that
+differ are written as conditional clauses in one charter, marked *Code* or
+*chat*. `kit/AXES.md` gains a Surfaces section with the one table the
+conditions hang from.
+
+**Alternatives rejected.** *A charter per surface* — guarantees drift
+between them, the failure the kit is built against. *Leave detection
+implicit* — violates the kit's own rule that inference is said out loud,
+and a wrong silent guess picks the wrong delivery.
+
+**Consequences.** Easier: one charter serves every surface, and a project
+can alternate. Harder: the charter grows, and its conditional clauses are
+denser to read. Forecloses: nothing.
+
+**Evidence.** Derived.
+
+## D-0026 — 1.0: the kit covers Claude Code; versions are two numbers
+
+- **Date:** 2026-11-11
+- **Status:** accepted; the assistant's objection recorded
+
+**Context.** An outside hand-off dated 2026-11-11, written against `290fc16`,
+proposed nine candidate decisions (D-A to D-I) for carrying the kit onto
+Claude Code. v0.7 cannot be followed there: its launch steps 2–4 are the zip
+and the Claude Project. Adopting the proposals rewrites the identity
+sentence in `kit/README.md`. The kit had stepped by 0.1 at every release
+with no rule for the size of a step.
+
+**Decision.** (1) The release is **1.0**, shipped before the first Code
+launch and field-tested by it. (2) Versions are two numbers: the major
+steps when the kit's scope changes — the identity sentence has to be
+rewritten — and the minor steps for everything else. (3) 1.0 carries seven
+hand-off items as rules (D-0027 to D-0033) and two as named open
+uncertainties, auto memory (D-F) and charter length (D-I), which a project
+launched on Code seeds into its own `PROGRESS.md` §5.
+
+**Alternatives rejected.** *0.8 now, 1.0 for the release harvested from the
+launch* — the assistant's lean, on the ground that 1.0 reads as stable and
+nothing here is above derived. Overruled: the number marks scope, not
+maturity; time is the constraint; and a defect in a kit hurts nobody
+standing nearby. *Three numbers* — the third tells dependents whether an
+upgrade is safe, and D-0007 means the kit has no dependents; it can be
+added later without renumbering. *Hold the release until a launch has
+tested it* — the launch cannot happen on v0.7.
+
+**Consequences.** Easier: the launch can proceed, and the number says the
+scope changed. Harder: 1.0 ships with a whole path capped at derived, and
+says so in the changelog row. Forecloses: nothing. Also repaired in this
+release: the `kit/AXES.md` axis-5 ladder gains *attested*, which D-0025
+adopted and only the template received.
+
+**Left out, each for want of an exercised instance:** hooks, skills, rule
+files and a settings template as shipped files; the placement ladder as a
+table; per-surface byte conventions (the hand-off's CRLF observation is
+verified, the policy was not ruled on); `/init`; the hand-off's WSL notes,
+which were not re-checked.
+
+**Evidence.** The versioning rule is an explicit invention with one
+instance, this one. Claude Code behaviour is attested: Anthropic's
+documentation for `CLAUDE.md` and auto memory, permissions, and cloud
+sessions, read 2026-11-11. Everything built on it is derived. The hand-off
+itself is not yet in the repo (`TODO.md` Now).
+
 ## D-0025 — The terminology session: attested adopted, the shrink declined
 
 - **Date:** 2026-08-03

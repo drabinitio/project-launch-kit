@@ -208,8 +208,11 @@ probed, and not inferred from this line.
 
 **Versioning:** the kit versions as one set — the axis list, the charter
 template (its Annealing section included), the bootstrap procedure, and the
-templates move together, FUNNEL-style, with a changelog table in `README.md`. A version is
-stamped into each instantiated charter as provenance only.
+templates move together, FUNNEL-style, with a changelog table in `README.md`.
+Versions are two numbers: the major steps when the kit's scope changes — the
+identity sentence in `kit/README.md` has to be rewritten — and the minor
+steps for everything else (D-0026). A version is stamped into each
+instantiated charter as provenance only.
 
 ## Where the truth lives
 

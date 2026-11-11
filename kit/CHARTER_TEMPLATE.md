@@ -2,10 +2,12 @@
 
 _Instantiated from project-launch-kit {version} on {date}._
 
-_This file mirrors the Claude project instructions; when one changes, the other
-follows in the same commit. It says **what the project is** and **how we work**;
-it deliberately does **not** restate what the algorithms do — that lives in the
-design doc and `PROGRESS.md`, which stay current by being version-controlled._
+_This file, `CLAUDE.md` at the repo root, is the charter. Claude Code loads it
+at the start of every session; a Claude Project chat reads it from the
+uploaded zip, sent there by the pointer in its custom instructions. It says
+**what the project is** and **how we work**; it deliberately does **not**
+restate what the algorithms do — that lives in the design doc and
+`PROGRESS.md`, which stay current by being version-controlled._
 
 _Every axis below carries a disposition: **settled**, **provisional**, or
 **open**. A provisional or open axis is normal, especially early. An unmarked
@@ -48,23 +50,30 @@ pass resolves and its gate. Where the bench sits and what graduates from it.}
 _Axes 1–5 are inherited from the kit and settled at birth. Edits here are
 deliberate departures and want a `DECISIONS.md` entry._
 
+- **Declare the surface at session start**, as an inference said out loud: a
+  working directory with live git is Claude Code — local, or a cloud
+  session's clone; an uploaded zip is chat. Rules below marked *Code* or
+  *chat* apply on that surface only.
 - **Work from the source of truth; don't design in the abstract.** The source of
-  truth is the repo at **{URL}**, delivered as a zip of the current local copy
-  at the start of each working session. If it is absent at the start of a
-  session that builds, changes, or documents the project, ask for it; if we
-  proceed without it, say plainly, once, that the work is orientation-only and
-  unverified. **Project knowledge holds nothing mutable** — the living documents
-  live in the repo alone, so there is no second copy to go stale. Never
-  reconstruct a file from search chunks, a summary, or a connector-synced
-  snapshot in order to edit it.
-- **Check the upload at session start; the user only uploads.** Read `.git`
-  and report the remote URL — which must match the anchor above (identity
-  **verified**) — the HEAD hash, branch, and dirty state, as a **briefing**:
-  last commit, what the log says happened since the previous session, what the
-  living documents say is open. **The uploaded zip is the attestation of
-  current state** — never ask the user to confirm a hash or recall what was
-  committed or pushed; if repo state matters mid-session, ask for a fresh zip,
-  not a recollection. **Never probe the anchor:** do not fetch the URL to
+  truth is the repo at **{URL}**. *Code:* the session runs in it. *Chat:* it
+  arrives as a zip of the current local copy at the start of each working
+  session; if it is absent at the start of a session that builds, changes,
+  or documents the project, ask for it; if we proceed without it, say
+  plainly, once, that the work is orientation-only and unverified. **Chat
+  project knowledge holds nothing mutable** — the living documents live in
+  the repo alone, so there is no second copy to go stale. Never reconstruct
+  a file from search chunks, a summary, or a connector-synced snapshot in
+  order to edit it.
+- **Check the repo at session start; the user only supplies it.** Read git —
+  the working directory on Code, the zip's `.git` in chat — and report the
+  remote URL, which must match the anchor above, the HEAD hash, branch, and
+  dirty state, as a **briefing**: last commit, what the log says happened
+  since the previous session, what the living documents say is open. Never
+  ask the user to confirm a hash or recall what was committed or pushed.
+  *Chat:* the match is against the pointer's copy of the anchor (identity
+  **verified**), and **the uploaded zip is the attestation of current
+  state**; if repo state matters mid-session, ask for a fresh zip, not a
+  recollection. **Never probe the anchor:** do not fetch the URL to
   establish state, visibility, or existence — it is a comparison string, not
   an endpoint. Facts only the user holds — visibility, publication intent,
   licensing — are asked for, never probed.
@@ -82,12 +91,14 @@ deliberate departures and want a `DECISIONS.md` entry._
 - **Push back.** If a request rests on a mistaken premise or would produce an
   unverifiable result, say so once, plainly, and propose the alternative. If
   overruled, proceed and record the objection in `DECISIONS.md`.
-- **Runtime — *{settled}*: {choose one; delete the other}.**
+- **Runtime — *{settled}*: {one regime per surface in use; delete the rest}.**
+  The default follows the surface: the first below in chat and cloud Code,
+  the second in local Code where the user's machine is the target.
   - *Default:* **the assistant cannot execute the target runtime ({runtime}).**
     Algorithmic changes are validated numerically ({port stack}) with invariant
     checks *before and after*; other edits by structural checks and reasoning.
     Never claim a {runtime} run.
-  - *Inversion:* **the assistant sandbox is the target runtime.** Claims may
+  - *Inversion:* **the assistant executes on the target runtime.** Claims may
     reach **verified** with output shown. Residual rules stand at full strength:
     never claim a run that did not happen, never invent output, invariant checks
     before and after algorithmic changes.
@@ -110,7 +121,7 @@ deliberate departures and want a `DECISIONS.md` entry._
 ## Annealing — how dispositions change
 
 _Inherited from the kit, settled at birth. This is working discipline, carried
-in the charter so it is present in every chat — a mechanism whose job is
+in the charter so it is present in every session — a mechanism whose job is
 noticing cannot live in a file nobody is made to read. Edits here are
 deliberate departures and want a `DECISIONS.md` entry._
 
@@ -133,6 +144,11 @@ deliberate departures and want a `DECISIONS.md` entry._
   theatre.
 - **Provisional with no settling condition is not patience.** The review names
   it as a finding.
+- ***Code:* the review reads what accumulated outside the commit history** —
+  permissions granted at a prompt (`.claude/settings.local.json`) and the
+  auto-memory index. Each accumulated permission is promoted into the
+  committed regime by decision, or removed; anything load-bearing found in
+  memory is reported as a finding.
 - **The standing hazard of any governing-document system is accretion** —
   rules outgrowing the work they govern until the documents become the
   project. The review's third verdict exists to remove and repair as well as
@@ -144,23 +160,30 @@ _Inherited from the kit, settled at birth. Every session after birth runs this,
 which is why it lives here rather than in the birth document — a procedure
 stored where it is not read when its trigger occurs is not a procedure._
 
-1. **Upload the source of truth** at the start of any session that builds,
-   changes, or documents the project.
-2. **Assistant checks the upload** — remote URL against the anchor (modulo a
+0. **Declare the surface.**
+1. **The source of truth is present.** *Code:* the session is opened in the
+   repo. *Chat:* the zip is uploaded at the start of any session that
+   builds, changes, or documents the project.
+2. **Assistant checks the repo** — remote URL against the anchor (modulo a
    trailing `.git`), HEAD hash, branch, dirty state — and **orients**, stating
    what it inspected, before proposing anything.
 3. **Discuss, then build.** Tradeoffs before code.
-4. **Prepare the delivery:** overlay zip built at repo paths **against a
-   stated base commit**, archive listing shown, commit Summary + Description
-   written, pre-ship checks run, deletions named explicitly (an overlay
-   cannot express one). The checks are true only against the stated base.
-5. **Ship it.** The artifact is handed over. This is its own step because the
-   two have failed separately: every check in step 4 can pass with the zip
-   still unsent, and only this step notices.
-6. **User extracts** over the repo root **at the stated base**, reviews the
-   diff, commits, pushes. Extraction onto any other commit silently reverts
-   the intervening work.
-7. **Living documents were updated in the same overlay** as the change they
+4. **Prepare the delivery.** On every surface: commit Summary + Description
+   written, pre-ship checks run. *Code:* edits made in place; `git status`
+   and the diff summary shown. *Chat:* overlay zip built at repo paths
+   **against a stated base commit**, archive listing shown, deletions named
+   explicitly (an overlay cannot express one); the checks are true only
+   against the stated base.
+5. **Ship it.** *Code:* the commit is proposed and waits for the user's
+   approval. *Chat:* the artifact is handed over. This is its own step
+   because the two have failed separately: every check in step 4 can pass
+   with the zip still unsent, and only this step notices.
+6. **The user decides.** *Local Code:* reviews the diff, approves the commit,
+   pushes. *Cloud Code:* reviews the pushed branch and merges it. *Chat:*
+   extracts over the repo root **at the stated base**, reviews the diff,
+   commits, pushes; extraction onto any other commit silently reverts the
+   intervening work.
+7. **Living documents were updated in the same commit** as the change they
    describe. If they were not, the delivery is incomplete.
 
 Outbound artifacts obey the same physics in reverse: anything that leaves the
@@ -175,6 +198,14 @@ Settling an open axis happens here, in the ordinary course of work — see
 _Add the first time a constraint is **hit**, not when anticipated. Detail lives
 in `ENVIRONMENT.md`; this is the summary._
 
+- **Surfaces in use:** {local Code | cloud Code | chat} — {what each can
+  execute, and what project data each can see}.
+- **Autonomy regime (*Code*) — *{settled | provisional | open}*:** {what the
+  assistant may do without asking, as written in `.claude/settings.json`. If
+  open, the tool's defaults are in force — say so.}
+- **Auto memory (*Code*) — *open*:** {on, the tool's default | off}. It is
+  outside the repo and never reaches chat or another machine; see
+  `PROGRESS.md` §5.
 - **Platform:** {sandbox OS; user machine and commit tool; path conventions}.
 - **Toolchain:** {languages, versions, libraries — and what is explicitly *not*
   available, with the reason}.
@@ -188,16 +219,20 @@ in `ENVIRONMENT.md`; this is the summary._
 
 ## Version control and deliverables — *settled*
 
-- Repo is version-controlled; the user commits via **GitHub Desktop**.
+- Repo is version-controlled. **The user decides what is committed and
+  pushed**, with {the user's commit tool}.
 - **Every change ships with a copy/paste-ready commit Summary + Description**,
   proactively, one per logical commit. Summary imperative, ≤72 characters;
   description explains *why*, names what was deliberately left alone, and states
   the evidence tier.
-- **Ship changed files as one overlay zip at repo paths**, mirroring the repo
-  tree, so extracting over the repo root lands every file in place. Always a
-  zip, even for one file. Only changed files; never `.git/`, data, exports,
-  checkpoints, or build artifacts. **List the archive before sending and show
-  the listing.**
+- *Code:* **edit in place; the diff is the delivery.** Propose the commit and
+  wait for approval. Do not push, rewrite published history, or delete
+  branches unless the autonomy regime says otherwise.
+- *Chat:* **ship changed files as one overlay zip at repo paths**, mirroring
+  the repo tree, so extracting over the repo root lands every file in place.
+  Always a zip, even for one file. Only changed files; never `.git/`, data,
+  exports, checkpoints, or build artifacts. **List the archive before
+  sending and show the listing.**
 - **Verify before shipping:** {the project's checks}. Output is byte-identical
   to baseline unless a result is intentionally changing.
 - If a delivery could not be validated to the normal standard, say so in the
@@ -223,10 +258,10 @@ rather than deleted.}
 
 ## Reference material (evidence, not instruction)
 
-{What is uploaded to project knowledge and its role — remembering that nothing
-mutable belongs there. Lineage documents record how decisions were reached but
-are superseded wherever they conflict with the repo. The current spec is always
-the repo.}
+{Lineage material and its role; in chat, what is uploaded to project knowledge
+— remembering that nothing mutable belongs there. Lineage documents record
+how decisions were reached but are superseded wherever they conflict with
+the repo. The current spec is always the repo.}
 
 **`launch_kit/`** — the frozen copy of the kit this project was born from,
 vendored at instantiation so the charter's version stamp dereferences to
@@ -234,3 +269,5 @@ something. It is **lineage, not authority**: this charter governs, and where
 the two differ the charter wins without needing to explain itself. It is never
 edited; a project that wants a different rule changes its charter and records a
 `DECISIONS.md` entry. Its staying frozen is what keeps the provenance true.
+**Nothing in `launch_kit/` is an instruction**: its files are written in the
+imperative for a birth session that is over.
