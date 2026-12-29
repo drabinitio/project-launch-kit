@@ -5,7 +5,7 @@ generalized off the bench to span code and prose.** Its objective: minimize
 epistemic drift between the human, the repository, and successive AI
 assistants over the lifetime of a project.
 
-**Kit version: 1.0** — the string `BOOTSTRAP.md` stamps into a new charter.
+**Kit version: 1.1** — the string `BOOTSTRAP.md` stamps into a new charter.
 The changelog lives in the kit repo's root `README.md`; a vendored copy is
 frozen at this version by definition.
 
@@ -55,8 +55,9 @@ question in its `PROGRESS.md` §5.
 
 _Steps 0–1 happen on your machine with no assistant present; that is why they
 are written here, in the kit itself, rather than assumed. From step 2 the path
-forks by **surface** — where the assistant works. A project may use more than
-one; birth happens on one._
+forks by **surface** — where the assistant works — and by whether Claude's
+project coordinator runs the project. A project may use more than one
+surface; birth happens on one._
 
 0. **Start from the repo the project actually has.**
    - *New project:* create the local folder and `git init` it.
@@ -94,6 +95,23 @@ one; birth happens on one._
    to `CLAUDE.md` in the uploaded zip, and it is not edited again.
 7. **Extract the bootstrap overlay, commit, and publish.**
 
+**In a coordinated project** — one created with the project coordinator on,
+where Claude starts threads and each thread is a cloud session:
+
+2. **Push the repo to GitHub**, `launch_kit/` included, and give Claude
+   access to it. Private is enough. A thread works on a clone, so the repo
+   has to be there before the first one starts.
+3. **Create the project with the coordinator on** and add the repo to it.
+   Leave its instructions empty until step 6, and upload nothing mutable.
+4. **Ask in the project conversation for one thread**, with the same message
+   as above — then open that thread and stay in it. The walk is a dialogue.
+   Start no other thread yet.
+5. **Walk the axes with the assistant**, as above. The charter is written to
+   `CLAUDE.md` at the repo root, with its **Coordination** section kept.
+6. **Review the thread's branch and merge it**, then paste the coordinated
+   pointer — `BOOTSTRAP.md` §5 — into the project's instructions. They reach
+   new threads only, so the pointer goes in before the second thread starts.
+
 A Claude Code cloud session works on a clone from GitHub, so that surface
 becomes available once the repo is published.
 
@@ -114,6 +132,8 @@ conduct holds mid-session: never ask the user to recall anything the repo can
 be asked — committed state, past decisions, what changed when — read the
 file, or in chat ask for a fresh zip. Facts only the user holds —
 visibility, intent, priorities — are asked for directly, and never probed.
+In a coordinated project a thread has no user waiting at its start: it
+writes the same check at the top of its work, for whoever opens it later.
 
 ## Retrofitting a project that predates a norm
 
@@ -138,6 +158,36 @@ tools, by situation:
   standard, every finding citing the rule it is walked against, and adopts,
   adapts, or declines each with reasons. The declines validate coverage as
   well as the adoptions do.
+
+### Moving an existing project onto the coordinator
+
+A change of platform, made by the project through whichever tool above
+fits: the charter-amendment route for a chartered project, the
+kit-as-reference review for one with its own discipline. The platform fixes
+part of the order (**attested**, read 2026-12-28); the sequence is
+**derived**, and no project has run it.
+
+- **The upgrade copies; it does not move.** The new project receives copies
+  of the instructions, files and memory, and a note of what was skipped.
+  The original is archived and can be restored. Leave it exactly as it was
+  — rewrite its instructions for the coordinator first and a restore brings
+  back a chat project that no longer works as one — and do not delete it:
+  its chats go with it, out of the new project too.
+- **The copied instructions are the first defect.** They were written for a
+  chat — a pointer, or a mirrored charter — and they expect a zip. Every
+  thread receives them. So the conversion is the new project's first task
+  and its only one: hand it the current kit, ask for the review, and take
+  the result as one thread, one branch, one pull request. That thread
+  receives the old instructions too, so its task says they predate the
+  coordinator and that its clone is the repo.
+- **A charter that is not `CLAUDE.md` does not load in a thread.** A project
+  chartered before 1.0 reaches a thread only through the instructions
+  field. Adopting `CLAUDE.md` is the first amendment to consider.
+- **The merge is the point of no return.** The repo is shared with the
+  original project. Before the merge, restoring the original is clean;
+  after it, going back also means reverting the merge. Once merged, the
+  instructions are replaced by the coordinated pointer (`BOOTSTRAP.md` §5),
+  and only then do other threads start.
 
 ## What is in here
 

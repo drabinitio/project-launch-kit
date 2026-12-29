@@ -111,14 +111,41 @@ Open questions belong in `PROGRESS.md` §5.
     not followable; friction returns here as defects for 1.1; the three
     new §5 questions each gain a first observation.
   - **Depends on:** nothing.
-  - **Status 2026-12-28:** not run. The user states there has been no Code
-    launch outside the new project coordinator (attested). Read by the
-    assistant as: the first Code launch will be a coordinated one, which
-    1.0 does not cover at five points (journal, 2026-12-28).
+  - **Status 2026-12-28:** not run, and superseded as written. The user
+    states there has been no Code launch outside the new project
+    coordinator, and none from the kit inside it (attested). The first
+    Code launch will be a coordinated one: the item below.
+
+- [ ] **First coordinated launch — the 1.1 field test**
+  - **Where:** a project of the user's choosing; `kit/README.md`
+    coordinated path, then `kit/BOOTSTRAP.md` in the birth thread
+  - **Why:** nothing 1.1 says has been exercised, and it rests on the
+    cloud Code column, which has not been either. This launch is the 1.0
+    field test as well, so friction has up to three causes — coordination,
+    Code, or a greenfield start; record which.
+  - **Validation:** the walk follows the written path without improvising
+    one; the birth journal names each 1.0 and 1.1 rule as followed,
+    adapted, or not followable; friction returns here as defects for 1.2;
+    the coordinated §5 questions each gain a first observation.
+  - **Depends on:** nothing.
 
 ## Next
 
-- [ ] **Draft 1.1 — the kit covers coordinated projects**
+- [ ] **First conversion of a classic project — the coordination field
+      test**
+  - **Where:** one of the user's existing projects, following "Moving an
+    existing project onto the coordinator" in `kit/README.md`. Proposed,
+    not ruled: a kit-stamped project first, so that friction has one
+    likely cause, then a pre-kit one.
+  - **Why:** the user has both kinds of target, and no retrofit tool has
+    yet been used to move a project onto a new surface or platform.
+  - **Validation:** the conversion's journal names each step of the
+    written order as followed, adapted, or not followable, and the result
+    comes back here.
+  - **Depends on:** nothing.
+
+- [x] **Draft 1.1 — the kit covers coordinated projects** — shipped
+      2026-12-28, D-0034 to D-0040, from documentation alone.
   - **Where:** `kit/` as one set, root `README.md` changelog,
     `DECISIONS.md`
   - **Why:** a coordinated project's threads are cloud Code sessions, but
@@ -129,36 +156,6 @@ Open questions belong in `PROGRESS.md` §5.
   - **Validation:** the first coordinated launch or conversion follows the
     written path without improvising one; friction comes back as kit
     defects.
-  - **Depends on:** the user's ruling on scope (proposed: an environment
-    fact in axis 7, no new axis); a design for parallel edits to the
-    living documents; the coordinator documentation re-read at drafting,
-    because it is in beta and changes; `kit/ENVIRONMENT_TEMPLATE.md` read
-    in full.
-
-- [ ] **First conversion of a classic project — the coordination field
-      test**
-  - **Where:** one of the user's existing projects; proposed, not ruled: a
-    kit-stamped one first, so that friction has one likely cause, then a
-    pre-kit one. The tools are the retrofit section of `kit/README.md` —
-    charter amendment for a chartered project, kit-as-reference review
-    for one with its own discipline.
-  - **Why:** the user has both kinds of target, and no retrofit tool has
-    yet been used to move a project onto a new surface.
-  - **Sequence, worked out 2026-12-28 and unexercised (derived):**
-    (1) upgrade, leaving the original project as it was and undeleted;
-    (2) in the new project's conversation, hand over the current `kit/`
-    and ask for the review, reading the upgrade's `UPGRADE-NOTES.md` as
-    evidence of what was skipped; (3) one thread, one branch, one pull
-    request carrying the charter and living-document changes; (4) the
-    user merges, and the instructions field is then brought into line;
-    (5) no other thread starts before that merge. The reasons for (5):
-    instruction changes reach new threads only, and the repo is shared
-    with the original project, so a restore of the original is clean
-    before the merge and afterwards also means reverting it.
-  - **Validation:** the conversion's journal names each step as followed,
-    adapted, or not followable, and the result comes back here.
-  - **Depends on:** 1.1, or a decision to convert on 1.0 and harvest the
-    friction.
 
 - [x] **Draft 1.0 — the kit covers Claude Code surfaces** — shipped
       2026-11-11, D-0026 to D-0033. The hand-off's WSL claims were not

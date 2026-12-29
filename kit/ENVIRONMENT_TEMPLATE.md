@@ -62,3 +62,20 @@ _One block per surface the project uses: local Code, cloud Code, chat._
   periodic review promotes or removes them.
 - **Auto memory:** {on | off}; {location}. Outside the repo; not shared
   between machines or with cloud sessions.
+
+## Coordination
+_Delete this block if the project is not coordinated._
+- **Disposition:** coordinated — settled at birth; the tuning below
+  {provisional until a first batch of threads has been read | settled}.
+- **Threads start:** {on the user's go-ahead — the kit default | …}
+- **At once:** at most {n} threads that change the repo.
+- **Pull requests:** {opened when the user asks | …}
+- **A thread may:** commit and push on its own branch. **The user's:**
+  merging, the default branch, published history, branch deletion, CI.
+- **Where written:** the charter's **Coordination** section. In a cloud
+  thread nothing enforces it: the repo's permission rules are not applied
+  there and its hooks do not run.
+- **Project memory:** {on | off}. Outside the repo, shared across the
+  project, read by every cloud thread at its start. The coordinator saves
+  preferences there unprompted; the periodic review promotes or removes
+  them.

@@ -6,6 +6,285 @@ An entry that omits the rejected alternative is not a record, it is an
 announcement.
 Newest first. Append-only: superseded decisions are marked, not deleted.
 
+## D-0040 — A project moves onto the coordinator in the new project, first
+
+- **Date:** 2026-12-28
+- **Status:** accepted; the order is the user's, over the assistant's first
+  proposal
+
+**Context.** The user has existing projects to convert, kit-stamped and
+not, and proposed handing each the current kit to evaluate itself against.
+An upgrade makes a new project holding copies of the original's
+instructions, files and memory; the original is archived and can be
+restored (attested).
+
+**Decision.** `kit/README.md`'s retrofit section gains the sequence. The
+original is left exactly as it was, and is not deleted. The conversion is
+the new project's first task and its only one, made through the
+charter-amendment route or the kit-as-reference review and landing as one
+thread, one branch, one pull request. A charter that is not `CLAUDE.md`
+does not load in a thread, so adopting it is the first amendment to
+consider. The merge is the point of no return; after it the instructions
+become the coordinated pointer (D-0036) and other threads may start. The
+kit adds no tool: the four retrofit tools are the route, and the project
+adopts on merit (D-0007 stands).
+
+**Alternatives rejected.** *Re-charter the classic project first, then
+upgrade it* — the assistant's proposal; lost to the user's point that a
+restore would then bring back a project that no longer works as a chat.
+*A walk of the changelog from the project's stamped version* — the
+alternative D-0007 rejected. *Say nothing until a conversion has run* — the
+assistant's later lean; the conversions are the user's next work, and
+without a written order each would be improvised.
+
+**Consequences.** Easier: both kinds of target have a written order.
+Harder: the sequence is unexercised, and the platform it describes is in
+beta. Forecloses: nothing.
+
+**Evidence.** Platform behaviour attested (documentation read 2026-12-28;
+the help article, source of the do-not-delete point, read only through a
+summarising fetch). The sequence is derived. The user's figure of 30 days'
+retention for the original was not found in either page and is not in the
+kit.
+
+## D-0039 — Each branch carries its own records; the later branch reconciles
+
+- **Date:** 2026-12-28
+- **Status:** accepted
+
+**Context.** Living documents are updated in the same commit as the change.
+In a coordinated project several threads work at once, each on its own
+branch (attested), and each adds a journal entry at the head of
+`PROGRESS.md` §6 and may add a decision at the head of `DECISIONS.md` under
+the next number. Two such branches conflict at merge, or take one number
+for two decisions. The kit had no rule.
+
+**Decision.** A thread writes its records in its own branch, as any session
+does. The branch that merges later merges the default branch into itself,
+keeps both sets of entries, and renumbers its own decisions after those
+already merged. Its diff against the default branch then deletes nothing
+another thread wrote; that is checked and shown before the user is asked to
+merge. A decision's number is final when its branch merges.
+
+**Alternatives rejected.** *Threads leave the living documents alone and a
+later step writes them* — breaks the same-commit rule and puts the record
+behind the work, the drift this kit exists against. *One file per thread,
+assembled later* — the usual tool for this collision, and probably the
+right one if collisions prove frequent; it changes the four-document
+structure on no evidence yet. *One writing thread at a time, as a kit
+rule* — a project may choose it in its regime (D-0037); as a rule it
+removes the reason to coordinate. *The user resolves the conflict at
+merge* — the user only supplies the repo.
+
+**Consequences.** Easier: the same-commit rule holds in every branch.
+Harder: a reconciliation made by the assistant can drop the other side's
+entry, the overlay-on-a-moved-base failure in a new form, and the deletion
+check is the only guard; commit messages on a branch may cite a number
+that later changed. Forecloses: nothing.
+
+**Evidence.** An explicit invention with no instance. The failure it guards
+against was observed once, 2026-08-02, in its overlay form.
+
+## D-0038 — Project memory holds no rules
+
+- **Date:** 2026-12-28
+- **Status:** accepted
+
+**Context.** Project memory is a set of files the assistant writes, on
+request or unprompted, shared across a coordinated project; every cloud
+thread reads its index at start (attested). The documentation offers it as
+the place for corrections and decisions. It is not auto memory, which
+stays on one machine, and the 1.0 template's auto-memory line does not
+describe it.
+
+**Decision.** A rule that must bind later threads is committed to the
+charter; a decision, a constraint hit or a settled term goes to its living
+document in the thread's branch. Project memory may hold the assistant's
+notes. The periodic review reads it and reports anything load-bearing as a
+finding. Whether it stays on at all is open, with auto memory. Files added
+to a coordinated project are copies, and hold nothing mutable either.
+
+**Alternatives rejected.** *Use it as documented* — it is read by every
+thread and changes without a commit, which makes it a second charter
+nobody reviews: D-0012's object in a stronger form. *Switch memory off* —
+the only switch the documentation names is the account's (attested), so
+the kit cannot ask it of one project. *Leave it to the review alone, as 1.0 does
+for auto memory* — auto memory reaches one machine; this reaches every
+thread.
+
+**Consequences.** Easier: one governing text. Harder: a correction goes
+into a commit where the platform offers a quicker place; the coordinator
+saves preferences to memory regardless, so the review has more to read.
+Forecloses: nothing.
+
+**Evidence.** Derived.
+
+## D-0037 — Coordination is an environment fact; a thread's autonomy is prose
+
+- **Date:** 2026-12-28
+- **Status:** accepted
+
+**Context.** The user tells the coordinator how many threads to run,
+whether to propose them first, and when to open pull requests; these are
+instructions it keeps to, not enforced settings, and it saves them to
+project memory unprompted (attested). D-0031 writes the autonomy regime
+into `.claude/settings.json`; a project's cloud threads do not apply that
+file's permission rules or run its hooks, and run in auto mode where it is
+available (attested).
+
+**Decision.** The coordination regime — go-ahead or not, how many threads
+that change the repo run at once, when pull requests open — is recorded at
+birth under axis 7, in the charter's **Coordination** section and
+`ENVIRONMENT.md`, with a disposition, and is tightened or loosened by the
+two annealing triggers. The periodic review reads the project memory files
+and promotes each saved preference into the charter by decision, or
+removes it. In a cloud thread the autonomy regime binds as prose only, and
+the kit says so. Kit default for a thread: commit and push on its own
+branch; merging, the default branch, published history, branch deletion
+and CI are the user's. D-0033's relaxation narrows to match: a rule may
+lose its prose only in a project that uses neither chat nor coordinated
+threads.
+
+**Alternatives rejected.** *Leave the tuning in project memory, where the
+platform puts it* — a regime that changes without a commit is the drift
+D-0031 found in the local settings file. *Ship a default thread limit* — a
+number with no instance behind it; the project states its own. *Treat
+`.claude/settings.json` as the regime in threads too* — it is not applied
+there, and a written rule nothing enforces reads as a guarantee unless the
+kit says otherwise.
+
+**Consequences.** Easier: the regime in force is the one written. Harder:
+nothing mechanical holds a cloud thread to it; a thread run on the user's
+machine is local Code and does apply the settings file, so one project can
+have both. Forecloses: nothing.
+
+**Evidence.** Mechanism attested. The design is derived.
+
+## D-0036 — A coordinated project's instructions hold a coordinated pointer
+
+- **Date:** 2026-12-28
+- **Status:** accepted
+
+**Context.** D-0028 put a fixed pointer in a chat project's custom
+instructions. A coordinated project sends its instructions field to every
+new thread and to the project conversation (attested). The chat pointer
+says the repo arrives as a zip and stops the session without one; a thread
+has a clone. A cloud thread loads `CLAUDE.md` from its clone; the
+documentation does not say that the project conversation does.
+
+**Decision.** The field holds a second fixed text, the coordinated pointer
+(`kit/BOOTSTRAP.md` §5): the anchor URL; for a thread, read `CLAUDE.md` and
+check the clone's remote against the URL; for the project conversation,
+its own rules in full — no building in the conversation, propose and wait,
+relay as the thread's statement, no rules in memory. It is pasted after
+the bootstrap merges and before a second thread starts, because a change
+to the instructions reaches new threads only (attested).
+
+**Alternatives rejected.** *Reuse the chat pointer* — false in a thread,
+and it stalls one. *Leave the field empty* — a thread would still load its
+charter, but its identity check would lose the one copy of the anchor
+outside the clone, and the coordinator might have no rules at all. *Mirror
+the charter into the field* — D-0028 removed the mirror, and the field is
+capped at 16,000 characters (attested), which the unfilled template now
+exceeds.
+
+**Consequences.** Easier: the coordinator has its rules wherever it reads
+from. Harder: those rules exist twice, in the pointer and in the charter's
+**Coordination** section — the duplication D-0028 removed, accepted here
+for one paragraph of fixed text. Forecloses: nothing.
+
+**Evidence.** Derived. Whether the project conversation follows the pointer
+is an open uncertainty a coordinated project seeds.
+
+## D-0035 — Discussion moves to the project conversation; relays are attested
+
+- **Date:** 2026-12-28
+- **Status:** accepted
+
+**Context.** Axis 4's "discuss, then build" and the session-start briefing
+address a user who is present. A thread is opened by the coordinator and
+reports to it, and the coordinator is given what a thread reports, not
+what it did (attested). The user may open a thread and write in it, or
+never look.
+
+**Decision.** The coordinator proposes each thread with its approach and
+starts it on the user's go-ahead: the kit default, born provisional. A
+thread builds what was agreed, and stops and asks in the thread when the
+approach does not hold or the task leaves a choice open. It writes its
+surface declaration and session-start check at the top of its work, for a
+later reader. What the coordinator reports from a thread is **attested** —
+that thread's statement, named — unless the coordinator inspected the
+evidence itself.
+
+**Alternatives rejected.** *Every thread states its plan and waits for the
+user* — keeps the rule to the letter and removes the reason to coordinate;
+the plan is settled one step earlier instead. *No discussion; review at
+the pull request* — the platform's default; conduct is inherited whole, and
+review after building is not discussion before it. *A new tier for relayed
+claims* — *attested* already means stated by the party who holds the fact
+(D-0025).
+
+**Consequences.** Easier: conduct survives a session with no user in it.
+Harder: the go-ahead default slows a project until it is relaxed, and it
+is an instruction the coordinator keeps to, not a setting that binds it.
+Forecloses: nothing.
+
+**Evidence.** Derived. The go-ahead default follows the documentation's own
+advice for a project's first batch of threads.
+
+## D-0034 — 1.1: the kit covers coordinated projects; no new surface or axis
+
+- **Date:** 2026-12-28
+- **Status:** accepted; the release is the user's instruction, the
+  classification the assistant's
+
+**Context.** Anthropic rebuilt Claude projects around a project
+coordinator: one project conversation that starts threads, each cloud
+thread a Claude Code cloud session (attested:
+`code.claude.com/docs/en/claude-projects`, read 2026-12-28; in beta). The
+user states that most of his future projects lean toward it, that nothing
+has been launched from the kit in one, and that no Code launch has happened
+outside it. The 1.0 field test and the first coordinated launch are
+therefore one event, and 1.0 cannot be followed there at five points
+(`PROGRESS.md` journal, 2026-12-28).
+
+**Decision.** (1) The release is **1.1**, a minor step: the identity
+sentence in `kit/README.md` stands, the surfaces still being three.
+(2) Coordination is who opens a session and who reads its report, not
+where the assistant works. A thread runs on a surface the kit already has,
+and every rule for that surface holds in it. `kit/AXES.md` gains one
+section, **Coordinated projects**, holding the rules that follow from the
+change of presence, each marked with the axis it modifies; the charter
+template gains a **Coordination** section that a project deletes if it is
+not coordinated. (3) That a project is coordinated is recorded at birth
+and settled then, because the platform fixes it when the project is
+created; the tuning is born provisional and annealed. This is the user's
+position — decided at launch — in the shape D-0031 gave the autonomy
+regime.
+
+**Alternatives rejected.** *A fourth surface* — a thread already is cloud
+Code or local Code; a fourth column would restate one of them and fork
+every per-surface clause. *A twelfth axis* — the assistant's first
+proposal, made before it had read the repo; D-0031 declined an axis with
+no meaning for some projects, and this one has none in a project that is
+not coordinated. *Hold the release until a coordinated launch has run* —
+D-0026's rejected alternative, for D-0026's reason: the launch cannot
+follow 1.0. *Tune fully at birth* — what would set a thread limit is not
+known before a thread has run. *A major version* — the scope sentence does
+not change; if coordination is read as a change of scope this is 2.0, and
+the sentence is rewritten.
+
+**Consequences.** Easier: a project can be born coordinated, or moved onto
+the coordinator, by a written path. Harder: an unexercised layer now rests
+on an unexercised one, coordination on the cloud Code column; and the
+charter template grows from 273 lines to 319, of which 38 leave with the
+**Coordination** section in a project that is not coordinated. Forecloses:
+nothing.
+
+**Evidence.** Coordinator behaviour attested (documentation read
+2026-12-28). Everything built on it is derived. The classification is an
+explicit invention.
+
 ## D-0033 — Mechanisms add to the prose; they never replace it
 
 - **Date:** 2026-11-11

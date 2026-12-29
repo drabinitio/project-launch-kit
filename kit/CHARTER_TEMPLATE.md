@@ -145,10 +145,12 @@ deliberate departures and want a `DECISIONS.md` entry._
 - **Provisional with no settling condition is not patience.** The review names
   it as a finding.
 - ***Code:* the review reads what accumulated outside the commit history** —
-  permissions granted at a prompt (`.claude/settings.local.json`) and the
-  auto-memory index. Each accumulated permission is promoted into the
-  committed regime by decision, or removed; anything load-bearing found in
-  memory is reported as a finding.
+  permissions granted at a prompt (`.claude/settings.local.json`), the
+  auto-memory index and, in a coordinated project, the project memory
+  files, where the coordinator saves preferences unprompted. Each
+  accumulated permission or preference is promoted into the committed
+  regime by decision, or removed; anything load-bearing found in memory is
+  reported as a finding.
 - **The standing hazard of any governing-document system is accretion** —
   rules outgrowing the work they govern until the documents become the
   project. The review's third verdict exists to remove and repair as well as
@@ -167,7 +169,9 @@ stored where it is not read when its trigger occurs is not a procedure._
 2. **Assistant checks the repo** — remote URL against the anchor (modulo a
    trailing `.git`), HEAD hash, branch, dirty state — and **orients**, stating
    what it inspected, before proposing anything.
-3. **Discuss, then build.** Tradeoffs before code.
+3. **Discuss, then build.** Tradeoffs before code. *Thread:* the approach
+   was agreed in the project conversation; build that, and stop and ask in
+   the thread if it does not hold.
 4. **Prepare the delivery.** On every surface: commit Summary + Description
    written, pre-ship checks run. *Code:* edits made in place; `git status`
    and the diff summary shown. *Chat:* overlay zip built at repo paths
@@ -175,9 +179,10 @@ stored where it is not read when its trigger occurs is not a procedure._
    explicitly (an overlay cannot express one); the checks are true only
    against the stated base.
 5. **Ship it.** *Code:* the commit is proposed and waits for the user's
-   approval. *Chat:* the artifact is handed over. This is its own step
-   because the two have failed separately: every check in step 4 can pass
-   with the zip still unsent, and only this step notices.
+   approval. *Thread:* the branch is pushed, and the report names it.
+   *Chat:* the artifact is handed over. This is its own step because the
+   two have failed separately: every check in step 4 can pass with the zip
+   still unsent, and only this step notices.
 6. **The user decides.** *Local Code:* reviews the diff, approves the commit,
    pushes. *Cloud Code:* reviews the pushed branch and merges it. *Chat:*
    extracts over the repo root **at the stated base**, reviews the diff,
@@ -193,6 +198,44 @@ commit, never as a dirty tree, and states the commit it was made at.
 Settling an open axis happens here, in the ordinary course of work — see
 **Annealing** above.
 
+## Coordination — *{settled | provisional}*
+
+_Delete this section if the project is not coordinated. In a coordinated
+project Claude's project coordinator, in the project conversation, starts
+**threads** that do the work; a cloud thread is a cloud Code session on its
+own branch, and every *Code* rule in this charter holds in it. That the
+project is coordinated is settled at birth; the tuning is provisional until
+a first batch of threads has been read._
+
+- **Discuss in the project conversation; build in a thread.** The
+  coordinator proposes each thread with its approach and starts it {on the
+  user's go-ahead — the kit default | …}. The project conversation does not
+  build, change or document the project itself.
+- **A thread builds what was agreed.** It declares its surface and that the
+  coordinator opened it, makes the session-start check, and writes both at
+  the top of its work for a reader who arrives later. If the approach does
+  not hold, or the task leaves a choice open, it stops and asks in the
+  thread; it does not guess, and it does not widen the task.
+- **A relayed claim is attested.** What the coordinator reports from a
+  thread is that thread's statement, named as such; it keeps a higher tier
+  only where the coordinator inspected the evidence itself.
+- **Rules live in this charter, not in project memory.** A correction that
+  should bind later threads is committed here; a decision, a constraint hit
+  or a settled term goes to its living document in the thread's branch.
+- **Each branch carries its own records.** A thread updates the living
+  documents in its own branch, in the same commit as the change. When
+  another branch has merged first, the later one merges the default branch
+  into itself, keeps both sets of entries, and renumbers its own decisions
+  after those already merged. Its diff against the default branch then
+  deletes nothing another thread wrote — checked and shown before the user
+  is asked to merge.
+- **Regime:** at most {n} threads that change the repo run at once; pull
+  requests open {when the user asks | …}. A thread commits and pushes on its
+  own branch only. Merging, pushing to the default branch, rewriting
+  published history, deleting branches and changing CI are the user's. In a
+  cloud thread this is prose, not enforcement: the repo's permission rules
+  and hooks are not applied there.
+
 ## Environment and constraints — *{settled | provisional | open}*
 
 _Add the first time a constraint is **hit**, not when anticipated. Detail lives
@@ -206,6 +249,9 @@ in `ENVIRONMENT.md`; this is the summary._
 - **Auto memory (*Code*) — *open*:** {on, the tool's default | off}. It is
   outside the repo and never reaches chat or another machine; see
   `PROGRESS.md` §5.
+- **Project memory (*coordinated*) — *open*:** {on | off}. Outside the repo,
+  shared across the project and read by every cloud thread at its start; it
+  holds no rules (**Coordination**); see `PROGRESS.md` §5.
 - **Platform:** {sandbox OS; user machine and commit tool; path conventions}.
 - **Toolchain:** {languages, versions, libraries — and what is explicitly *not*
   available, with the reason}.

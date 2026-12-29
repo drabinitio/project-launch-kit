@@ -60,11 +60,89 @@ Claude Code; an uploaded zip is chat.
 
 *Local Code* is Claude Code in the repo on the user's machine; *cloud Code*
 is a Claude Code cloud session, started from the web or a phone; *chat* is a
-Claude Project. A project may alternate between them, because the repo is
+chat in a Claude Project that has no coordinator, the kind the product now
+calls classic. A project may alternate between them, because the repo is
 the source of truth on all three. The two Code columns are written from
 Anthropic's documentation (**attested**, read 2026-11-11), which changes;
 re-read it at birth. No instantiation has exercised them, so everything this
 kit says about Code is capped at **derived** until one does.
+
+## Coordinated projects
+
+A Claude project created with the **project coordinator** on is a
+**coordinated project**. It has one long-running **project conversation**,
+in which Claude routes what the user sends, and **threads**, the sessions
+the coordinator starts to do the work. Coordination is not a fourth surface
+and not a twelfth axis. A thread runs on a surface the table already has —
+cloud Code, on its own branch, or local Code when it is run on the user's
+machine — and every rule for that surface holds in it. What changes is who
+is present: the coordinator opens the thread and receives its report, and
+the user may read the thread later or not at all. The rules below follow
+from that, each marked with what it modifies.
+
+- **A thread declares and checks for a later reader** (surfaces, axis 2).
+  It states its surface and that the coordinator opened it, and writes the
+  session-start check at the top of its work: the remote against the
+  pointer's copy of the anchor — identity **verified** — then HEAD, branch,
+  dirty state, and what it inspected.
+- **The charter reaches a thread from its clone, and the project
+  conversation through the pointer** (axis 1). A cloud thread loads
+  `CLAUDE.md` automatically. The project's instructions field is sent to
+  every new thread and to the project conversation; it holds the fixed
+  **coordinated pointer** (`BOOTSTRAP.md` §5), which carries the anchor URL
+  and the coordinator's own few rules in full, because the documentation
+  does not say whether the project conversation reads `CLAUDE.md`. That
+  paragraph is a second copy of what the charter says, accepted because
+  the alternative is a coordinator with no rules at all.
+- **Project memory holds no rules** (axis 2). It is a set of files the
+  assistant writes without a commit, shared across the project and read by
+  every cloud thread at its start: the object "nothing mutable outside the
+  repo" was written against, and nearer to a second charter than auto
+  memory is. A rule that must bind later threads is committed to the
+  charter; a decision, a constraint hit or a settled term goes to its
+  living document in the thread's branch. The coordinator saves the user's
+  preferences to memory unprompted, so the periodic review reads the
+  memory files and promotes or removes what it finds. Whether memory stays
+  on at all is open, as it is for auto memory.
+- **Each branch carries its own records** (axes 1 and 3). A thread updates
+  the living documents in its own branch, in the same commit as the
+  change. Parallel branches therefore collide, in the journal and in the
+  decision numbers. The branch that merges later reconciles: it merges the
+  default branch into itself, keeps both sets of entries, and renumbers
+  its own decisions after those already merged. **Its diff against the
+  default branch then deletes nothing another thread wrote**, checked and
+  shown before the user is asked to merge. This is the base-stamp rule's
+  counterpart — a stale base must not silently revert work — and it is an
+  explicit invention, unexercised.
+- **Discussion happens where the user is** (axis 4). "Discuss, then build"
+  is met in the project conversation: the coordinator proposes each thread
+  with its approach and starts it on the user's go-ahead. A thread builds
+  what was agreed. If the approach does not hold, or the task leaves a
+  choice open, it stops and asks in the thread; it does not guess, and it
+  does not widen the task.
+- **A relayed claim is attested** (axis 5). What the coordinator reports
+  from a thread is that thread's statement, and is named as such: the
+  coordinator is given what a thread reports, not what it did. A claim
+  keeps a higher tier only where the coordinator inspected the evidence
+  itself.
+- **The coordination regime is an environment fact** (axis 7): whether
+  threads start on go-ahead or on proposal, how many that change the repo
+  run at once, when pull requests open. That the project is coordinated is
+  settled at birth, because the platform fixes it when the project is
+  created. The tuning is born provisional — kit default: go-ahead before
+  every thread — and annealed once a first batch of threads has been read.
+  It is written in the charter, not left to memory.
+- **In a cloud thread the autonomy regime is prose** (axis 7). The repo's
+  `.claude/settings.json` permission rules are not applied there and its
+  hooks do not run, so nothing enforces the written regime; the charter's
+  statement is all a thread has. Kit default for a thread: it commits and
+  pushes on its own branch; merging, pushing to the default branch,
+  rewriting published history, deleting branches and changing CI are the
+  user's.
+
+Written from Anthropic's documentation (**attested**, read 2026-12-28; the
+feature is in beta — re-read it at birth). No project has run any of it, so
+all of it is capped at **derived**.
 
 ---
 
@@ -94,9 +172,10 @@ text is unmeasured.
 **Mechanisms add to the prose; they never replace it.** Claude Code can
 scope a rule to matching files, package a procedure as a skill, or enforce a
 rule with a hook or a permission setting regardless of the model's
-judgment. None of these fire in chat. A rule moved into one keeps its prose
-statement in the charter; a project that never uses chat may relax this by
-decision entry.
+judgment. None of these fire in chat, and a coordinated project's cloud
+threads apply no permission rules and run no hooks from the repo. A rule
+moved into one keeps its prose statement in the charter; a project that
+uses neither may relax this by decision entry.
 
 **Project answers.** Which documents carry which of those, and at what
 granularity. Default: `PROGRESS.md` (state, invariants, glossary, journal),
@@ -290,7 +369,8 @@ the two annealing triggers, like any other constraint. Permissions granted
 at a prompt accumulate in a local settings file outside the commit history;
 the periodic review reads it.
 
-**Project answers.** The surfaces in use and, on Code, the autonomy regime.
+**Project answers.** The surfaces in use and, on Code, the autonomy regime;
+whether the project is coordinated and, if so, its coordination regime.
 Platform, toolchain, available and explicitly unavailable
 libraries, forbidden constructs, required idioms, byte conventions (encoding,
 line endings — which may be uniform or per-file load-bearing), canonical units,
@@ -373,6 +453,9 @@ a `DECISIONS.md` entry naming the rejected alternative:
   outside the repo are denied.** Written into `.claude/settings.json` at
   birth, with the rule syntax read from the current documentation rather
   than from memory.
+- **In a coordinated project: every thread waits for the user's go-ahead,
+  and commits and pushes on its own branch only.** Born provisional;
+  loosened by decision once a first batch of threads has been read.
 - **Generated artifacts are not committed; regenerate rather than edit.**
   (Overridable: committed outputs as deliberate regression baselines, where the
   diff *is* the test.)

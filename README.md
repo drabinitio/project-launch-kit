@@ -29,8 +29,9 @@ birth, and is never consulted again — including by itself.
 
 ## This repo's own status
 
-**1.0 — public, CC BY 4.0. The chat path has two deployments read as
-evidence; the Claude Code path, new in 1.0, has none.** The evidence splits
+**1.1 — public, CC BY 4.0. The chat path has two deployments read as
+evidence; the Claude Code path, new in 1.0, and coordinated projects, new
+in 1.1, have none.** The evidence splits
 by path. **Birth path** (`inkextract`, chartered
 2026-07-27/28): the walk worked, four defects came back and are fixed below,
 and the brownfield path, the inventory step, settled-by-practice, and the
@@ -44,7 +45,9 @@ no observed departure that was not deliberate and logged. **This repo's
 own** periodic review ran 2026-08-03 (D-0022, D-0023, D-0024). Still
 unexercised: the first **greenfield** launch, and **everything 1.0 says
 about Claude Code**, which was written from Anthropic's documentation and an
-outside review rather than from a launch (D-0026). Rules without an
+outside review rather than from a launch (D-0026), and **everything 1.1
+says about coordinated projects**, written from documentation alone
+(D-0034). Rules without an
 exercised instance remain capped at *derived*, per the
 kit's own evidence rule. Friction any launch encounters is a kit defect to
 record, not to work around.
@@ -139,6 +142,7 @@ one.
 
 | Version | Date | Change |
 |---|---|---|
+| 1.1 | 2026-12-28 | The kit covers coordinated projects — Claude projects run by the project coordinator, which starts threads, each cloud thread a Claude Code cloud session. Coordination is not a fourth surface or a twelfth axis: a thread runs on a surface the kit already has, and what changes is who is present (D-0034). `AXES.md` gains a Coordinated projects section and the charter template a Coordination section, deleted where it does not apply. Discussion moves to the project conversation, a thread builds what was agreed, and a relayed claim is attested (D-0035). The instructions field holds a coordinated pointer carrying the anchor and the coordinator's own rules (D-0036). The coordination regime is an environment fact, decided at birth and tuned by annealing; in a cloud thread the autonomy regime is prose, because the repo's permission rules and hooks do not apply there (D-0037). Project memory holds no rules (D-0038). Each branch carries its own records and the later branch reconciles (D-0039). The retrofit section gains the order for moving an existing project onto the coordinator (D-0040). `kit/README.md` gains the coordinated launch path. **All of it is unexercised**: written from Anthropic's documentation (attested, read 2026-12-28, a beta feature) and capped at derived. Three questions ship open — project memory, whether the project conversation follows the pointer, and whether the parallel-branch rule holds. |
 | 1.0 | 2026-11-11 | The kit covers Claude Code. The assistant declares its surface — local Code, cloud Code, or chat — and source of truth, delivery and the runtime default follow it (D-0027, D-0029, D-0030). The charter is instantiated as `CLAUDE.md` at the repo root; a Claude Project's custom instructions hold only a fixed pointer and the anchor URL, and the mirror rule is gone (D-0028). On Code the autonomy regime is an environment fact, recorded at birth and annealed (D-0031); nothing in `launch_kit/` is an instruction after birth (D-0032); mechanisms add to the prose and never replace it (D-0033). `AXES.md` axis 5 gains *attested*. Versions are now two numbers, major on a change of scope (D-0026). **The Code path is unexercised**: it is written from Anthropic's documentation (attested, read 2026-11-11) and capped at derived until a launch runs it. Two questions ship open — auto memory, and whether a charter this long is followed as well as a short one. |
 | 0.7 | 2026-08-03 | The docket clears. `kit/README.md` opens with the identity sentence and the objective statement (minimize epistemic drift between the human, the repository, and successive AI assistants), and states the capable-reader assumption — density is protocol precision for the reading model, not prose for human comfort. The terminology session (D-0025): *attested* adopted into the tier ladder from fifteen counted field uses; the shrink proposal declined against counted usage; settlement routes (by decision / practice / evidence) formalized as annotations; *ported-and-checked* flagged as the one term with no exercised instance, removal trigger named. |
 | 0.6 | 2026-08-03 | The deliverable answers the evaluation campaign. `kit/README.md` gains the purpose statement (the repo remembers, the assistant reads, the user decides) with an honest applicability boundary — laboratory practice, not shipping velocity; skip it for a weekend script — plus the session-start briefing shape, the ask-don't-quiz conduct rule generalized to mid-session, and the retrofit section (four tools, adoption on merit). The accretion hazard travels into the charter template's Annealing section (D-0021). The overlay base-stamp rule and the outbound-at-a-commit rule land in axis 3 and the working session, each traceable to an observed instance. Anchor matching stated modulo a trailing `.git`. Scope queued since 2026-07-28, grown by seven adversarial readings. |

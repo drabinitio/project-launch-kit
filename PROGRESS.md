@@ -7,12 +7,12 @@ Updated in the same commit as the change it describes.
 
 | Component | Status | Validated | Notes |
 |---|---|---|---|
-| Axis enumeration (`kit/AXES.md`) | built; 1.0 adds the Surfaces section and per-surface rules | derived from four source repos (structurally checked); the Code rules attested from documentation, unexercised | 11 axes; kit-asserts / project-answers split |
-| Charter template | built; instantiates as `CLAUDE.md` since 1.0 (D-0028) | `inkextract`'s charter instantiated from it 2026-07-27 (v0.3 form, as `PROJECT_CHARTER.md`); the 1.0 form not yet instantiated | three-state dispositions; 273 lines against Claude Code's 200-line guidance (§5) |
-| Bootstrap procedure | built; 1.0 adds the Code path and the pointer | walked once, in chat, on a brownfield repo (`inkextract`, 2026-07-27/28 — attested by this journal); Code path and greenfield not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
+| Axis enumeration (`kit/AXES.md`) | built; 1.0 adds the Surfaces section and per-surface rules, 1.1 the Coordinated projects section | derived from four source repos (structurally checked); the Code and coordination rules attested from documentation, unexercised | 11 axes; kit-asserts / project-answers split |
+| Charter template | built; instantiates as `CLAUDE.md` since 1.0 (D-0028) | `inkextract`'s charter instantiated from it 2026-07-27 (v0.3 form, as `PROJECT_CHARTER.md`); the 1.0 and 1.1 forms not yet instantiated | three-state dispositions; 319 lines, 281 without the Coordination section, against Claude Code's 200-line guidance (§5) |
+| Bootstrap procedure | built; 1.0 adds the Code path and the pointer, 1.1 the coordinated pointer and regime | walked once, in chat, on a brownfield repo (`inkextract`, 2026-07-27/28 — attested by this journal); Code path, coordinated path and greenfield not yet run | birth-only since v0.3 (D-0013); assumes a vendored `launch_kit/` (D-0014) |
 | Annealing discipline | built | exercised by an adopting project (2026-08-03, D-0020) and by this repo (first periodic review, 2026-08-03: D-0022/23/24, all verdicts journaled); not yet exercised by a kit-birthed project | two triggers; rationale in D-0004 |
-| Working-session procedure | built; per-surface since 1.0 (D-0027, D-0029) | moved into the charter v0.3 (D-0013); chat steps exercised in this repo every session; Code steps unexercised | steps 0–7; deliver and ship are separate |
-| Human launch procedure | built; forks by surface since 1.0 | **followed once**, chat path — `inkextract` chartered 2026-07-27/28 (verified); Code path not yet followed | `kit/README.md`; step-zero fork exercised on the existing-repo branch |
+| Working-session procedure | built; per-surface since 1.0 (D-0027, D-0029), thread clauses since 1.1 (D-0035) | moved into the charter v0.3 (D-0013); chat steps exercised in this repo every session; Code and thread steps unexercised | steps 0–7; deliver and ship are separate |
+| Human launch procedure | built; forks by surface since 1.0, and by coordination since 1.1 | **followed once**, chat path — `inkextract` chartered 2026-07-27/28 (verified); Code and coordinated paths not yet followed | `kit/README.md`; step-zero fork exercised on the existing-repo branch |
 | Living-document templates | built | shapes observed in `affective-dynamics` | four, `*_TEMPLATE.md` at kit root since v0.2 (D-0010) |
 | The kit's own charter + living docs | built | self-instantiated 2026-07-27 | this file among them |
 | Claude project (instructions + knowledge) | built | knowledge emptied of mutable content 2026-07-27 (D-0012) | charter in instructions; source of truth is the session zip alone |
@@ -24,7 +24,8 @@ own written conditions, 2026-08-03); the **retrofit path** holds its first
 full exercise via `mtiar` (kit-as-reference review; annealing run in full by
 an adopting project), and this repo's own periodic review ran 2026-08-03
 (D-0022/23/24). Unexercised, and therefore still capped at **derived**: the
-greenfield launch, and the whole Claude Code path added in 1.0 (D-0026).
+greenfield launch, the whole Claude Code path added in 1.0 (D-0026), and
+everything 1.1 says about coordinated projects (D-0034).
 The cap is the kit's permanent evidence rule, not a phase
 — a rule's efficacy cannot exceed derived until an instantiation exercises
 it, and it applies rule by rule, not to the kit as a block.
@@ -70,14 +71,31 @@ None yet.
   D-F). It is a mutable store outside the repo, on by default, the object
   D-0012 was written against. Settled by the first periodic review in a
   Code project that reads the memory index and finds, or fails to find, a
-  load-bearing item that never reached the repo.
+  load-bearing item that never reached the repo. 1.1 extends the question
+  to **project memory** in a coordinated project, which every cloud thread
+  reads at its start; there the kit rules that it holds no rules (D-0038)
+  and leaves open whether it stays on.
 - **Is a charter this long followed as well as a short one?** — *open*
   (hand-off D-I). The kit asserts density as protocol precision; Claude
   Code's documentation recommends instruction files under 200 lines
-  (attested), and the 1.0 template is 273 before a project fills it.
+  (attested), and the template is 319 before a project fills it — 273 at
+  1.0 — or 281 once a project that is not coordinated deletes that section.
   Neither claim is verified on this kit's prose. Settled by sessions on a
   Code instantiation where `/context` shows `CLAUDE.md` loaded and a rule
   it states was still missed — or by a run of sessions with no such miss.
+- **Does the project conversation follow the coordinated pointer, and
+  does it read `CLAUDE.md` at all?** — *open* (D-0036). The documentation
+  says the instructions field reaches the project conversation and says
+  nothing of the charter, so the pointer carries the coordinator's rules
+  in full. Settled by the first coordinated project: a run of threads read
+  for a rule the pointer states and the coordinator did not follow, and
+  one direct question to the coordinator about what it can read.
+- **Does the parallel-branch rule hold?** — *open* (D-0039); an explicit
+  invention with no instance. Settled by the first two branches that
+  collide in the living documents: whether the later one reconciled
+  without dropping the other's entries, and whether the deletion check
+  caught it when it did not. If collisions prove frequent, one file per
+  thread is the alternative on record.
 - **Is Architecture (coarse-then-resolve, bench vs. pipeline) universal?** —
   *provisional*; deeply operative in two of four source projects, not obviously
   in the other two; may be a domain pattern over-generalized. Settled by
@@ -114,14 +132,60 @@ None yet.
 
 ## 6. Journal
 
+### 2026-12-28 — 1.1: the kit covers coordinated projects, to be field-tested
+- **Did:** drafted and shipped 1.1 against `2536f8d`, on the user's
+  instruction to make the kit aware of coordinated projects. Seven decision
+  entries, D-0034 to D-0040: the release, and coordination classed as who
+  is present, not as a surface or an axis; discussion in the project
+  conversation, with relayed claims attested; the coordinated pointer; the
+  coordination regime as an environment fact, and a thread's autonomy
+  regime as prose; no rules in project memory; records per branch, the
+  later branch reconciling; the order for moving a project onto the
+  coordinator. Edited as one set: `kit/README.md`, `AXES.md`,
+  `BOOTSTRAP.md`, the charter and environment templates; root `README.md`
+  status and changelog; §1 and §5 here; `TODO.md`. Read in full before
+  drafting, beyond what the entry below lists: every template in `kit/`.
+  The coordinator documentation was re-read from the copy fetched that
+  morning, not fetched again. The entry below was first built as a
+  records-only overlay, which this one replaces.
+- **Found:** (1) The documentation says the instructions field reaches the
+  project conversation and does not say the charter does. The
+  coordinator's rules are therefore in the pointer in full, a second copy
+  of the charter's Coordination section: the duplication D-0028 removed,
+  accepted for one fixed paragraph, and open in §5. (2) A charter that is
+  not `CLAUDE.md` does not load in a thread. A project chartered before
+  1.0, this repo included, would reach a thread only through the
+  instructions field, capped at 16,000 characters; this charter is 13,771.
+  (3) The unfilled charter template grew from 273 lines to 319 and from
+  15,610 characters to 18,525. The length question in §5 is worse again,
+  and the mirror D-0028 removed would no longer fit a coordinated
+  project's instructions at all. (4) D-0033's relaxation had to narrow:
+  hooks and permission rules are inert in a coordinated project's cloud
+  threads as well as in chat. (5) A candidate veto, not entered in the
+  charter: "rules live in the charter, not in project memory" kills the
+  platform's documented practice, and it is the founding principle that
+  kills it, in ordinary work and not in its own design session. Entering
+  it changes the charter and so the mirrored instructions; left for the
+  user to rule. (6) Noted, not fixed: `ENVIRONMENT.md` still carries
+  "prefer removing a rule to adding one", stale since D-0024 and first
+  noted 2026-11-11; this charter's tier ladder still lacks *attested*.
+- **Tier:** file contents verified by inspection. Coordinator behaviour
+  attested from documentation read 2026-12-28. Every claim that a 1.1 rule
+  works is derived, and the parallel-branch rule is an invention with no
+  instance.
+- **Next:** the first coordinated launch or conversion, which records each
+  1.0 and 1.1 rule as followed, adapted or not followable and returns the
+  friction as defects.
+
 ### 2026-12-28 — the project coordinator read against 1.0; six withdrawals
-- **Did:** a discussion session; nothing in `kit/` changed. Read Anthropic's
-  documentation for the redesigned Claude projects: one coordinating
-  conversation, the project coordinator, starts threads and tracks them, and
-  each cloud thread is a Claude Code cloud session
-  (`code.claude.com/docs/en/claude-projects`; help article
-  `support.claude.com/en/articles/9517075`; both read 2026-12-28,
-  **attested**, in beta and changing). Checked two zips of `2536f8d`, a
+- **Did:** the discussion that preceded 1.1; nothing in `kit/` changed in
+  it. Read Anthropic's documentation for the redesigned Claude projects:
+  one coordinating conversation, the project coordinator, starts threads
+  and tracks them, and each cloud thread is a Claude Code cloud session
+  (`code.claude.com/docs/en/claude-projects`, read in full; help article
+  `support.claude.com/en/articles/9517075`, read only through a
+  summarising fetch; both 2026-12-28, **attested**, the feature in beta
+  and changing). Checked two zips of `2536f8d`, a
   clone made that day and the long-lived working copy: identity verified,
   both clean, contents identical apart from line endings. Read in full:
   `kit/README.md`, `AXES.md`, `BOOTSTRAP.md`, `CHARTER_TEMPLATE.md`, this
@@ -175,7 +239,7 @@ None yet.
   the kit to review itself was veto 1's case (it is the kit-as-reference
   review); and re-chartering a classic project before upgrading it, lost
   to the user's point that the original must stay restorable as it was.
-- **Stated by the user** (attested; none is a decision entry yet): most
+- **Stated by the user** (attested; carried into D-0034 and D-0040): most
   future projects lean toward the coordinator, so the kit must at least
   know of it; whether a project is coordinated, and the tuning around that
   choice, is settled at launch; existing projects need a way to convert
@@ -183,25 +247,25 @@ None yet.
   kit and have it evaluate itself; an upgraded project's first task may be
   adjusting its own governance; the conversion targets include both
   kit-stamped and pre-kit projects; and, in his words, "no code launch
-  outside of new coordinator". The assistant reads the last as: nothing
-  has run the standalone Code path, and whether a coordinated launch
-  followed the kit is not yet stated. His figure of 30 days' retention for
-  the original after an upgrade was not found in either page read, which
-  say archived and restorable and give no period.
-- **Proposed by the assistant, not ruled:** 1.1 carries coordination as an
-  environment fact in axis 7, recorded at birth and annealed, which is
-  D-0031's shape, and covers the five points above. The mode is decided at
-  launch because the product fixes it when the project is created; the
-  tuning stays provisional until a first batch of threads has been read.
-  No conversion procedure ships until a conversion has run; the sequence
-  worked out today is in `TODO.md` Next. The assistant's reservation, that
-  coordination stacks on a cloud Code column no launch has exercised, is
-  answered if the reading above holds: the two field tests are one.
+  outside of new coordinator". Asked what that covered, he added that
+  nothing in a coordinated project has been launched from the kit yet,
+  the kit not yet knowing of one. His figure of 30 days' retention for the
+  original after an upgrade was not found in either page read, which say
+  archived and restorable and give no period.
+- **Proposed by the assistant** before the user's instruction to update
+  the kit: 1.1 carries coordination as an environment fact in axis 7,
+  recorded at birth and annealed, which is D-0031's shape, and covers the
+  five points above. The mode is decided at launch because the product
+  fixes it when the project is created; the tuning stays provisional
+  until a first batch of threads has been read. Its lean that no
+  conversion procedure should ship before a conversion had run was
+  reversed in D-0040. Its reservation, that coordination stacks on a
+  cloud Code column no launch has exercised, was answered by the user's
+  statement: the two field tests are one event.
 - **Tier:** file-level claims verified by inspection of both zips.
   Coordinator behaviour attested from documentation. Each of the five
   points is derived. Nothing here has been run.
-- **Next:** the user's ruling on 1.1's scope; a design for parallel edits
-  to the living documents, the one point with no existing rule to extend.
+- **Next:** 1.1, drafted the same day (entry above).
 
 ### 2026-11-11 — 1.0: the kit covers Claude Code, shipped to be field-tested
 - **Did:** drafted and shipped 1.0 against `b267259`. Eight decision
