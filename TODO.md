@@ -84,7 +84,13 @@ Open questions belong in `PROGRESS.md` §5.
   - **Depends on:** nothing — the three fixes above landed with the v0.2
     restructure.
 
-- [ ] **Commit the outside hand-off of 2026-11-11**
+- [x] **Commit the outside hand-off of 2026-11-11** — in the tree since
+      `2536f8d`, the commit that wrote this item (verified 2026-12-28:
+      tracked, and added in that commit). That it is the user's original,
+      unedited, is attested by the commit and was not checked. The decision
+      entries cite it by item letter, D-A to D-I, which resolve to its
+      headings; none names its path. Box ticked 2026-12-28; it was stale
+      from the commit that created it.
   - **Where:** `docs/reviews/2026-11-11-claude-code-surfaces.md`, from the
     user's original file, unedited
   - **Why:** D-0026 to D-0033 cite it as their origin and it is not in the
@@ -105,8 +111,54 @@ Open questions belong in `PROGRESS.md` §5.
     not followable; friction returns here as defects for 1.1; the three
     new §5 questions each gain a first observation.
   - **Depends on:** nothing.
+  - **Status 2026-12-28:** not run. The user states there has been no Code
+    launch outside the new project coordinator (attested). Read by the
+    assistant as: the first Code launch will be a coordinated one, which
+    1.0 does not cover at five points (journal, 2026-12-28).
 
 ## Next
+
+- [ ] **Draft 1.1 — the kit covers coordinated projects**
+  - **Where:** `kit/` as one set, root `README.md` changelog,
+    `DECISIONS.md`
+  - **Why:** a coordinated project's threads are cloud Code sessions, but
+    1.0 is silent or wrong at five points: who a session reports to, the
+    instructions field, project memory, the autonomy regime inside a
+    thread, and parallel edits to the living documents (journal,
+    2026-12-28).
+  - **Validation:** the first coordinated launch or conversion follows the
+    written path without improvising one; friction comes back as kit
+    defects.
+  - **Depends on:** the user's ruling on scope (proposed: an environment
+    fact in axis 7, no new axis); a design for parallel edits to the
+    living documents; the coordinator documentation re-read at drafting,
+    because it is in beta and changes; `kit/ENVIRONMENT_TEMPLATE.md` read
+    in full.
+
+- [ ] **First conversion of a classic project — the coordination field
+      test**
+  - **Where:** one of the user's existing projects; proposed, not ruled: a
+    kit-stamped one first, so that friction has one likely cause, then a
+    pre-kit one. The tools are the retrofit section of `kit/README.md` —
+    charter amendment for a chartered project, kit-as-reference review
+    for one with its own discipline.
+  - **Why:** the user has both kinds of target, and no retrofit tool has
+    yet been used to move a project onto a new surface.
+  - **Sequence, worked out 2026-12-28 and unexercised (derived):**
+    (1) upgrade, leaving the original project as it was and undeleted;
+    (2) in the new project's conversation, hand over the current `kit/`
+    and ask for the review, reading the upgrade's `UPGRADE-NOTES.md` as
+    evidence of what was skipped; (3) one thread, one branch, one pull
+    request carrying the charter and living-document changes; (4) the
+    user merges, and the instructions field is then brought into line;
+    (5) no other thread starts before that merge. The reasons for (5):
+    instruction changes reach new threads only, and the repo is shared
+    with the original project, so a restore of the original is clean
+    before the merge and afterwards also means reverting it.
+  - **Validation:** the conversion's journal names each step as followed,
+    adapted, or not followable, and the result comes back here.
+  - **Depends on:** 1.1, or a decision to convert on 1.0 and harvest the
+    friction.
 
 - [x] **Draft 1.0 — the kit covers Claude Code surfaces** — shipped
       2026-11-11, D-0026 to D-0033. The hand-off's WSL claims were not

@@ -114,6 +114,95 @@ None yet.
 
 ## 6. Journal
 
+### 2026-12-28 — the project coordinator read against 1.0; six withdrawals
+- **Did:** a discussion session; nothing in `kit/` changed. Read Anthropic's
+  documentation for the redesigned Claude projects: one coordinating
+  conversation, the project coordinator, starts threads and tracks them, and
+  each cloud thread is a Claude Code cloud session
+  (`code.claude.com/docs/en/claude-projects`; help article
+  `support.claude.com/en/articles/9517075`; both read 2026-12-28,
+  **attested**, in beta and changing). Checked two zips of `2536f8d`, a
+  clone made that day and the long-lived working copy: identity verified,
+  both clean, contents identical apart from line endings. Read in full:
+  `kit/README.md`, `AXES.md`, `BOOTSTRAP.md`, `CHARTER_TEMPLATE.md`, this
+  charter, the hand-off, `ENVIRONMENT.md`, D-0026 to D-0033, D-0007, D-0001.
+  In part: §1 to §5 here and the two newest entries, `TODO.md` Now, root
+  `README.md` status and changelog. Not read: the other templates, older
+  decision bodies, older entries, the manuscript.
+- **Found:** (1) Four turns of design came before the zip, said once to be
+  orientation-only. Orientation then overturned most of them (Withdrawn,
+  below). An observed instance for "don't design in the abstract": the
+  charter in custom instructions does not say what `kit/` holds, by design
+  (D-0016), so nothing before the zip showed the kit already had surfaces.
+  (2) A coordinated project's cloud thread is a cloud Code session, so
+  D-0027, D-0029 and D-0030 already say how the repo arrives and how work
+  leaves. 1.0 is silent or wrong at five points. *Presence:* the briefing
+  and discuss-then-build address the user; a thread is opened by the
+  coordinator and reports to it, and the coordinator is given what threads
+  report, not their steps. *The instructions field:* the kit's pointer says
+  the repo arrives as a zip and stops the session without one; a
+  coordinated project sends that field to every thread, which has a clone.
+  *Project memory:* files with an index every cloud thread reads at start,
+  shared across threads and written by the assistant unprompted; the
+  charter template's auto-memory line, "never reaches chat or another
+  machine", does not describe it. *Autonomy:* D-0031 writes the regime to
+  `.claude/settings.json`; project threads do not load that file's
+  permission rules or hooks, so in a thread the regime is prose only.
+  *Living documents:* "updated in the same commit" meets parallel branches
+  that all edit one journal, one `TODO.md` and one decision-number
+  sequence, and the kit has no rule. (3) Drift, class 2: `TODO.md` Now
+  carried the hand-off as uncommitted, but `2536f8d`, the commit that wrote
+  the item, also added the file. Ticked in this commit. D-0026's Evidence
+  line says the same and stands, append-only. No decision entry names the
+  file's path; the decisions cite it by item letter, and `TODO.md` and this
+  journal are the only pointers to where it is. (4) The working copy holds
+  nine LF files among CRLF ones and is clean to git under `text=auto`; the
+  clone was CRLF throughout. A second observed instance for the
+  byte-convention question D-0026 left unruled; the first is the hand-off's
+  §9. (5) `427f4fb`, the 2026-08-02 licence overlay commit made on a moved
+  base (parent `d6b9159`, 108 lines deleted), is still in the working
+  copy's object store, on no branch. The 2026-08-02 entry's account is
+  verified on that point.
+- **Withdrawn** by the assistant, the first five on reading the repo and
+  the sixth on the user's argument: a twelfth axis for execution mode
+  (surfaces exist, and D-0031 declined an axis with no meaning on one
+  surface); a split of each rule into invariant and mechanism (1.0 did it
+  as per-surface clauses); a re-entry procedure for existing projects (the
+  retrofit section's four tools are it); a walk of the changelog from a
+  project's stamped version (the alternative D-0007 rejected); a collision
+  claimed between conversion and "acts once" (the kit has held launcher
+  and retrofit together since v0.6), with the claim that handing a project
+  the kit to review itself was veto 1's case (it is the kit-as-reference
+  review); and re-chartering a classic project before upgrading it, lost
+  to the user's point that the original must stay restorable as it was.
+- **Stated by the user** (attested; none is a decision entry yet): most
+  future projects lean toward the coordinator, so the kit must at least
+  know of it; whether a project is coordinated, and the tuning around that
+  choice, is settled at launch; existing projects need a way to convert
+  where coordination makes sense, and his way is to hand the target the
+  kit and have it evaluate itself; an upgraded project's first task may be
+  adjusting its own governance; the conversion targets include both
+  kit-stamped and pre-kit projects; and, in his words, "no code launch
+  outside of new coordinator". The assistant reads the last as: nothing
+  has run the standalone Code path, and whether a coordinated launch
+  followed the kit is not yet stated. His figure of 30 days' retention for
+  the original after an upgrade was not found in either page read, which
+  say archived and restorable and give no period.
+- **Proposed by the assistant, not ruled:** 1.1 carries coordination as an
+  environment fact in axis 7, recorded at birth and annealed, which is
+  D-0031's shape, and covers the five points above. The mode is decided at
+  launch because the product fixes it when the project is created; the
+  tuning stays provisional until a first batch of threads has been read.
+  No conversion procedure ships until a conversion has run; the sequence
+  worked out today is in `TODO.md` Next. The assistant's reservation, that
+  coordination stacks on a cloud Code column no launch has exercised, is
+  answered if the reading above holds: the two field tests are one.
+- **Tier:** file-level claims verified by inspection of both zips.
+  Coordinator behaviour attested from documentation. Each of the five
+  points is derived. Nothing here has been run.
+- **Next:** the user's ruling on 1.1's scope; a design for parallel edits
+  to the living documents, the one point with no existing rule to extend.
+
 ### 2026-11-11 — 1.0: the kit covers Claude Code, shipped to be field-tested
 - **Did:** drafted and shipped 1.0 against `b267259`. Eight decision
   entries, D-0026 to D-0033: the release and the two-number version rule;
