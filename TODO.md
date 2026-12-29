@@ -131,6 +131,22 @@ Open questions belong in `PROGRESS.md` §5.
 
 ## Next
 
+- [ ] **Put an overlay's base where extraction happens** — candidate for
+      1.2, not ruled
+  - **Where:** `kit/AXES.md` axis 3; the charter template's working
+    session, steps 4 and 6
+  - **Why:** two observed instances, 2026-08-02 and 2026-12-28, of an
+    overlay extracted onto a commit other than its stated base. The stamp
+    is in the delivery message and the commit description, and neither is
+    in front of the user when the zip is extracted. Candidate rule: the
+    overlay's file name carries its base hash, and an overlay shipped
+    while another is outstanding is built on the commit the first
+    produced, read from a fresh zip.
+  - **Validation:** the next overlay offered to a moved base is caught
+    before extraction, by its name.
+  - **Depends on:** the user's ruling. The chat surface, and so the
+    overlay, may matter less once projects are coordinated.
+
 - [ ] **First conversion of a classic project — the coordination field
       test**
   - **Where:** one of the user's existing projects, following "Moving an

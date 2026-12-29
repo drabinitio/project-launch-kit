@@ -132,6 +132,46 @@ None yet.
 
 ## 6. Journal
 
+### 2026-12-28 — 1.1 landed on a moved base; the result checked
+- **Did:** session-start check on a zip of `38bfab0`: identity verified,
+  tree clean, level with its recorded `origin/main`. Two commits since
+  `2536f8d`: `7ad2e6b`, the records-only overlay, and `38bfab0`, 1.1.
+  Compared every file the two overlays carried against the commits.
+  `7ad2e6b` holds the first overlay byte for byte, and `38bfab0`'s tree is
+  `2536f8d` plus the 1.1 overlay byte for byte: nine files, nothing else
+  touched.
+- **Found:** (1) The 1.1 overlay was stamped base `2536f8d` and was
+  extracted onto `7ad2e6b`. Nothing was lost. The 1.1 overlay had been
+  built from the first overlay's two files, so it contained them; against
+  its real parent `38bfab0` rewrites 67 lines of `PROGRESS.md` and
+  `TODO.md`, every one of them text the first commit added and 1.1 meant
+  to supersede, or one of eight status lines 1.1 updated. That is how the
+  overlay happened to be built, not what the base-stamp rule secures: the
+  rule was not met, and nothing noticed. A second observed instance of an
+  overlay on a moved base; the first is 2026-08-02. (2) The cause is the
+  assistant's. It built a second overlay on the base of one already
+  shipped, assumed the first was uncommitted without asking for a fresh
+  zip, and told the user to discard a zip he had committed within minutes of
+  receiving it. An attestation failure, class 3: repo state assumed, not
+  read. (3) Three statements are false as committed, class 2.
+  `38bfab0`'s message gives its base as `2536f8d`; its parent is
+  `7ad2e6b`. The same message says the discussion journal and the ticked
+  hand-off box are "also here"; they landed in `7ad2e6b`. The entry below
+  says the records-only overlay was replaced; it was committed. Pushed
+  history and committed journal text are left as they stand, and this
+  entry is the correction. (4) 1.1 rewrote three paragraphs of a journal
+  entry `7ad2e6b` had already committed — "Stated by the user", "Proposed"
+  and "Next" in the discussion entry. The rewrite is accurate; the earlier
+  wording is in `7ad2e6b`. (5) `38bfab0`'s message repeats its summary as
+  the first line of its body; pushed, left alone. (6) The stamp sits in
+  the delivery message and the commit description, and neither is in
+  front of the user at the moment of extraction: a placement failure,
+  class 1, behind both instances. A candidate rule is in `TODO.md` Next.
+  The overlay carrying this entry is named for its base.
+- **Tier:** verified — byte comparison of each file at each commit against
+  the overlay files, and the commits' parents read from the log.
+- **Next:** unchanged: the first coordinated launch or conversion.
+
 ### 2026-12-28 — 1.1: the kit covers coordinated projects, to be field-tested
 - **Did:** drafted and shipped 1.1 against `2536f8d`, on the user's
   instruction to make the kit aware of coordinated projects. Seven decision
